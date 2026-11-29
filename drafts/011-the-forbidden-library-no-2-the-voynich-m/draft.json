@@ -1,0 +1,154 @@
+{
+  "id": "011-the-forbidden-library-no-2-the-voynich-m",
+  "status": "rejected",
+  "title": "The Forbidden Library No. 2: The Voynich Manuscript",
+  "route": "/grimoires-sacred-texts/classical-grimoires",
+  "section": "forbidden_library",
+  "plan_id": "2026-11-28-2",
+  "date": "2026-11-29",
+  "series": "The Forbidden Library · No. 2",
+  "question": "Can you decode a single glyph?",
+  "facts": [
+    "Held by Yale's Beinecke Rare Book and Manuscript Library as MS 408",
+    "Its vellum was radiocarbon dated in 2009 to between 1404 and 1438",
+    "About 240 pages survive, written in a script no one has read",
+    "Its illustrations show plants botanists cannot identify, bathing women and star charts",
+    "The book dealer Wilfrid Voynich bought it in Italy in 1912",
+    "Cryptographers including William Friedman, who broke Japanese codes, failed to decipher it"
+  ],
+  "slides": [
+    {
+      "text": "A 600-year-old book no one can read",
+      "image_query": "Voynich manuscript",
+      "reject": [
+        "aic:8621",
+        "aic:10927",
+        "aic:14698",
+        "aic:14691",
+        "aic:14694",
+        "aic:14705",
+        "aic:2174",
+        "aic:8205",
+        "aic:11782"
+      ],
+      "image": null
+    },
+    {
+      "kicker": "1404–1438 Vellum",
+      "text": "Rigorous radiocarbon dating performed in 2009 placed the origin of its fine animal vellum firmly in the early fifteenth century.",
+      "image_query": "voynich manuscript",
+      "reject": [
+        "wellcome:wg6c9wkn",
+        "wellcome:w9skcw6h"
+      ],
+      "image": null
+    },
+    {
+      "kicker": "Botanical Anomalies",
+      "text": "Its hand-drawn pages display strange botanical specimens unknown to modern botanists, alongside enigmatic bathing women and complex astrological charts.",
+      "image_query": "medieval herbal",
+      "reject": [
+        "wellcome:apmzrdxm"
+      ],
+      "image": null
+    },
+    {
+      "kicker": "Wilfrid Voynich",
+      "text": "The antiquarian book dealer Wilfrid Voynich acquired the mysterious volume in Italy during the year 1912, bringing it to global attention.",
+      "image_query": "antique book",
+      "reject": [
+        "wellcome:p28j7ncy",
+        "wellcome:c3uubwzk",
+        "wellcome:b3tqeche",
+        "wellcome:kq87cpw2",
+        "wellcome:pa96g8mz",
+        "wellcome:jphdjwuc",
+        "wellcome:t8xbcequ",
+        "wellcome:kybatvb7",
+        "wellcome:wtumetuu",
+        "wellcome:ybcas7wk",
+        "wellcome:tjtygn8r",
+        "wellcome:s62z6vgw",
+        "wellcome:y5kpa5eq",
+        "wellcome:fngth44s",
+        "wellcome:a2s2yppj",
+        "wellcome:beyvexcj",
+        "wellcome:u4y6xgu4",
+        "wellcome:ex828bfa",
+        "wellcome:ahm6y56n",
+        "wellcome:rxrajdzp",
+        "wellcome:xyhmeaa4",
+        "wellcome:n5nme4uq",
+        "wellcome:ef3q42e3",
+        "wellcome:htwnpmwv",
+        "wellcome:hbh4v4qw",
+        "wellcome:msmsuj4d",
+        "wellcome:ngn4tbd9",
+        "wellcome:np6rxz8d",
+        "wellcome:pn9kn5ft",
+        "wellcome:qtegu9ts",
+        "wellcome:rqyke8hx",
+        "aic:11"
+      ],
+      "image": null
+    },
+    {
+      "kicker": "Unbroken Cipher",
+      "text": "Master cryptographers, including William Friedman who successfully broke Japan's Purple cipher during World War II, entirely failed to decode it.",
+      "image_query": "cryptography cipher",
+      "reject": [],
+      "image": {
+        "key": "wellcome:m3qpp3tr",
+        "url": "https://iiif.wellcomecollection.org/image/V0025516/full/1600,/0/default.jpg",
+        "title": "A comparison chart of various ciphers for encoding messages. Engraving by Suffield, 1807.",
+        "credit": "A comparison chart of various ciphers for encoding messages. Engraving by Suffield, 1807. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    }
+  ],
+  "caption": "A 600-year-old book no one can read.\n\nLocked away at Yale University, the Voynich Manuscript remains the ultimate enigma of medieval cryptography. Despite centuries of scrutiny, its purpose and language elude the brightest minds.\n\nCan you decode a single glyph?\n\nSave this for later.\n\nMore in the Forbidden Library: alloccult.com/grimoires-sacred-texts/classical-grimoires",
+  "hashtags": [
+    "voynichmanuscript",
+    "forbiddenlibrary",
+    "occulthistory",
+    "yaleuniversity",
+    "cryptography",
+    "manuscript",
+    "esoteric",
+    "rarebooks",
+    "historysecrets",
+    "cipher",
+    "unsolvedmysteries",
+    "alloccult"
+  ],
+  "slide_files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "review_log": [
+    {
+      "round": 1,
+      "approved": false,
+      "summary": "Too many blank sigil placeholder slides (3 slides), and multiple unrelated images (Slide 1 is Speculum Humanae Salvationis; Slide 3 is an unrelated 19th-century etching of an old woman). Removing redundant sigil slides and consolidating content.",
+      "fixes": [
+        "slide 4 dropped",
+        "slide 2 dropped",
+        "slide 1 image: Image shows Speculum Humanae Salvationis rather than the Voynich manuscript.",
+        "slide 3 image: Etching of an aged blind toothless woman is completely unrelated to the radiocarbon dating of Voynich vellum."
+      ]
+    },
+    {
+      "round": 2,
+      "approved": false,
+      "summary": "Slide 2 and Slide 3 feature completely unrelated artwork (a 19th-century Saint Thecla gouache painting merely because it's on vellum, and an 1800s Curtis's Botanical Magazine print rather than Voynich botanical anomalies). Voynich Manuscript folio images are in the public domain and readily available, or fitting medieval manuscript herbal imagery should be used.",
+      "fixes": [
+        "slide 2 image: Image shows Saint Thecla seated by a cave, unrelated to the Voynich manuscript or vellum dating beyond the material.",
+        "slide 3 image: Image shows a normal modern botanical plate from Curtis's Botanical Magazine, not Voynich or medieval bizarre botanical specimens."
+      ]
+    }
+  ]
+}
