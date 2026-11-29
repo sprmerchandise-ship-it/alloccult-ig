@@ -517,10 +517,28 @@ def prepare_carousel(state):
     if covered and not item:
         print("Today is a Reel day in this week's plan — no carousel.")
         return False
-    if item and any(d.get("plan_id") == item["id"] for _, d in drafts):
-        print(f"Today's carousel ({item['id']}) was already drafted.")
+    if item:
+        planned = [d for _, d in drafts if d.get("plan_id") == item["id"]]
+        if planned and planned[-1].get("status") != "rejected":
+            print(f"Today's carousel ({item['id']}) was already drafted.")
+            return False
+        if not planned and review_draft(*new_draft(state, item)):
+            return True
+        return backup_carousel(state, item)
+    return review_draft(*new_draft(state, None))
+
+
+def backup_carousel(state, item):
+    """Today's planned carousel failed review: write one from the archive instead,
+    so the day isn't left empty. One backup per planned item, reviewed like any other."""
+    if any(d.get("backup_for") == item["id"] for _, d in _drafts()):
+        print(f"Today's carousel ({item['id']}) failed review and its backup was already tried.")
         return False
-    return review_draft(*new_draft(state, item))
+    print(f"Today's carousel ({item['id']}) failed review — writing a backup from the archive.")
+    path, draft = new_draft(state, None)
+    draft["backup_for"] = item["id"]
+    _save(path, draft)
+    return review_draft(path, draft)
 
 
 def post_approved_draft(state):

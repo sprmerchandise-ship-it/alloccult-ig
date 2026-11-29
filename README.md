@@ -162,6 +162,10 @@ Every day at 18:00 UTC, `post.py`:
 5. **Posts it only if it passes.** A draft that still fails is marked
    `"rejected"` and never published. Every round is kept in the draft's
    `review_log`.
+6. **Backup if the planned carousel fails.** When today's planned carousel is
+   rejected, a backup carousel is written from the next archive entry
+   (marked `backup_for` in its draft) and reviewed the same way. One backup per
+   day; if that fails too, nothing posts that day.
 
 Manual run: Actions → ALLOCCULT Instagram Post → Run workflow with
 "prepare_only" to write and review today's carousel without posting it.
