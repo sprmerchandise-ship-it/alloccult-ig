@@ -1,0 +1,104 @@
+{
+  "id": "012-angelology",
+  "status": "approved",
+  "title": "Angelology",
+  "route": "/ceremonial-magic/angelology",
+  "section": "Section 4",
+  "slides": [
+    {
+      "text": "Angels were never meant to be gentle.",
+      "image_query": "seraphim",
+      "reject": [],
+      "image": {
+        "key": "wellcome:gkccjkvp",
+        "url": "https://iiif.wellcomecollection.org/image/V0035400/full/1600,/0/default.jpg",
+        "title": "An apparition of the holy sacrament in a monstrance carried by Seraphim. Engraving by Estruch.",
+        "credit": "An apparition of the holy sacrament in a monstrance carried by Seraphim. Engraving by Estruch. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "Judea · c. 160 BCE",
+      "text": "The Book of Daniel first named Michael and Gabriel not as protectors, but as ruthless celestial princes of war.",
+      "image_query": "archangel michael",
+      "reject": [],
+      "image": {
+        "key": "wellcome:ymfm5hkz",
+        "url": "https://iiif.wellcomecollection.org/image/V0032672/full/1600,/0/default.jpg",
+        "title": "Saint Michael the Archangel. Engraving.",
+        "credit": "Saint Michael the Archangel. Engraving. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "London · 1582",
+      "text": "John Dee and Edward Kelley used polished obsidian to summon Uriel, transcribing an Enochian tongue dictated by non-human intelligences.",
+      "image_query": "john dee",
+      "reject": [],
+      "image": {
+        "key": "wellcome:av53e54t",
+        "url": "https://iiif.wellcomecollection.org/image/V0001506/full/1600,/0/default.jpg",
+        "title": "John Dee. Line engraving.",
+        "credit": "John Dee. Line engraving. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "Venice · 14th Century",
+      "text": "The Sworn Book of Honorius instructed mages to fast for weeks before compelling angels to appear within protective circles.",
+      "image_query": "magic circle",
+      "reject": [],
+      "image": {
+        "key": "wellcome:n2k9xkaa",
+        "url": "https://iiif.wellcomecollection.org/image/V0025860/full/1600,/0/default.jpg",
+        "title": "An old wizard sitting within a magic circle at his desk visited by a nobleman. Engraving by T. Engleheart after A. Fraser the elder.",
+        "credit": "An old wizard sitting within a magic circle at his desk visited by a nobleman. Engraving by T. Engleheart after A. Fraser the elder. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "The Inquiry",
+      "text": "Which traditional archangel do you believe holds the most severe authority over the human sphere?",
+      "image_query": "archangel uriel",
+      "reject": [],
+      "image": {
+        "key": "wellcome:xc7ky2bn",
+        "url": "https://iiif.wellcomecollection.org/image/V0033579/full/1600,/0/default.jpg",
+        "title": "Saint Mary (the Blessed Virgin) with the Christ Child and Saint Gabriel the Archangel, Saint Michael the Archangel and Saint Raphael the Archangel. Engraving by Diana Ghisi (Scultori) after Giulio Romano.",
+        "credit": "Saint Mary (the Blessed Virgin) with the Christ Child and Saint Gabriel the Archangel, Saint Michael the Archangel and Saint Raphael the Archangel. Engraving by Diana Ghisi (Scultori) after Giulio Romano. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    }
+  ],
+  "caption": "They were never winged messengers of comfort.\n\nEarly esoteric traditions viewed celestial beings as unyielding cosmic engines of judgment and fire.\n\nPseudo-Dionysius structured them by proximity to absolute power.\nMages like Honorius and Trithemius sought their names to bend terrestrial reality.\nJohn Dee risked his sanity scrying their unearthly language across dark mirrors.\n\nTo gaze upon the higher choirs was to invite blindness or annihilation.\nAngelology is not devotion. It is celestial mechanics.\n\nThe full entry waits in the Forbidden Library: alloccult.com/ceremonial-magic/angelology",
+  "hashtags": [
+    "angelology",
+    "archangelmichael",
+    "enochianmagic",
+    "ceremonialmagic",
+    "grimoire",
+    "esotericism",
+    "occultism",
+    "seraphim",
+    "johndee",
+    "metatron",
+    "westernesotericism",
+    "darkacademia"
+  ],
+  "backup_for": "2026-11-28-2",
+  "slide_files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "review_log": [
+    {
+      "round": 1,
+      "approved": true,
+      "summary": "Strong, atmospheric, and historically accurate carousel on esoteric angelology. Engravings match their historical contexts, dates and texts are correct, and tone adheres tightly to brand guidelines."
+    }
+  ]
+}
