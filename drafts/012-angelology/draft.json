@@ -1,6 +1,6 @@
 {
   "id": "012-angelology",
-  "status": "approved",
+  "status": "posted",
   "title": "Angelology",
   "route": "/ceremonial-magic/angelology",
   "section": "Section 4",
@@ -100,5 +100,7 @@
       "approved": true,
       "summary": "Strong, atmospheric, and historically accurate carousel on esoteric angelology. Engravings match their historical contexts, dates and texts are correct, and tone adheres tightly to brand guidelines."
     }
-  ]
+  ],
+  "media_id": "18021850067975247",
+  "posted_at": 1795989976
 }
