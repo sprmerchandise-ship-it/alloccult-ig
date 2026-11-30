@@ -1,0 +1,475 @@
+{
+  "week": "2026-12-05",
+  "plan": "plan/2026-12-05.json",
+  "reels": [
+    {
+      "id": "2026-12-05-1",
+      "day": "Saturday",
+      "date": "2026-12-05",
+      "title": "Krampusnacht Realities",
+      "route": "/ancient-mystery-schools/norse-germanic",
+      "section": "cosmic_calendar",
+      "facts": [
+        "Krampusnacht is celebrated annually on December 5 across the Eastern Alps.",
+        "Earliest written records of horned companion figures date to 16th-century Central European Christian plays.",
+        "The Catholic Church attempted to ban Krampus celebrations during the Counter-Reformation.",
+        "Traditional wooden masks are carved from Swiss stone pine or linden.",
+        "Birch switches used by performers are known as ruten bundles."
+      ],
+      "hook": "The horned beast visiting Alpine homes tonight",
+      "beats": [
+        {
+          "text": "5 · Birch switches used by performers are known as ruten bundles.",
+          "seconds": 3.0,
+          "image_query": "witchcraft woodcut"
+        },
+        {
+          "text": "4 · Traditional wooden masks are carved from Swiss stone pine.",
+          "seconds": 3.0,
+          "image_query": "wooden mask"
+        },
+        {
+          "text": "3 · The Catholic Church attempted to ban Krampus celebrations.",
+          "seconds": 3.5,
+          "image_query": "inquisition trial"
+        },
+        {
+          "text": "2 · Earliest records date to 16th-century Central European plays.",
+          "seconds": 3.5,
+          "image_query": "medieval manuscript"
+        },
+        {
+          "text": "1 · Krampusnacht is celebrated annually on December 5.",
+          "seconds": 4.0,
+          "image_query": "winter festival"
+        }
+      ],
+      "mood": "bells",
+      "caption": "The horned beast visiting Alpine homes tonight is bound to history. Celebrated across the Eastern Alps, this figure carries a dark pedigree.\n\nWhich century recorded the first Krampus plays?\n\nalloccult.com/ancient-mystery-schools/norse-germanic",
+      "hashtags": [
+        "krampusnacht",
+        "alpinefolklore",
+        "occulthistory",
+        "forbiddenknowledge",
+        "germanicmythology",
+        "wintersolstice",
+        "pagantraditions",
+        "darkhistory",
+        "esoteric",
+        "folklore",
+        "mythology",
+        "alloccult"
+      ],
+      "review_log": [
+        {
+          "round": 1,
+          "approved": true,
+          "summary": "All segments and caption are historically accurate, meet brand voice guidelines, and have no blocking issues."
+        }
+      ],
+      "reject_images": [
+        "wellcome:cfq7rus9",
+        "wellcome:dmzed2hr",
+        "wellcome:ucjwwmxs",
+        "wellcome:bj78wxpf",
+        "wellcome:btnh4pgs",
+        "wellcome:b47wdhvg",
+        "wellcome:mvs9gmdh",
+        "wellcome:ax76cv7j",
+        "wellcome:pzhx7wv2",
+        "wellcome:a7sqvryr",
+        "wellcome:b8ta3chh",
+        "wellcome:uqhhc8av",
+        "wellcome:kjnv8ft5",
+        "wellcome:vk8rju76",
+        "wellcome:hq86e5uy",
+        "wellcome:kn2jtw4g",
+        "wellcome:bsuxzu2z",
+        "wellcome:k5vvgzq2",
+        "wellcome:ywpc6qgr",
+        "wellcome:yje624m2",
+        "wellcome:gy967k9c",
+        "wellcome:auj94n2g",
+        "wellcome:qmp6heb2",
+        "wellcome:bmjrpede",
+        "wellcome:c32dm5x9",
+        "wellcome:nvx2m3vf",
+        "wellcome:z5c52n3p",
+        "wellcome:fbgcgxe2",
+        "wellcome:ect4qvw4",
+        "wellcome:ekzj9dcb",
+        "wellcome:qv6cx79y",
+        "wellcome:pqdww3wn"
+      ],
+      "images": [
+        null,
+        null,
+        null,
+        {
+          "key": "wellcome:ahm6y56n",
+          "url": "https://iiif.wellcomecollection.org/image/V0010434/full/1600,/0/default.jpg",
+          "title": "Eleven decorated initials from the Basel 1555 edition of Andreas Vesalius's De humani corporis fabrica. Woodcuts, 1555.",
+          "credit": "Eleven decorated initials from the Basel 1555 edition of Andreas Vesalius's De humani corporis fabrica. Woodcuts, 1555. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        null
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "2026-12-05-3",
+      "day": "Monday",
+      "date": "2026-12-07",
+      "title": "3 Forbidden Manuscripts Kept Under Lock",
+      "route": "/grimoires-sacred-texts/classical-grimoires",
+      "section": "forbidden_library",
+      "facts": [
+        "The Voynich Manuscript is housed at Yale University's Beinecke Library under shelfmark MS 408.",
+        "The Codex Gigas weighs 75 kilograms and rests in the National Library of Sweden.",
+        "The Copiale Cipher is an encrypted 18th-century German manuscript held in a private collection.",
+        "John Dee's obsidian scrying mirror is kept in the British Museum under registration OA.1158.",
+        "The Picatrix is preserved in Latin translations across libraries in Krakow and London."
+      ],
+      "hook": "Libraries hide texts they refuse to let you read",
+      "beats": [
+        {
+          "text": "5 · The Picatrix rests in Krakow and London archives",
+          "seconds": 3.0,
+          "image_query": "Picatrix manuscript"
+        },
+        {
+          "text": "4 · John Dee's obsidian mirror sits in the British Museum",
+          "seconds": 3.0,
+          "image_query": "obsidian mirror"
+        },
+        {
+          "text": "3 · The Copiale Cipher remains locked in a private collection",
+          "seconds": 3.0,
+          "image_query": "Copiale Cipher"
+        },
+        {
+          "text": "2 · The Codex Gigas weighs 75 kilograms in Stockholm",
+          "seconds": 3.0,
+          "image_query": "Codex Gigas"
+        },
+        {
+          "text": "1 · The Voynich Manuscript is secured at Yale as MS 408",
+          "seconds": 3.5,
+          "image_query": "Voynich manuscript"
+        }
+      ],
+      "mood": "drone",
+      "caption": "Libraries hide texts they refuse to let you read.\n\nLocked away in restricted vaults and university archives.\n\nFrom the 75-kilogram Codex Gigas to the undeciphered Voynich Manuscript.\n\nHistory is heavily redacted.\n\nWhich library holds the Voynich Manuscript?\n\nalloccult.com/grimoires-sacred-texts/classical-grimoires",
+      "hashtags": [
+        "occult",
+        "forbiddenknowledge",
+        "manuscripts",
+        "grimoire",
+        "voynich",
+        "codexgigas",
+        "johndee",
+        "esoteric",
+        "rarebooks",
+        "history",
+        "archives",
+        "alloccult"
+      ],
+      "review_log": [
+        {
+          "round": 1,
+          "approved": false,
+          "summary": "All segments and caption are historically accurate, strictly aligned with brand voice, and visually compliant.",
+          "fixes": [
+            "beat 4 image: Image shows an orchid instead of the Codex Gigas"
+          ]
+        },
+        {
+          "round": 2,
+          "approved": true,
+          "summary": "All segments and caption are historically accurate, legible, and adhere to brand guidelines."
+        }
+      ],
+      "reject_images": [
+        "aic:10927",
+        "aic:14698",
+        "aic:14691",
+        "aic:14694",
+        "aic:14705",
+        "aic:2174",
+        "aic:8205",
+        "aic:8621",
+        "wellcome:ns9vragw",
+        "wellcome:qwssw2wb",
+        "wellcome:j9qwztv8",
+        "wellcome:x6bcdk85",
+        "wellcome:s7ervjwp",
+        "wellcome:wc5u2awj",
+        "wellcome:zqe4kque",
+        "wellcome:hb2x9tjg",
+        "aic:11782",
+        "aic:11802",
+        "aic:51595",
+        "aic:71519",
+        "aic:5571",
+        "aic:11695",
+        "wellcome:x3yumbw9",
+        "wellcome:tt8beg7s",
+        "wellcome:jabqqhpf",
+        "wellcome:gfxhew3q",
+        "wellcome:hq4zw7xs",
+        "wellcome:mbau8fxr",
+        "wellcome:msmtzsbg",
+        "wellcome:ja9y54dw",
+        "aic:14763",
+        "wellcome:vgt2uk4w",
+        "wellcome:sgdt6pch",
+        "wellcome:e293dfz2",
+        "wellcome:y32cdjyx",
+        "wellcome:cxyfbphx",
+        "wellcome:egakhbck",
+        "wellcome:hevduyh5",
+        "wellcome:xp3nut5u",
+        "wellcome:mvmm85np",
+        "wellcome:btjm5axx",
+        "wellcome:cbycddxc",
+        "wellcome:fag45gg4",
+        "wellcome:nbv4f8qb",
+        "wellcome:t5gcrpxb",
+        "wellcome:xzjx5wyh",
+        "wellcome:j2xqpwa7"
+      ],
+      "images": [
+        null,
+        null,
+        {
+          "key": "wellcome:m3qpp3tr",
+          "url": "https://iiif.wellcomecollection.org/image/V0025516/full/1600,/0/default.jpg",
+          "title": "A comparison chart of various ciphers for encoding messages. Engraving by Suffield, 1807.",
+          "credit": "A comparison chart of various ciphers for encoding messages. Engraving by Suffield, 1807. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        null,
+        null
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "2026-12-05-5",
+      "day": "Wednesday",
+      "date": "2026-12-09",
+      "title": "4 Lies You Believe About Ancient Magic",
+      "route": "/hidden-history/suppressed-history",
+      "section": "myth_vs_history",
+      "facts": [
+        "Witches in medieval Europe were rarely burned; hanging was the legal standard in England.",
+        "The pentagram was widely used as a Christian symbol of the five wounds before modern occultism.",
+        "Black magic grimoires were largely authored by literate clerics, not rural outcasts.",
+        "The Salem witch trials in 1692 resulted in hangings, not burnings.",
+        "Aleister Crowley did not invent the tarot deck design used today."
+      ],
+      "hook": "Everything Hollywood taught you about old sorcery is false",
+      "beats": [
+        {
+          "text": "5 · Salem witches in 1692 were hanged, never burned.",
+          "seconds": 3.0,
+          "image_query": "salem witch trial engraving"
+        },
+        {
+          "text": "4 · English witchcraft law prescribed hanging, not the stake.",
+          "seconds": 3.0,
+          "image_query": "medieval hanging execution woodcut"
+        },
+        {
+          "text": "3 · The pentagram was originally a sacred Christian symbol.",
+          "seconds": 3.0,
+          "image_query": "medieval Christian manuscript pentagram"
+        },
+        {
+          "text": "2 · Grimoires were written by literate clerics, not outcasts.",
+          "seconds": 3.0,
+          "image_query": "medieval monk writing manuscript"
+        },
+        {
+          "text": "1 · Crowley did not design the modern tarot deck.",
+          "seconds": 3.0,
+          "image_query": "historical tarot card woodcut"
+        }
+      ],
+      "mood": "drone",
+      "caption": "Everything Hollywood taught you about old sorcery is false.\n\nHistory strips away the cinematic fiction of the witch trials and medieval magic.\n\nHow many accused were executed in Salem in 1692?\n\nEnter the library at alloccult.com/hidden-history/suppressed-history.",
+      "hashtags": [
+        "occult",
+        "history",
+        "witchcraft",
+        "salem",
+        "grimoire",
+        "esoteric",
+        "medieval",
+        "magic",
+        "folklore",
+        "forbidden",
+        "archives",
+        "truth"
+      ],
+      "review_log": [
+        {
+          "round": 1,
+          "approved": true,
+          "summary": "The reel is historically accurate, tightly written, and aligns with the brand voice."
+        }
+      ],
+      "reject_images": [
+        "wellcome:r8btg9d8",
+        "wellcome:jdmmb7tq",
+        "wellcome:ftsmdrzq",
+        "wellcome:mjp84b4u",
+        "wellcome:d3v9c2v7",
+        "wellcome:d59ueh8y",
+        "wellcome:ehct97vy",
+        "wellcome:tjs57rsu",
+        "wellcome:gbrar5gn",
+        "wellcome:tpfq45fn",
+        "wellcome:uu6br3aq",
+        "wellcome:cnw6pcwv",
+        "wellcome:qqjs42za",
+        "wellcome:vy85m86w",
+        "wellcome:hskkbye4",
+        "wellcome:wx9pnaeq"
+      ],
+      "images": [
+        null,
+        {
+          "key": "wellcome:hqrvgv8r",
+          "url": "https://iiif.wellcomecollection.org/image/V0041784/full/1600,/0/default.jpg",
+          "title": "The execution of Father Garnet by hanging. Wood engraving.",
+          "credit": "The execution of Father Garnet by hanging. Wood engraving. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "wellcome:m7cveztn",
+          "url": "https://iiif.wellcomecollection.org/image/V0007624/full/1600,/0/default.jpg",
+          "title": "Medieval Christian mosaic from Santa Maria Assunta Cathedral in Aoste, Italy; representing the months of the year. Etching by C. Martel after E. Aubert.",
+          "credit": "Medieval Christian mosaic from Santa Maria Assunta Cathedral in Aoste, Italy; representing the months of the year. Etching by C. Martel after E. Aubert. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "wellcome:qwb7rkp6",
+          "url": "https://iiif.wellcomecollection.org/image/V0016027/full/1600,/0/default.jpg",
+          "title": "A country doctor writing out a prescription for a sick patient, his wife and a monk are in the background. Engraving.",
+          "credit": "A country doctor writing out a prescription for a sick patient, his wife and a monk are in the background. Engraving. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        null
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "2026-12-05-7",
+      "day": "Friday",
+      "date": "2026-12-11",
+      "title": "The Forbidden Library No. 3: The Ripley Scroll",
+      "route": "/hermeticism-alchemy/alchemy",
+      "section": "forbidden_library",
+      "facts": [
+        "The Ripley Scroll is an alchemical manuscript dating to the 15th century.",
+        "It is attributed to the English alchemist George Ripley, who died in 1490.",
+        "Original copies and early duplicates are held in the British Library and Corpus Christi College.",
+        "The scroll measures over six meters in length and depicts the creation of the Philosopher's Stone.",
+        "The final panel depicts the black dragon consuming its tail in putrefaction."
+      ],
+      "hook": "Alchemical scrolls stretch fourteen feet of terrifying imagery",
+      "beats": [
+        {
+          "text": "5 · The Ripley Scroll is an alchemical manuscript dating to the 15th century.",
+          "seconds": 3.0,
+          "image_query": "alchemical manuscript"
+        },
+        {
+          "text": "4 · It is attributed to the English alchemist George Ripley, who died in 1490.",
+          "seconds": 3.0,
+          "image_query": "George Ripley alchemist"
+        },
+        {
+          "text": "3 · Original copies are held in the British Library and Corpus Christi College.",
+          "seconds": 3.0,
+          "image_query": "British Library manuscript"
+        },
+        {
+          "text": "2 · The scroll measures over six meters in length depicting the Philosophers Stone.",
+          "seconds": 3.0,
+          "image_query": "Philosophers Stone alchemy"
+        },
+        {
+          "text": "1 · The final panel depicts the black dragon consuming its tail in putrefaction.",
+          "seconds": 3.0,
+          "image_query": "ouroboros dragon alchemy"
+        }
+      ],
+      "mood": "drone",
+      "caption": "Alchemical scrolls stretch fourteen feet of terrifying imagery.\n\nFrom the 15th century, the Ripley Scroll reveals the hidden path of transmutation.\n\nAttributed to George Ripley, who died in 1490.\n\nPreserved now in rare manuscript collections.\n\nIn what century was the Ripley Scroll created?\n\nEnter the library at alloccult.com/hermeticism-alchemy/alchemy",
+      "hashtags": [
+        "occult",
+        "alchemy",
+        "alchemist",
+        "hermeticism",
+        "manuscript",
+        "esoteric",
+        "history",
+        "forbiddenlibrary",
+        "ripleyscroll",
+        "darkart",
+        "middleages",
+        "alloccult"
+      ],
+      "review_log": [
+        {
+          "round": 1,
+          "approved": true,
+          "summary": "The reel is historically accurate and well-aligned with the ALLOCCULT brand voice. No blocking issues found."
+        }
+      ],
+      "reject_images": [
+        "wellcome:kh8gen8b",
+        "wellcome:vt4vq4b9",
+        "wellcome:ajuvyqae",
+        "wellcome:xz8xj4zd",
+        "wellcome:h4xtg7fd",
+        "wellcome:cebjw2qb",
+        "wellcome:ebzj44yd",
+        "wellcome:hv8egnvr"
+      ],
+      "images": [
+        {
+          "key": "wellcome:a5kgfew6",
+          "url": "https://iiif.wellcomecollection.org/image/V0017695ER/full/1600,/0/default.jpg",
+          "title": "Alchemical devices. Watercolour after George Ripley.",
+          "credit": "Alchemical devices. Watercolour after George Ripley. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "wellcome:j9rumewa",
+          "url": "https://iiif.wellcomecollection.org/image/V0017695EL/full/1600,/0/default.jpg",
+          "title": "Alchemical devices. Watercolour after George Ripley.",
+          "credit": "Alchemical devices. Watercolour after George Ripley. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        null,
+        {
+          "key": "wellcome:duu28x8s",
+          "url": "https://iiif.wellcomecollection.org/image/V0025588/full/1600,/0/default.jpg",
+          "title": "Emblem representing the path to the philosopher's stone in alchemy. Etching by Defehrt, 1768, after L.-J. Goussier, after the frontispiece to a 17th century book by Libavius.",
+          "credit": "Emblem representing the path to the philosopher's stone in alchemy. Etching by Defehrt, 1768, after L.-J. Goussier, after the frontispiece to a 17th century book by Libavius. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "wellcome:y7ymnaab",
+          "url": "https://iiif.wellcomecollection.org/image/V0023075/full/1600,/0/default.jpg",
+          "title": "A winged dragon. Woodcut.",
+          "credit": "A winged dragon. Woodcut. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        }
+      ],
+      "status": "approved"
+    }
+  ]
+}

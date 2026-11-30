@@ -1,0 +1,169 @@
+{
+  "week": "2026-12-05",
+  "made": "2026-11-30",
+  "theme": "Alpine folklore, esoteric manuscripts, and hermetic epics of December",
+  "trending": [
+    {
+      "title": "Ramayana",
+      "angle": "This foundational Sanskrit epic chronicles the avatar Rama and ancient cosmological battles spanning divine and earthly realms."
+    },
+    {
+      "title": "The Odyssey",
+      "angle": "Homer's epic poem records perilous encounters with sirens, sorcerers, and gods of the Hellenic underworld."
+    },
+    {
+      "title": "Empress Elisabeth of Austria",
+      "angle": "The tragic Habsburg monarch engaged in obsessive spiritualism and esoteric poetry during her final, melancholic years."
+    },
+    {
+      "title": "Maximilian I of Mexico",
+      "angle": "His brief, ill-fated imperial reign was steeped in romantic mysticism and fascination with occult symbolism."
+    },
+    {
+      "title": "Cleopatra",
+      "angle": "The last Ptolemaic ruler actively practiced Hermetic alchemy and presided over secret rites in the temples of Isis."
+    }
+  ],
+  "items": [
+    {
+      "day": "Saturday",
+      "format": "reel",
+      "pillar": "cosmic_calendar",
+      "title": "Krampusnacht Realities",
+      "hook": "The horned beast visiting Alpine homes tonight isn't myth",
+      "angle": "Historical roots of Krampusnacht in Alpine punishing folklore",
+      "why_now": "Krampusnacht is celebrated on December 5.",
+      "facts": [
+        "Krampusnacht is celebrated annually on December 5 across the Eastern Alps.",
+        "Earliest written records of horned companion figures date to 16th-century Central European Christian plays.",
+        "The Catholic Church attempted to ban Krampus celebrations during the Counter-Reformation.",
+        "Traditional wooden masks are carved from Swiss stone pine or linden.",
+        "Birch switches used by performers are known as ruten bundles."
+      ],
+      "related_route": "/ancient-mystery-schools/norse-germanic",
+      "question": "Which century recorded the first Krampus plays?",
+      "id": "2026-12-05-1",
+      "date": "2026-12-05"
+    },
+    {
+      "day": "Sunday",
+      "format": "carousel",
+      "pillar": "cosmic_calendar",
+      "title": "St Nicholas and His Shadow",
+      "hook": "St Nicholas never travelled alone through the snow",
+      "angle": "The dual nature of St Nicholas' Day folklore across Europe",
+      "why_now": "St Nicholas' Day falls on December 6.",
+      "facts": [
+        "St Nicholas' Day is observed on December 6 in Western Christian calendars.",
+        "The historical Bishop Nicholas of Myra died on December 6, 343 AD.",
+        "Alpine traditions pair the bishop with dark entities like Krampus or Perchta.",
+        "Children traditionally leave shoes out on the night of December 5 for nocturnal filling.",
+        "The Dutch figure Sinterklaas directly inspired the American commercial Santa Claus."
+      ],
+      "related_route": "/mystical-religion/christian-mysticism",
+      "question": "In what year did Bishop Nicholas of Myra die?",
+      "id": "2026-12-05-2",
+      "date": "2026-12-06"
+    },
+    {
+      "day": "Monday",
+      "format": "reel",
+      "pillar": "forbidden_library",
+      "title": "3 Forbidden Manuscripts Kept Under Lock",
+      "hook": "Libraries hide texts they refuse to let you read",
+      "angle": "Quick countdown of restricted historical occult documents",
+      "why_now": "Public interest in archival security and rare manuscripts remains high.",
+      "facts": [
+        "The Voynich Manuscript is housed at Yale University's Beinecke Library under shelfmark MS 408.",
+        "The Codex Gigas weighs 75 kilograms and rests in the National Library of Sweden.",
+        "The Copiale Cipher is an encrypted 18th-century German manuscript held in a private collection.",
+        "John Dee's obsidian scrying mirror is kept in the British Museum under registration OA.1158.",
+        "The Picatrix is preserved in Latin translations across libraries in Krakow and London."
+      ],
+      "related_route": "/grimoires-sacred-texts/classical-grimoires",
+      "question": "Which library holds the Voynich Manuscript?",
+      "id": "2026-12-05-3",
+      "date": "2026-12-07"
+    },
+    {
+      "day": "Tuesday",
+      "format": "carousel",
+      "pillar": "behind_the_trend",
+      "title": "The Occult Cosmos of the Ramayana",
+      "hook": "An ancient Sanskrit epic encoded true cosmological warfare",
+      "angle": "The esoteric and divine weapon systems within the Ramayana",
+      "why_now": "Ramayana is trending as a major literary and historical topic.",
+      "facts": [
+        "The Ramayana was composed by the sage Valmiki around the 5th to 4th century BCE.",
+        "The text details celestial weapons called Astras invoked through specific mantras.",
+        "Cosmological battles span multiple lokas or realms of existence.",
+        "The bridge built by Rama's army, Rama Setu, is referenced in ancient geological texts.",
+        "Manuscript copies are preserved in ancient palm-leaf archives across South Asia."
+      ],
+      "related_route": "/ancient-mystery-schools/vedic-tantric",
+      "question": "Which sage authored the Sanskrit epic Ramayana?",
+      "id": "2026-12-05-4",
+      "date": "2026-12-08"
+    },
+    {
+      "day": "Wednesday",
+      "format": "reel",
+      "pillar": "myth_vs_history",
+      "title": "4 Lies You Believe About Ancient Magic",
+      "hook": "Everything Hollywood taught you about old sorcery is false",
+      "angle": "Debunking modern cinematic myths against historical primary sources",
+      "why_now": "Misconceptions about historical magic dominate online discourse.",
+      "facts": [
+        "Witches in medieval Europe were rarely burned; hanging was the legal standard in England.",
+        "The pentagram was widely used as a Christian symbol of the five wounds before modern occultism.",
+        "Black magic grimoires were largely authored by literate clerics, not rural outcasts.",
+        "The Salem witch trials in 1692 resulted in hangings, not burnings.",
+        "Aleister Crowley did not invent the tarot deck design used today."
+      ],
+      "related_route": "/hidden-history/suppressed-history",
+      "question": "How many accused were executed in Salem in 1692?",
+      "id": "2026-12-05-5",
+      "date": "2026-12-09"
+    },
+    {
+      "day": "Thursday",
+      "format": "carousel",
+      "pillar": "myth_vs_history",
+      "title": "The Real Witch Trials Record",
+      "hook": "Court transcripts from 1590 reveal what actually happened",
+      "angle": "Comparing trial records with popular theatrical witch myths",
+      "why_now": "Correction of popular folklore through primary judicial archives.",
+      "facts": [
+        "The North Berwick witch trials in Scotland began in 1590 under King James VI.",
+        "King James VI personally interrogated accused practitioners of weather-raising magic.",
+        "Torture was legally regulated by the Privy Council in Scotland during trials.",
+        "Court clerks recorded confessions verbatim in the Justiciary Court records.",
+        "The Daemonologie treatise was published by James VI in Edinburgh in 1597."
+      ],
+      "related_route": "/witchcraft-folk-magic/traditional-witchcraft",
+      "question": "In what year was James VI's Daemonologie published?",
+      "id": "2026-12-05-6",
+      "date": "2026-12-10"
+    },
+    {
+      "day": "Friday",
+      "format": "reel",
+      "pillar": "forbidden_library",
+      "title": "The Forbidden Library No. 3: The Ripley Scroll",
+      "hook": "Alchemical scrolls stretch fourteen feet of terrifying imagery",
+      "angle": "Detailed breakdown of the 15th-century alchemical Ripley Scroll",
+      "why_now": "Continuing our acclaimed manuscript series on rare occult artifacts.",
+      "facts": [
+        "The Ripley Scroll is an alchemical manuscript dating to the 15th century.",
+        "It is attributed to the English alchemist George Ripley, who died in 1490.",
+        "Original copies and early duplicates are held in the British Library and Corpus Christi College.",
+        "The scroll measures over six meters in length and depicts the creation of the Philosopher's Stone.",
+        "The final panel depicts the black dragon consuming its tail in putrefaction."
+      ],
+      "related_route": "/hermeticism-alchemy/alchemy",
+      "question": "In what century was the Ripley Scroll created?",
+      "id": "2026-12-05-7",
+      "date": "2026-12-11"
+    }
+  ]
+}
