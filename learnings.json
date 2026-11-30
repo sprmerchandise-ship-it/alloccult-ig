@@ -1,20 +1,24 @@
 {
   "top_sections": [
+    "myth_vs_history",
     "Section 15",
-    "Section 4",
-    "Section 7"
+    "cosmic_calendar"
   ],
   "section_avg": {
-    "Section 1": 1.0,
-    "Section 2": 1.5,
-    "Section 7": 43.0,
-    "Section 15": 108.0,
+    "Section 1": 4.0,
+    "Section 2": 3.0,
+    "Section 7": 46.3,
+    "Section 15": 112.0,
     "Section 10": 0.5,
-    "Section 4": 77.0,
-    "Section 11": 2.0,
-    "Section 9": 1.5,
+    "Section 4": 41.0,
+    "Section 11": 5.0,
+    "Section 9": 6.0,
     "Section 13": 0.0,
-    "Section 8": 1.0
+    "Section 8": 1.0,
+    "myth_vs_history": 609.3,
+    "behind_the_trend": 103.3,
+    "forbidden_library": 3.0,
+    "cosmic_calendar": 105.0
   },
-  "updated": 1795459749
+  "updated": 1796067248
 }
