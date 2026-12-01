@@ -1,0 +1,185 @@
+{
+  "id": "013-find-your-sign-s-herb-in-culpeper-s-herb",
+  "status": "approved",
+  "title": "Find Your Sign's Herb in Culpeper's Herbal",
+  "route": "/plant-magic-herbalism/occult-herbalism",
+  "section": "find_yours",
+  "plan_id": "2026-11-28-4",
+  "date": "2026-12-01",
+  "series": "Find Yours",
+  "question": "What's your sign, and do you grow its herb?",
+  "facts": [
+    "Nicholas Culpeper published The English Physitian in 1652, naming a ruling planet for each herb",
+    "Classical rulers: Aries and Scorpio, Mars; Taurus and Libra, Venus; Gemini and Virgo, Mercury; Cancer, the Moon; Leo, the Sun; Sagittarius and Pisces, Jupiter; Capricorn and Aquarius, Saturn",
+    "Culpeper calls garlic and wormwood herbs of Mars",
+    "Mugwort and vervain he gives to Venus; valerian to Mercury; lettuce to the Moon",
+    "St John's wort and rosemary he places under the Sun; sage under Jupiter; comfrey under Saturn",
+    "Culpeper wrote in English so ordinary people could treat themselves without paying physicians"
+  ],
+  "slides": [
+    {
+      "text": "A 1652 herbal assigns a herb to your sign",
+      "image_query": "Nicholas Culpeper",
+      "reject": [],
+      "image": {
+        "key": "wellcome:sv3hdhpk",
+        "url": "https://iiif.wellcomecollection.org/image/V0001379ER/full/1600,/0/default.jpg",
+        "title": "Nicholas Culpeper. Line engraving, 1652.",
+        "credit": "Nicholas Culpeper. Line engraving, 1652. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "The English Physitian",
+      "text": "A 1652 herbal assigns a herb to your sign. Nicholas Culpeper mapped the heavens onto the earth.",
+      "image_query": "Nicholas Culpeper",
+      "reject": [],
+      "image": {
+        "key": "wellcome:akcyp33y",
+        "url": "https://iiif.wellcomecollection.org/image/L0063984/full/1600,/0/default.jpg",
+        "title": "The English physician / [Nicholas Culpeper].",
+        "credit": "The English physician / [Nicholas Culpeper]. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "Planetary Rulers",
+      "text": "Culpeper published The English Physitian in 1652, naming a ruling planet for each medicinal herb.",
+      "image_query": "herbal woodcut",
+      "reject": [],
+      "image": {
+        "key": "wellcome:avwwtx4a",
+        "url": "https://iiif.wellcomecollection.org/image/L0002721/full/1600,/0/default.jpg",
+        "title": "The zodiac man. Watercolour painting by a Persian artist.",
+        "credit": "The zodiac man. Watercolour painting by a Persian artist. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "Mars",
+      "text": "Aries and Scorpio answer to Mars. Culpeper calls pungent garlic and bitter wormwood herbs of Mars.",
+      "image_query": "Mars astrological sign",
+      "reject": [],
+      "image": {
+        "key": "wellcome:rzxz8xxg",
+        "url": "https://iiif.wellcomecollection.org/image/V0024863/full/1600,/0/default.jpg",
+        "title": "Mars in his chariot. Engraving by J. Sadeler after M. de Vos.",
+        "credit": "Mars in his chariot. Engraving by J. Sadeler after M. de Vos. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "Venus",
+      "text": "Taurus and Libra answer to Venus. Mugwort and sacred vervain he gives directly to Venus.",
+      "image_query": "Venus astrological sign",
+      "reject": [],
+      "image": {
+        "key": "wellcome:tux5jmb3",
+        "url": "https://iiif.wellcomecollection.org/image/V0049112/full/1600,/0/default.jpg",
+        "title": "The garden of Venus: Venus surrounded by many cupids who climb trees and a herm. Etching by P. Testa.",
+        "credit": "The garden of Venus: Venus surrounded by many cupids who climb trees and a herm. Etching by P. Testa. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "Mercury and Moon",
+      "text": "Gemini and Virgo claim valerian under Mercury. Cancer holds cooling lettuce placed under the Moon.",
+      "image_query": "Mercury astrological sign",
+      "reject": [],
+      "image": {
+        "key": "wellcome:yx4m8vhk",
+        "url": "https://iiif.wellcomecollection.org/image/V0025625/full/1600,/0/default.jpg",
+        "title": "A red-faced king stands in a red robe, flanked by a queen and the deity Mercury in green clothes; representing a stage in the process of alchemy. Coloured etching, ca. 18th century.",
+        "credit": "A red-faced king stands in a red robe, flanked by a queen and the deity Mercury in green clothes; representing a stage in the process of alchemy. Coloured etching, ca. 18th century. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "The Sun",
+      "text": "Leo claims solar dominion. St John's wort and fragrant rosemary he places firmly under the Sun.",
+      "image_query": "Sun astrological symbol",
+      "reject": [],
+      "image": {
+        "key": "wellcome:tfjvftuc",
+        "url": "https://iiif.wellcomecollection.org/image/V0024872ER/full/1600,/0/default.jpg",
+        "title": "Astronomy: Apollo as the Sun god with his bow and arrow, an angel above, looking heavenward. Engraving by N. Dorigny, 1695, after Raphael, 1516.",
+        "credit": "Astronomy: Apollo as the Sun god with his bow and arrow, an angel above, looking heavenward. Engraving by N. Dorigny, 1695, after Raphael, 1516. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "Jupiter and Saturn",
+      "text": "Sagittarius and Pisces take healing sage under Jupiter. Capricorn and Aquarius take comfrey under Saturn.",
+      "image_query": "Saturn astrological sign",
+      "reject": [],
+      "image": {
+        "key": "wellcome:mjz7rzf7",
+        "url": "https://iiif.wellcomecollection.org/image/V0007523ER/full/1600,/0/default.jpg",
+        "title": "The god Jupiter flanked by two scholars with winged heads and glasses. Engraving by E. Delaune, ca. 1560.",
+        "credit": "The god Jupiter flanked by two scholars with winged heads and glasses. Engraving by E. Delaune, ca. 1560. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "Forbidden Knowledge",
+      "text": "Culpeper wrote in English so ordinary people could treat themselves without paying greedy physicians.",
+      "image_query": "17th century book",
+      "reject": [],
+      "image": {
+        "key": "wellcome:ta7qgy3y",
+        "url": "https://iiif.wellcomecollection.org/image/V0016051/full/1600,/0/default.jpg",
+        "title": "A physician examining a urine specimen and referring to a book. Engraving by J. Balzer after D. Teniers, the younger.",
+        "credit": "A physician examining a urine specimen and referring to a book. Engraving by J. Balzer after D. Teniers, the younger. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "Find Yours",
+      "text": "What's your sign, and do you grow its herb?",
+      "image_query": "botanical illustration",
+      "reject": [],
+      "image": {
+        "key": "wellcome:cmbgc2jc",
+        "url": "https://iiif.wellcomecollection.org/image/L0009937/full/1600,/0/default.jpg",
+        "title": "The magnetic and botanic family physician, and domestic practice of natural medicine : with illustrations showing various phases of mesmeric treatment, including full and concise instruction in mesmerism, curative magnetism, massage, and medical botany / by D. Younger.",
+        "credit": "The magnetic and botanic family physician, and domestic practice of natural medicine : with illustrations showing various phases of mesmeric treatment, including full and concise instruction in mesmerism, curative magnetism, massage, and medical botany / by D. Younger. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    }
+  ],
+  "caption": "A 1652 herbal assigns a herb to your sign through the ancient system of planetary rulers.\nNicholas Culpeper published The English Physitian to map the heavens onto earthly medicine.\nAries and Scorpio answer to Mars with garlic and wormwood.\nTaurus and Libra claim Venus through mugwort and vervain.\nGemini and Virgo take valerian under Mercury.\nCancer holds lettuce under the Moon.\nLeo takes St John's wort and rosemary under the Sun.\nSagittarius and Pisces claim sage under Jupiter.\nCapricorn and Aquarius take comfrey under Saturn.\nCulpeper wrote in English so the common folk could heal without physicians.\nWhat's your sign, and do you grow its herb?\nSave this for later.\nMore in the Forbidden Library: alloccult.com/plant-magic-herbalism/occult-herbalism",
+  "hashtags": [
+    "occult",
+    "herbalism",
+    "astrology",
+    "culpeper",
+    "plantmagic",
+    "esoteric",
+    "herbs",
+    "magic",
+    "forbiddenknowledge",
+    "witchcraft",
+    "herbal",
+    "planets"
+  ],
+  "slide_files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg",
+    "09.jpg",
+    "10.jpg",
+    "11.jpg"
+  ],
+  "review_log": [
+    {
+      "round": 1,
+      "approved": true,
+      "summary": "All slides and caption are historically accurate, matching Nicholas Culpeper's 1652 The English Physitian, with valid Wellcome Collection images and correct formatting."
+    }
+  ]
+}
