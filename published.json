@@ -180,5 +180,12 @@
     "ref": "The Necromancy Rite Hidden in The Odyssey",
     "section": "behind_the_trend",
     "ts": 1795999623
+  },
+  {
+    "id": "18119282450127326",
+    "kind": "lore",
+    "ref": "/plant-magic-herbalism/occult-herbalism",
+    "section": "find_yours",
+    "ts": 1796099372
   }
 ]

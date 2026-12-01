@@ -1,6 +1,6 @@
 {
   "id": "013-find-your-sign-s-herb-in-culpeper-s-herb",
-  "status": "approved",
+  "status": "posted",
   "title": "Find Your Sign's Herb in Culpeper's Herbal",
   "route": "/plant-magic-herbalism/occult-herbalism",
   "section": "find_yours",
@@ -181,5 +181,7 @@
       "approved": true,
       "summary": "All slides and caption are historically accurate, matching Nicholas Culpeper's 1652 The English Physitian, with valid Wellcome Collection images and correct formatting."
     }
-  ]
+  ],
+  "media_id": "18119282450127326",
+  "posted_at": 1796099372
 }
