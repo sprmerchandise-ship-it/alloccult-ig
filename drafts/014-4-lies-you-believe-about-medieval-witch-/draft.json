@@ -1,0 +1,162 @@
+{
+  "id": "014-4-lies-you-believe-about-medieval-witch-",
+  "status": "approved",
+  "title": "4 Lies You Believe About Medieval Witch Trials",
+  "route": "/hidden-history/suppressed-history",
+  "section": "myth_vs_history",
+  "plan_id": "2026-11-28-6",
+  "date": "2026-12-03",
+  "series": "Myth vs History",
+  "question": "Which myth did you fall for?",
+  "facts": [
+    "The great witch hunts were early modern, peaking about 1560–1660, not medieval",
+    "The Malleus Maleficarum was written by Heinrich Kramer and first printed in 1486",
+    "In England convicted witches were hanged, not burned",
+    "At Salem in 1692, 19 people were hanged and Giles Corey was pressed to death; none were burned",
+    "In Iceland most of those executed for witchcraft were men",
+    "The Holy Roman Empire's Carolina law code of 1532 required evidence before torture could be used"
+  ],
+  "slides": [
+    {
+      "text": "Most of what you know about witch trials is wrong",
+      "image_query": "witch trial woodcut",
+      "reject": [],
+      "image": {
+        "key": "wellcome:y4636s4e",
+        "url": "https://iiif.wellcomecollection.org/image/L0000812/full/1600,/0/default.jpg",
+        "title": "Matthew Hopkins, Witch-finder.",
+        "credit": "Matthew Hopkins, Witch-finder. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "MYTH: Witches were burned in England",
+      "text": "History: English law under the 1604 Witchcraft Act prescribed hanging, not burning, for convicted practitioners. Burning was reserved for treason.",
+      "image_query": "witch trial woodcut",
+      "reject": [],
+      "image": {
+        "key": "wellcome:qz587s2a",
+        "url": "https://iiif.wellcomecollection.org/image/V0019015/full/1600,/0/default.jpg",
+        "title": "Julian Cox of Taunton and a man sit smoking by the hearth; a toad is by the feet of the man. Woodcut.",
+        "credit": "Julian Cox of Taunton and a man sit smoking by the hearth; a toad is by the feet of the man. Woodcut. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "MYTH: Salem witches were burned",
+      "text": "History: Court records from 1692 show 19 individuals were hanged and Giles Corey was pressed to death. None were burned at the stake.",
+      "image_query": "salem court document",
+      "reject": [
+        "wellcome:r8btg9d8",
+        "wellcome:jdmmb7tq",
+        "wellcome:ftsmdrzq",
+        "wellcome:mjp84b4u",
+        "wellcome:d3v9c2v7",
+        "wellcome:d59ueh8y",
+        "wellcome:ehct97vy",
+        "wellcome:tjs57rsu",
+        "wellcome:k7ungc2w",
+        "wellcome:gx4y3yaj",
+        "wellcome:b5a97fam",
+        "wellcome:j4wa2c3s",
+        "wellcome:mw5cdqet",
+        "wellcome:vznjd745",
+        "wellcome:r4tbkukb",
+        "wellcome:z8zwdby5"
+      ],
+      "image": null
+    },
+    {
+      "kicker": "MYTH: Trials happened in the Middle Ages",
+      "text": "History: The great European hunts peaked between 1560 and 1660, firmly in the early modern period, long after the medieval era.",
+      "image_query": "malleus maleficarum page",
+      "reject": [],
+      "image": {
+        "key": "wellcome:nznsz44x",
+        "url": "https://iiif.wellcomecollection.org/image/L0000980/full/1600,/0/default.jpg",
+        "title": "Mallevs maleficarvm, maleficas et earvm hæresim frameā conterens, ex variis avctoribvs compilatvs. Et in quatuor tomos iusté distributus, qvorvm dvo priores vanas dæmonvm versutias, præstigiosas eorum delusiones, superstitiosas strigimagarum cæremonias, horrendos etiam cum illis congressus; exactam denique tam pestiferæ sectæ disquisitionem, & punitionem complectuntur. Tertius praxim exorcistarum ad dæmonum, & strigimagarum maleficia de Christi fidelibus pellenda; quartus verò artem doctrinalem, benedictionalem, & exorcismalem continent ... / [Heinrich Institoris].",
+        "credit": "Mallevs maleficarvm, maleficas et earvm hæresim frameā conterens, ex variis avctoribvs compilatvs. Et in quatuor tomos iusté distributus, qvorvm dvo priores vanas dæmonvm versutias, præstigiosas eorum delusiones, superstitiosas strigimagarum cæremonias, horrendos etiam cum illis congressus; exactam denique tam pestiferæ sectæ disquisitionem, & punitionem complectuntur. Tertius praxim exorcistarum ad dæmonum, & strigimagarum maleficia de Christi fidelibus pellenda; quartus verò artem doctrinalem, benedictionalem, & exorcismalem continent ... / [Heinrich Institoris]. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "MYTH: Most victims were women everywhere",
+      "text": "History: In Iceland, judicial records from the 17th century reveal that the vast majority of those executed for witchcraft were men.",
+      "image_query": "icelandic magic stave",
+      "reject": [
+        "wellcome:tyy27etc",
+        "wellcome:r6f37tzk",
+        "wellcome:jvbk2q2w",
+        "wellcome:a4vy5sj6",
+        "wellcome:rqruvh97",
+        "wellcome:jpr4n7f7",
+        "wellcome:e8bh5u3h",
+        "wellcome:kygqf7yw",
+        "wellcome:m6ntmgef",
+        "wellcome:rbh946y3",
+        "wellcome:ff3m45j2",
+        "wellcome:y3zgczdp",
+        "wellcome:dwkxvy29",
+        "wellcome:yxgrnf46",
+        "wellcome:dbfce5ge",
+        "wellcome:ghhqbptx"
+      ],
+      "image": null
+    },
+    {
+      "kicker": "MYTH: Torture was completely unregulated",
+      "text": "History: The Holy Roman Empire's Constitutio Criminalis Carolina of 1532 strictly required concrete evidence before judicial torture could legally begin.",
+      "image_query": "inquisition torture instrument",
+      "reject": [
+        "wellcome:ac2k7g8x",
+        "wellcome:auj94n2g",
+        "wellcome:cy8d9aa5",
+        "wellcome:hr8g5tbz",
+        "wellcome:mb49vm3g",
+        "wellcome:qbfannrv",
+        "wellcome:qmp6heb2",
+        "wellcome:yje624m2",
+        "wellcome:qjqx7ct4",
+        "wellcome:sqbknrfy",
+        "wellcome:uuvh76ah",
+        "wellcome:fb58x5mg",
+        "wellcome:dmhuvsfp",
+        "wellcome:d93bxrxd",
+        "wellcome:hgqbmyqf",
+        "wellcome:p9962gcb"
+      ],
+      "image": null
+    }
+  ],
+  "caption": "Most of what you know about witch trials is wrong.\nPopular imagination paints a picture of medieval burnings and endless persecution.\nActual inquisitorial records tell a vastly different story.\nFrom execution methods in England to the demographic reality in Iceland.\nHistory is far stranger than fiction.\nWhich myth did you fall for?\nSave this for later.\nMore in the Forbidden Library: alloccult.com/hidden-history/suppressed-history",
+  "hashtags": [
+    "witchtrials",
+    "forbiddenhistory",
+    "occulthistory",
+    "historicalfacts",
+    "earlymodern",
+    "salemwitchtrials",
+    "inquisition",
+    "darkhistory",
+    "esotericknowledge",
+    "witchcraft",
+    "historicalarchives",
+    "alloccult"
+  ],
+  "slide_files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "review_log": [
+    {
+      "round": 1,
+      "approved": true,
+      "summary": "The carousel is historically accurate, well-designed, and follows the specified aesthetic guidelines."
+    }
+  ]
+}
