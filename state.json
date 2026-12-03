@@ -1,5 +1,5 @@
 {
-  "counter": 88,
+  "counter": 89,
   "posted_products": [
     15404881543543,
     15404883411319,
@@ -90,16 +90,17 @@
     "/hermeticism-alchemy/alchemy",
     "/ceremonial-magic/enochian-magic",
     "/ceremonial-magic/angelology",
-    "/plant-magic-herbalism/occult-herbalism"
+    "/plant-magic-herbalism/occult-herbalism",
+    "/hidden-history/suppressed-history"
   ],
   "recent_sections": [
-    "Section 2",
     "Section 8",
     "Section 9",
     "Section 10",
     "behind_the_trend",
     "forbidden_library",
     "Section 4",
-    "find_yours"
+    "find_yours",
+    "myth_vs_history"
   ]
 }
