@@ -1,160 +1,160 @@
 {
-  "generated": "2026-11-30T20:33:10+00:00",
+  "generated": "2026-12-03T09:31:15+00:00",
   "lookback_days": 30,
   "accounts_scanned": 28,
   "posts_analysed": 204,
   "format_summary": {
     "REEL": {
       "posts": 63,
-      "median_engagement_rate": 0.002
+      "median_engagement_rate": 0.00245
     },
     "IMAGE": {
-      "posts": 72,
-      "median_engagement_rate": 0.00122
+      "posts": 71,
+      "median_engagement_rate": 0.00136
     },
     "CAROUSEL_ALBUM": {
-      "posts": 69,
-      "median_engagement_rate": 0.00317
+      "posts": 70,
+      "median_engagement_rate": 0.00324
     }
   },
   "accounts": [
     {
       "handle": "sacredknowledgetarot",
-      "followers": 15222,
-      "media_count": 539,
-      "posts_in_window": 2,
-      "median_engagement_rate": 0.0362
-    },
-    {
-      "handle": "museumofmagicfortunewitchcraft",
-      "followers": 23493,
-      "media_count": 246,
-      "posts_in_window": 3,
-      "median_engagement_rate": 0.01639
+      "followers": 15236,
+      "media_count": 542,
+      "posts_in_window": 5,
+      "median_engagement_rate": 0.01713
     },
     {
       "handle": "curio_esoterica",
-      "followers": 109322,
+      "followers": 109318,
       "media_count": 889,
       "posts_in_window": 1,
-      "median_engagement_rate": 0.00748
+      "median_engagement_rate": 0.00801
+    },
+    {
+      "handle": "thegingerwitchhaus",
+      "followers": 63044,
+      "media_count": 1040,
+      "posts_in_window": 9,
+      "median_engagement_rate": 0.00725
     },
     {
       "handle": "darklydivinecrystals",
-      "followers": 97936,
-      "media_count": 843,
-      "posts_in_window": 10,
-      "median_engagement_rate": 0.00685
+      "followers": 97898,
+      "media_count": 844,
+      "posts_in_window": 11,
+      "median_engagement_rate": 0.00687
     },
     {
       "handle": "grimoiresontape",
-      "followers": 9614,
+      "followers": 9617,
       "media_count": 1479,
       "posts_in_window": 2,
       "median_engagement_rate": 0.00681
     },
     {
-      "handle": "thegingerwitchhaus",
-      "followers": 63026,
-      "media_count": 1040,
-      "posts_in_window": 12,
-      "median_engagement_rate": 0.00614
+      "handle": "occult.afflecks",
+      "followers": 26701,
+      "media_count": 950,
+      "posts_in_window": 11,
+      "median_engagement_rate": 0.00592
     },
     {
       "handle": "museum_of_witchcraft_and_magic",
-      "followers": 123129,
+      "followers": 123193,
       "media_count": 2051,
-      "posts_in_window": 10,
-      "median_engagement_rate": 0.00584
-    },
-    {
-      "handle": "occult.afflecks",
-      "followers": 26707,
-      "media_count": 949,
-      "posts_in_window": 10,
-      "median_engagement_rate": 0.00549
+      "posts_in_window": 8,
+      "median_engagement_rate": 0.00573
     },
     {
       "handle": "theionpublishing",
-      "followers": 8175,
+      "followers": 8171,
       "media_count": 216,
       "posts_in_window": 1,
-      "median_engagement_rate": 0.0044
+      "median_engagement_rate": 0.00477
     },
     {
       "handle": "grimoiremagic",
-      "followers": 128202,
+      "followers": 128194,
       "media_count": 1219,
       "posts_in_window": 3,
       "median_engagement_rate": 0.00339
     },
     {
       "handle": "darkstarmagick",
-      "followers": 13470,
+      "followers": 13472,
       "media_count": 1726,
       "posts_in_window": 1,
-      "median_engagement_rate": 0.00312
+      "median_engagement_rate": 0.00319
     },
     {
-      "handle": "witchcraftspellsmagick",
-      "followers": 41819,
-      "media_count": 643,
-      "posts_in_window": 25,
-      "median_engagement_rate": 0.00244
+      "handle": "museumofmagicfortunewitchcraft",
+      "followers": 23547,
+      "media_count": 248,
+      "posts_in_window": 5,
+      "median_engagement_rate": 0.00255
     },
     {
       "handle": "etherealuniversityy",
-      "followers": 99515,
+      "followers": 99468,
       "media_count": 6,
       "posts_in_window": 5,
-      "median_engagement_rate": 0.0024
+      "median_engagement_rate": 0.00245
+    },
+    {
+      "handle": "witchcraftspellsmagick",
+      "followers": 42007,
+      "media_count": 649,
+      "posts_in_window": 25,
+      "median_engagement_rate": 0.00214
     },
     {
       "handle": "folklorehouse",
-      "followers": 4474,
+      "followers": 4472,
       "media_count": 1016,
       "posts_in_window": 16,
       "median_engagement_rate": 0.00213
     },
     {
       "handle": "amsterdamhermetica",
-      "followers": 25643,
+      "followers": 25731,
       "media_count": 1791,
-      "posts_in_window": 20,
-      "median_engagement_rate": 0.00131
+      "posts_in_window": 19,
+      "median_engagement_rate": 0.00159
     },
     {
       "handle": "offcultclothing",
-      "followers": 40868,
+      "followers": 40889,
       "media_count": 190,
       "posts_in_window": 3,
       "median_engagement_rate": 0.00125
     },
     {
       "handle": "theesotericwitch",
-      "followers": 12590,
-      "media_count": 1634,
+      "followers": 12589,
+      "media_count": 1640,
       "posts_in_window": 25,
-      "median_engagement_rate": 0.00111
+      "median_engagement_rate": 0.00119
     },
     {
       "handle": "occultgurukul",
-      "followers": 68663,
-      "media_count": 2015,
+      "followers": 68802,
+      "media_count": 2018,
       "posts_in_window": 25,
       "median_engagement_rate": 0.00103
     },
     {
       "handle": "tarotntia1111",
-      "followers": 222959,
+      "followers": 222807,
       "media_count": 649,
-      "posts_in_window": 5,
+      "posts_in_window": 4,
       "median_engagement_rate": 0.00031
     },
     {
       "handle": "thehoodwitch",
-      "followers": 480956,
-      "media_count": 4033,
+      "followers": 480940,
+      "media_count": 4034,
       "posts_in_window": 25,
       "median_engagement_rate": 0.00017
     },
@@ -167,49 +167,49 @@
     },
     {
       "handle": "mysticbarbarism",
-      "followers": 54481,
+      "followers": 54466,
       "media_count": 365,
       "posts_in_window": 0,
       "median_engagement_rate": null
     },
     {
       "handle": "wiccantips",
-      "followers": 381595,
+      "followers": 381501,
       "media_count": 1076,
       "posts_in_window": 0,
       "median_engagement_rate": null
     },
     {
       "handle": "craftingwitch",
-      "followers": 376313,
+      "followers": 376202,
       "media_count": 77,
       "posts_in_window": 0,
       "median_engagement_rate": null
     },
     {
       "handle": "thewitchyaesthetic",
-      "followers": 16142,
+      "followers": 16141,
       "media_count": 625,
       "posts_in_window": 0,
       "median_engagement_rate": null
     },
     {
       "handle": "mythology_of_vikings",
-      "followers": 129525,
+      "followers": 129497,
       "media_count": 831,
       "posts_in_window": 0,
       "median_engagement_rate": null
     },
     {
       "handle": "occultus_official",
-      "followers": 18133,
+      "followers": 18131,
       "media_count": 1078,
       "posts_in_window": 0,
       "median_engagement_rate": null
     },
     {
       "handle": "oc.cult.co",
-      "followers": 27019,
+      "followers": 27009,
       "media_count": 959,
       "posts_in_window": 0,
       "median_engagement_rate": null
@@ -218,166 +218,166 @@
   "top_posts": [
     {
       "handle": "occult.afflecks",
-      "permalink": "https://www.instagram.com/reel/DfmhdJdxLrC/",
-      "timestamp": "2026-11-11T12:52:27+0000",
-      "format": "REEL",
-      "likes": 12953,
-      "comments": 210,
-      "likes_hidden": false,
-      "caption": "Behind the counter it is…\n\nOur resident FOB fan Alyssa won the war btw. Anyone else?🖤",
-      "engagement_rate": 0.49287,
-      "vs_account_median": 89.78
-    },
-    {
-      "handle": "occult.afflecks",
       "permalink": "https://www.instagram.com/reel/DgPeE3CxybN/",
       "timestamp": "2026-11-27T10:31:08+0000",
       "format": "REEL",
-      "likes": 12201,
-      "comments": 37,
+      "likes": 13334,
+      "comments": 40,
       "likes_hidden": false,
       "caption": "How many faves can you spot?🤔\n\nFind this tree in our afflecks_manchester shop, bonus points if you take a pic with it ghouls!",
-      "engagement_rate": 0.45823,
-      "vs_account_median": 83.47
+      "engagement_rate": 0.50088,
+      "vs_account_median": 84.61
+    },
+    {
+      "handle": "occult.afflecks",
+      "permalink": "https://www.instagram.com/reel/DfmhdJdxLrC/",
+      "timestamp": "2026-11-11T12:52:27+0000",
+      "format": "REEL",
+      "likes": 12976,
+      "comments": 211,
+      "likes_hidden": false,
+      "caption": "Behind the counter it is…\n\nOur resident FOB fan Alyssa won the war btw. Anyone else?🖤",
+      "engagement_rate": 0.49388,
+      "vs_account_median": 83.43
     },
     {
       "handle": "thegingerwitchhaus",
       "permalink": "https://www.instagram.com/reel/DgDjvkHybI2/",
       "timestamp": "2026-11-22T19:30:07+0000",
       "format": "REEL",
-      "likes": 4537,
+      "likes": 4548,
       "comments": 42,
       "likes_hidden": false,
       "caption": "#thanksgiving #thanksgivingvibes #happythanksgiving #turkeyday #thanksgivingvibes❤️🙏",
-      "engagement_rate": 0.07265,
-      "vs_account_median": 11.83
+      "engagement_rate": 0.07281,
+      "vs_account_median": 10.04
     },
     {
       "handle": "occult.afflecks",
       "permalink": "https://www.instagram.com/p/DfUq3BiReNl/",
       "timestamp": "2026-11-04T14:30:36+0000",
       "format": "IMAGE",
-      "likes": 1339,
+      "likes": 1338,
       "comments": 468,
       "likes_hidden": false,
       "caption": "*COMPETITION CLOSED* \n\nWHO WANTS A LIFE SIZE CUTOUT OF EDWARD OR JACOB?🧛\n\nWe’re giving away these to two of our lucky followers! All you have to do to enter is…\n\n🐺 Be FOLLOWING occult.afflecks \n🐺 LIKE this post\n🐺 COMMENT if you’re Team Edward or Team Jacob\n🐺 SHARE or REPOST for an extra entry!\n\nWe’re going to choose the two winners at random a week today 11/11/26.\n\nGood Luck Locas!\n\n*UK Only*",
-      "engagement_rate": 0.06766,
-      "vs_account_median": 12.32
+      "engagement_rate": 0.06764,
+      "vs_account_median": 11.43
     },
     {
       "handle": "sacredknowledgetarot",
       "permalink": "https://www.instagram.com/reel/DgBO_sVzQe7/",
       "timestamp": "2026-11-21T21:51:36+0000",
       "format": "REEL",
-      "likes": 799,
-      "comments": 79,
+      "likes": 812,
+      "comments": 80,
       "likes_hidden": false,
       "caption": "Just finished filming for the day, and my studio was freezing! \n\nI thought I’d share a little behind the scenes glimpse of my walk home after a long day of readings.\n\nFrom my studio to home, surrounded by the beautiful mountains and fresh, cold air. ❤️\n\nA little piece of my world outside the cards.\n\nRhea 🏔️✨\n\n#behindthereading #sacredknowledgetarot #tarotlife #livingmybestlife❤️ #mountianliving",
-      "engagement_rate": 0.05768,
-      "vs_account_median": 1.59
+      "engagement_rate": 0.05855,
+      "vs_account_median": 3.42
     },
     {
       "handle": "museumofmagicfortunewitchcraft",
       "permalink": "https://www.instagram.com/p/Df-NhsRCDZh/",
       "timestamp": "2026-11-20T17:39:01+0000",
       "format": "CAROUSEL_ALBUM",
-      "likes": 1260,
+      "likes": 1287,
       "comments": 17,
       "likes_hidden": false,
       "caption": "After the name change of the museum, we have finally installed the new sign above the museum. It was hand painted with love by the museum's director Ash William Mills. \nJust as we had finished installing it the Sun shined right through Chalmers Close and onto the sign. It was such a magical moment that it felt like even the Gods were showing their approval 🌞.\n\nA BIG thank you to the museum team members whp pain stakingly helped install it today. \n\nAddress: 2 Chalmers Close, \n81 High Street, \nEdinburgh,\nEH1 1SS. \nWe are in the Close opposite the Museum of Childhood between the pharmacy and The Wee Gift Shop \n\n#witchcraftmuseum #magicmuseum #witchmuseum #witchcraft #occult",
-      "engagement_rate": 0.05436,
-      "vs_account_median": 3.32
+      "engagement_rate": 0.05538,
+      "vs_account_median": 21.72
     },
     {
       "handle": "darklydivinecrystals",
       "permalink": "https://www.instagram.com/p/DfUrKZckfLY/",
       "timestamp": "2026-11-04T14:29:53+0000",
       "format": "CAROUSEL_ALBUM",
-      "likes": 5144,
+      "likes": 5145,
       "comments": 121,
       "likes_hidden": false,
       "caption": "In case anyone has forgotten… \n\nWitchcraft is political. It always has been, it always will be. Proclaiming neutrality is still taking a stance on the wrong side of history. \n\nDarkly Divine Crystals is a safe space for all races, ethnicities, gender identities, sexual orientations & beliefs that DO NOT harm others or themselves. Bigotry will never be welcomed here on this witchy corner of the internet 😘 \n•\n•\n•\n#witchcraft #witchlife #witchcommunity #witchyways #paganwitch",
-      "engagement_rate": 0.05376,
-      "vs_account_median": 7.85
-    },
-    {
-      "handle": "tarotntia1111",
-      "permalink": "https://www.instagram.com/reel/DfNj_6PR9KW/",
-      "timestamp": "2026-11-01T20:18:03+0000",
-      "format": "REEL",
-      "likes": 11785,
-      "comments": 0,
-      "likes_hidden": false,
-      "caption": "❤️‍🔥 TWO HEARTS. ONE CONNECTION. BUT ARE THEY FEELING THE SAME THING? 🔮\n🔥DON’T MISS PART 2🔥\n\nWhat goes on in their mind when they think about you? What emotions are they holding back? And what does each of you truly feel about this connection?\n\nSometimes, what’s left unsaid reveals the most intriguing part of a connection. 👀\n\nIn this LIVE LOVE READING, we explore both partners’ feelings, emotional perspectives, thoughts about each other and the deeper dynamics surrounding their connection.\n\nBut here’s the interesting part… their feelings and their way of expressing them may tell two very different stories. 🗝️\n\nStay till the end. There’s more to this connection than what meets the eye.Don’t Miss Part 2\n\n✨ General collective reading. Take what resonates and leave what doesn’t.\nLove N Light,\nTarot N Tia 1111\n\n#LiveTarotReading #LoveReading #RelationshipTarot #tarotntia1111  #tiaram",
-      "engagement_rate": 0.05286,
-      "vs_account_median": 170.52
+      "engagement_rate": 0.05379,
+      "vs_account_median": 7.83
     },
     {
       "handle": "museum_of_witchcraft_and_magic",
       "permalink": "https://www.instagram.com/p/DfsSJEkAHGT/",
       "timestamp": "2026-11-13T18:33:01+0000",
       "format": "CAROUSEL_ALBUM",
-      "likes": 3271,
+      "likes": 3278,
       "comments": 22,
       "likes_hidden": false,
       "caption": "We are so excited to be able to share this stunning piece of carving by Bel Bucca, with our Patrons tomorrow. Also on display are Doreen Valiente’s two altar figures, carved by Bel in 1982, kindly on loan from the Doreen Valiente Foundation. doreenvalientefoundation belbucca #druidry #woodcarving #belbucca",
-      "engagement_rate": 0.02674,
-      "vs_account_median": 4.58
+      "engagement_rate": 0.02679,
+      "vs_account_median": 4.68
     },
     {
       "handle": "occultgurukul",
       "permalink": "https://www.instagram.com/reel/DgKjSWjvdWF/",
       "timestamp": "2026-11-25T12:40:24+0000",
       "format": "REEL",
-      "likes": 1623,
-      "comments": 11,
+      "likes": 1674,
+      "comments": 12,
       "likes_hidden": false,
       "caption": "Delhi, you are STILL not ready for this! ✨\n\nFor the very first time in 2026, Astro Arun Pandit Ji is coming LIVE & OFFLINE to Bharat Mandapam for RajVidya Adhyay 1: Astro Vastu Mahakumbh!\n\nWhere Astrology meets Vastu! Learn practical Astro Vastu techniques and remedies without renovation, experience a day full of wisdom, networking, and the powerful energy of Occult Gurukul.\n\n📒 Date: 13th December 2026 (Sunday)\n📍 Venue: Bharat Mandapam, New Delhi\n⏰ Time:10:00 AM – 6:00 PM\n\n🎟️ Book your tickets now! Link in Bio.\n\nDon't miss your chance to be part of this grand experience. \n\n#OccultGurukul #AstroArunPandit #BharatMandapam #AstroVastuMahakumbh #DelhiEvents",
-      "engagement_rate": 0.0238,
-      "vs_account_median": 23.11
+      "engagement_rate": 0.02451,
+      "vs_account_median": 23.8
     },
     {
       "handle": "thehoodwitch",
       "permalink": "https://www.instagram.com/p/DffhzcPmLH1/",
       "timestamp": "2026-11-08T19:39:45+0000",
       "format": "CAROUSEL_ALBUM",
-      "likes": 11008,
+      "likes": 11030,
       "comments": 28,
       "likes_hidden": false,
       "caption": "NEW MOON IN SCORPIO ♏️🌑\n\nThe second New Moon of fall arrives tonight, November 8, at 11:02 PM Pacific, bringing us face-to-face with our fears, buried emotions, and the things we’ve allowed to have power over us for far too long.\n\nScorpio doesn’t allow us to comfortably ignore what’s happening beneath the surface. This New Moon asks us to confront some uncomfortable truths about ourselves, our relationships, and what we’ve continued to tolerate long after knowing better.\n\nWith the New Moon squaring Mars in Leo, frustrations are running HIGH. We may feel ready to confront people, make drastic changes, or finally say what’s been on our minds. But with Mercury and Venus still retrograde until November 13, I encourage you to think before reacting. Not every situation requires an immediate response.\n\nThis New Moon is about taking our power back. We cannot undo the past, but we can decide how much longer we’re willing to let it dictate our lives.\n\nFor your magical work tonight, consider what you’ve been holding onto out of fear, and what needs to change.\n\nI’ve created a Scorpio New Moon Digital Grimoire with astrology, magical correspondences, an in-depth ritual, tarot spread, and journal prompts.\n\nDownload yours for $10 in my Patreon shop:\nPatreon.com/thehoodwitch\n\nIf my free astrology posts, rituals, and magical teachings have helped you, and you’d like to leave an offering to support my work:\n\n🖤 Venmo: thehoodwitch\n🖤 Cash App: $BigwitchEnergy\n\nThank you for supporting and helping me keep magical education accessible.\n\nHappy New Moon💋\n\n#Scorpio #ScorpioNewMoon #astrology #moonmagic #thehoodwitch",
-      "engagement_rate": 0.02295,
-      "vs_account_median": 135.0
-    },
-    {
-      "handle": "thegingerwitchhaus",
-      "permalink": "https://www.instagram.com/reel/Df0Jn5dSDPy/",
-      "timestamp": "2026-11-16T19:52:49+0000",
-      "format": "REEL",
-      "likes": 1196,
-      "comments": 13,
-      "likes_hidden": false,
-      "caption": "#hekate #hecate #hekatesnight #hecatesnight #witches",
-      "engagement_rate": 0.01918,
-      "vs_account_median": 3.12
+      "engagement_rate": 0.02299,
+      "vs_account_median": 135.24
     },
     {
       "handle": "witchcraftspellsmagick",
       "permalink": "https://www.instagram.com/p/Df4W7wckfhO/",
       "timestamp": "2026-11-18T11:06:03+0000",
       "format": "IMAGE",
-      "likes": 774,
+      "likes": 919,
       "comments": 1,
       "likes_hidden": false,
       "caption": "✦ Do you harvest and dry your own herbs?\n\nRosemary, thyme and sage can be tied into small bundles and hung somewhere warm, dry and airy. \n\nGather them on a dry day, once the dew has lifted, and let them dry fully before storing them in labelled jars. \n\nThen they’re ready to reach for in your cooking, spells or seasonal rituals.\n\nWhich herbs do you prefer for your practice?\n\nThe Practicing Witch Diary 2027 – Book of Shadows includes pages for plant witchery, as well as space to record your spells and rituals. Look inside at witchcraftspellsmagick.com (link in bio). Available in Northern and Southern Hemisphere editions.\n\nBlessed Be,\nBec Black 🖤\n\n#ThePracticingWitch #WitchDiary2027 #PlantWitchery #HerbMagick WitchcraftSpellsMagick",
-      "engagement_rate": 0.01853,
-      "vs_account_median": 7.59
+      "engagement_rate": 0.0219,
+      "vs_account_median": 10.23
+    },
+    {
+      "handle": "thegingerwitchhaus",
+      "permalink": "https://www.instagram.com/reel/Df0Jn5dSDPy/",
+      "timestamp": "2026-11-16T19:52:49+0000",
+      "format": "REEL",
+      "likes": 1200,
+      "comments": 13,
+      "likes_hidden": false,
+      "caption": "#hekate #hecate #hekatesnight #hecatesnight #witches",
+      "engagement_rate": 0.01924,
+      "vs_account_median": 2.65
+    },
+    {
+      "handle": "sacredknowledgetarot",
+      "permalink": "https://www.instagram.com/reel/DgV_FdTv0FF/",
+      "timestamp": "2026-11-29T23:15:42+0000",
+      "format": "REEL",
+      "likes": 250,
+      "comments": 24,
+      "likes_hidden": false,
+      "caption": "A little glimpse into my day. My hubby holding my hand and helping me up the hill to the studio so I can film. I love these little moments with him. So much love is found in the simplest things we do for each other. ❤️\n\n#littlemoments #loveandsupport #marriedlife #gratefulheart #bettertogether",
+      "engagement_rate": 0.01798,
+      "vs_account_median": 1.05
     },
     {
       "handle": "thehoodwitch",
       "permalink": "https://www.instagram.com/p/Dfp7JUnmBlR/",
       "timestamp": "2026-11-12T20:33:36+0000",
       "format": "CAROUSEL_ALBUM",
-      "likes": 8190,
+      "likes": 8189,
       "comments": 194,
       "likes_hidden": false,
       "caption": "Time to pay up. LMAOOOO. 😂😂😂\n\nAfter 13 years of The Hoodwitch, I think it’s fair to say that I innovated an entirely new visual language and style of storytelling that has influenced a generation of witches, creatives, influencers, brands, and even television series.\n\nLooking back at these images, from my Vogue feature with marjon_carlos to my refinery29 installation, I’m reminded of just how much of what you see in the world of modern witchcraft today has been influenced by the work I’ve created over the years. The photography, the imagery, the aesthetics, the way we tell stories about magic. I’ve watched so much of it become part of the mainstream.\n\nI’ve loved watching my own work evolve, too. From my early obsession with crystals and beautiful altars to exploring my shadow, confronting the uncomfortable parts of myself, and developing a much deeper relationship with my magical practice. I’ve grown up alongside The Hoodwitch, and the work has grown with me. This is my Scorpio baby 🥹\n\nI don’t claim to have invented witchcraft (Obviously) 🤣 but  I do know what I’ve contributed to its visual culture, and after 13 years, I’m not going to pretend otherwise.\n\nI’m incredibly proud of what I’ve built, the doors I’ve opened, and the people I’ve inspired along the way.\n\nAnyway, check your inboxes tomorrow. Those invoices are LONG overdue. 💋\n\nXo, Bri\n\nMy very first real voguemagazine feature by marjon_carlos I was blown away to be featured for my nail art and stiletto shaped nails that would go on to become my brands most identifiable signature in all of my  marketing materials my nail art became synonymous with The Hooodwitch\n\nOn Set for “All Of Them Witches documentary”, 2023 \nAvailable for streaming on AMC+\n\nMy first website design 🥹 my love for nail art and crystals became my visual identity. At that time I only posted photos of my hands.\n\nThe Hoodwitch x Smashbox 2018 I launched an entire cosmetics collection that I personally designed with the team of smashbox I was the FIRST witch to ever launch a major cosmetics collection on social media.\n\nArtwork for my book Blood Sex Magic. Fun fact: most people don’t know that I designed my book 100% full creative",
@@ -385,39 +385,39 @@
       "vs_account_median": 102.53
     },
     {
+      "handle": "sacredknowledgetarot",
+      "permalink": "https://www.instagram.com/reel/DgbVvMjMWgG/",
+      "timestamp": "2026-12-02T01:13:55+0000",
+      "format": "REEL",
+      "likes": 248,
+      "comments": 13,
+      "likes_hidden": false,
+      "caption": "Rejection is for your protection ❤️\n\nSometimes rejection is divine protection. What didn't work out might actually be making room for something so much better. Trust that things are unfolding behind the scenes, even if you can't see it yet. The universe might be redirecting you toward something greater!\n\nWatch full reading here: https://youtu.be/-VbIRhErvQ8?si=HOQSvod-PNtwJQZG\n\nRhea 🌸 \n\n#divineprotection #trusttheuniverse #tarotreading #divinetiming #spiritualgrowth",
+      "engagement_rate": 0.01713,
+      "vs_account_median": 1.0
+    },
+    {
       "handle": "museumofmagicfortunewitchcraft",
       "permalink": "https://www.instagram.com/p/DgSNo85oQyI/",
       "timestamp": "2026-11-28T12:04:53+0000",
       "format": "IMAGE",
-      "likes": 379,
+      "likes": 387,
       "comments": 6,
       "likes_hidden": false,
       "caption": "I thought i would clarify this to avoid confusion. So videos and photos are allowed in the museum itself we just don't allow it in our Gift Shop. The reason for this is because social media platforms in certain countries automatically use AI generating software to steal art and copyright products from creators. We do not allow our products to be photographed is the wishes of the creators and to help protect the work of the creators/artists who we collaborate with. \n\nHowever, Content creation is always welcome in the museum itself.",
-      "engagement_rate": 0.01639,
-      "vs_account_median": 1.0
-    },
-    {
-      "handle": "sacredknowledgetarot",
-      "permalink": "https://www.instagram.com/reel/DgV_FdTv0FF/",
-      "timestamp": "2026-11-29T23:15:42+0000",
-      "format": "REEL",
-      "likes": 204,
-      "comments": 20,
-      "likes_hidden": false,
-      "caption": "A little glimpse into my day. My hubby holding my hand and helping me up the hill to the studio so I can film. I love these little moments with him. So much love is found in the simplest things we do for each other. ❤️\n\n#littlemoments #loveandsupport #marriedlife #gratefulheart #bettertogether",
-      "engagement_rate": 0.01472,
-      "vs_account_median": 0.41
+      "engagement_rate": 0.01669,
+      "vs_account_median": 6.55
     },
     {
       "handle": "darklydivinecrystals",
       "permalink": "https://www.instagram.com/reel/DfsQXeYCh_Y/",
       "timestamp": "2026-11-13T18:18:09+0000",
       "format": "REEL",
-      "likes": 1323,
+      "likes": 1324,
       "comments": 15,
       "likes_hidden": false,
       "caption": "And with that said, we have 13 more Dead of Night Yule advent calendar boxes. You will be getting hand crafted goods & intentionally curated items for your spiritual practice this winter season 🪄❄️ \n•\n•\n•\n#witchcommunity #witchcraft #paganwitch #paganart #witchlife",
-      "engagement_rate": 0.01366,
+      "engagement_rate": 0.01368,
       "vs_account_median": 1.99
     },
     {
@@ -425,119 +425,131 @@
       "permalink": "https://www.instagram.com/p/DfyPWfdDVHf/",
       "timestamp": "2026-11-16T02:04:05+0000",
       "format": "CAROUSEL_ALBUM",
-      "likes": 6423,
+      "likes": 6424,
       "comments": 43,
       "likes_hidden": false,
       "caption": "I’ve been thinking a lot about this over the past few days, especially after celebrating 13 years of The Hoodwitch on Friday.\n\nHow much of our lives we spend collecting things…\nPeople, places, memories, experiences, books, music, photographs, friendships, heartbreaks, and all the different versions of ourselves we’ve had to become along the way. \n\nSome things we outgrow or lose. Some things we carry with us forever, but looking  back at the last 13 years, I can see pieces of every version of myself in the work I’ve created. The things I was obsessed with, people who inspired me, lessons i’ve learned, and even the things I no longer believe in.\n\nI think there’s something really beautiful about being able to look back at your life and recognize just how much you’ve loved, destroyed, created, and changed.\n\nNothing we genuinely love ever leaves us entirely. It becomes part of our history and a part of who we are. ❤️🌹",
-      "engagement_rate": 0.01344,
-      "vs_account_median": 79.06
+      "engagement_rate": 0.01345,
+      "vs_account_median": 79.12
+    },
+    {
+      "handle": "thegingerwitchhaus",
+      "permalink": "https://www.instagram.com/p/DgNRpX3seTM/",
+      "timestamp": "2026-11-26T14:03:40+0000",
+      "format": "IMAGE",
+      "likes": 829,
+      "comments": 14,
+      "likes_hidden": false,
+      "caption": "WAMBLI comes to bring peace and remove all the bad people. #thewhiteeagle #native #nativeamerican #whiteeagle #wambli",
+      "engagement_rate": 0.01337,
+      "vs_account_median": 1.84
     },
     {
       "handle": "thehoodwitch",
       "permalink": "https://www.instagram.com/p/DgDXjFtmI_6/",
       "timestamp": "2026-11-22T17:42:48+0000",
       "format": "CAROUSEL_ALBUM",
-      "likes": 5961,
-      "comments": 80,
+      "likes": 6130,
+      "comments": 81,
       "likes_hidden": false,
       "caption": "♐️ WELCOME TO SAGITERRORIST SEASON. 🏹\n\nNovember 22 – December 21.\n\nThe Sun has officially entered Sagittarius, the ninth sign of the zodiac, ruled by Jupiter, the planet of expansion, philosophy, wisdom, and occasionally, an absolutely outrageous amount of confidence.\n\nIn mythology, Sagittarius is represented by the archer, a half-human, half-horse figure pointing an arrow toward the heavens. The symbolism speaks to our eternal pursuit of knowledge, truth, and something greater than ourselves.\n\nI’ve always found it interesting that Sagittarius is associated with Temperance, a card representing moderation, patience, and restraint, considering Sagittarians are notoriously convinced that their opinions are universal truths But maybe that’s the whole point. Temperance represents the very lessons Sagittarius is here to learn.\n\nThis Sagittarius season is anything but quiet. With Uranus activated in Gemini, unexpected information, sudden revelations, and changing circumstances may disrupt what we thought we knew. The next several weeks challenge us to question our beliefs, reconsider our assumptions, and recognize where we’ve mistaken certainty for understanding.\n\n✨Read your Sagittarius season horoscope and discover what the coming weeks have in store for your sign at TheHoodwitch.com\n\nKEY ASTROLOGICAL DATES:\n\n🏹 Nov 22 — Sun enters Sagittarius, bringing adventure, excitement, and intellectual curiosity.\n\n🌕 Nov 24 — Super Full Beaver Moon in Gemini strengthens communication and understanding.\n\n♂ Nov 25 — Mars enters Virgo, encouraging practical action and a more disciplined approach.\n\n♀ Dec 4 — Venus enters Scorpio, deepening our emotional connections and desires.\n\n☿ Dec 6 — Mercury enters Sagittarius, expanding our perspectives and thirst for knowledge.\n\n🌑 Dec 8 — New Moon in Sagittarius offers clarity, independence, and fresh beginnings.\n\n♄ Dec 10 — Saturn stations direct in Aries, bringing structure and accountability.\n\n♆ Dec 12 — Neptune stations direct in Aries, encouraging us to turn our dreams into reality.\n\n♃ Dec 12 — Jupiter stations retrograde in Leo, asking us to reconsider our beliefs and philosophies.\n\nThe archer may have their sights set on the horizon",
-      "engagement_rate": 0.01256,
-      "vs_account_median": 73.88
-    },
-    {
-      "handle": "witchcraftspellsmagick",
-      "permalink": "https://www.instagram.com/p/DfemywCGyZK/",
-      "timestamp": "2026-11-08T11:04:16+0000",
-      "format": "CAROUSEL_ALBUM",
-      "likes": 521,
-      "comments": 3,
-      "likes_hidden": false,
-      "caption": "✦ What handmade witchcraft tool, object, or talisman do you reach for most often? \n\nThree fallen sticks, a little twine, a few beads, and handmade tassels... the energy is in the intention , action and creation.\n\nFor this DIY, tie the sticks into a triangle, then weave the twine through the centre. With each knot, bring your thoughts back to what you want the charm to hold. You might hang it by your door for protection or near your altar as a reminder of an intention you’re still working with.\n\nWhat intention will you weave into yours?\n\nThe Practicing Witch Diary 2027 – Book of Shadows is full of DIY witchcraft projects, with space to record your spells and rituals so you can come back to what you made, why you made it, and what you noticed afterward.\n\nLook inside at witchcraftspellsmagick.com (link in bio). Available in Northern and Southern Hemisphere editions.\n\nBlessed Be, \nBec Black 🖤\n\n#ThePracticingWitch #WitchDiary2027 #KnotMagick #EverydayWitchcraft #WitchcraftSpellsMagick",
-      "engagement_rate": 0.01253,
-      "vs_account_median": 5.14
-    },
-    {
-      "handle": "witchcraftspellsmagick",
-      "permalink": "https://www.instagram.com/p/DfaUTAhFLgD/",
-      "timestamp": "2026-11-06T19:06:37+0000",
-      "format": "CAROUSEL_ALBUM",
-      "likes": 490,
-      "comments": 5,
-      "likes_hidden": false,
-      "caption": "✦ Do you feel drawn to raven energy?\n\nThe raven is one of the twelve familiars explored in The Practicing Witch Familiars Calendar 2027. \n\nEach month brings a different animal familiar, its symbolism and magickal associations, with ways to work with its energy through spells, rituals and your altar.\n\nA year of animal magick, instinct and familiar wisdom.\n\nThe Practicing Witch Familiars Calendar 2027 is now available at witchcraftspellsmagick.com (link in bio).\n\nBlessed Be, \nBec Black 🖤\n\n#ThePracticingWitch #FamiliarsCalendar2027 #RavenMagick #AnimalMagick #WitchcraftSpellsMagick",
-      "engagement_rate": 0.01184,
-      "vs_account_median": 4.85
-    },
-    {
-      "handle": "thegingerwitchhaus",
-      "permalink": "https://www.instagram.com/p/DfrOPLLsuTK/",
-      "timestamp": "2026-11-13T08:39:42+0000",
-      "format": "IMAGE",
-      "likes": 710,
-      "comments": 8,
-      "likes_hidden": false,
-      "caption": "#fridaythe13th #thegingerwitchhaus #witchyvibes #modernwitches #luckywitch",
-      "engagement_rate": 0.01139,
-      "vs_account_median": 1.86
-    },
-    {
-      "handle": "darklydivinecrystals",
-      "permalink": "https://www.instagram.com/p/DgIs0YEpaJK/",
-      "timestamp": "2026-11-24T19:24:52+0000",
-      "format": "CAROUSEL_ALBUM",
-      "likes": 1067,
-      "comments": 22,
-      "likes_hidden": false,
-      "caption": "That werewolf glamour candles hitsssss! I’ve never made anything like that before. Everyone has been extremely creative lately, and I’ve been loving bringing your visions to life. \n\nThese are all custom candles and completely one of a kind. If you’re interested in a custom piece for your deities, spellwork, intentions, pets, loved ones, etc, you can fill out the form on our site 🪄\n•\n•\n•\n#witchcraft #deityworship #paganwitch #paganart #witchaltar",
-      "engagement_rate": 0.01112,
-      "vs_account_median": 1.62
-    },
-    {
-      "handle": "etherealuniversityy",
-      "permalink": "https://www.instagram.com/reel/Df8V9kJRxLb/",
-      "timestamp": "2026-11-20T00:14:46+0000",
-      "format": "REEL",
-      "likes": 1066,
-      "comments": 13,
-      "likes_hidden": false,
-      "caption": "",
-      "engagement_rate": 0.01084,
-      "vs_account_median": 4.52
+      "engagement_rate": 0.01291,
+      "vs_account_median": 75.94
     },
     {
       "handle": "witchcraftspellsmagick",
       "permalink": "https://www.instagram.com/p/DgSGv4ZETzR/",
       "timestamp": "2026-11-28T11:04:51+0000",
       "format": "CAROUSEL_ALBUM",
-      "likes": 450,
-      "comments": 2,
+      "likes": 529,
+      "comments": 3,
       "likes_hidden": false,
       "caption": "✦ Have you ever made a pentagram from natural materials?\nBe inspired!\n\nA ring of twigs, a few smaller branches, and some cord can become a simple hanging symbol. As you weave the five-pointed star into the circle, consider what the pentagram means in your practice and where you’d like to hang it—above your altar or in another meaningful space.\n\nWhat materials would you use to make yours?\n\nThe Practicing Witch Diary 2027 – Book of Shadows includes DIY witchcraft projects, with space to record your spells and rituals. Look inside at witchcraftspellsmagick.com (link in bio). Available in Northern and Southern Hemisphere editions.\n\nBlessed Be,\nBec Black 🖤\n\n#ThePracticingWitch #WitchDiary2027 #Pentagram #WitchcraftDIY #WitchcraftSpellsMagick",
-      "engagement_rate": 0.01081,
-      "vs_account_median": 4.43
+      "engagement_rate": 0.01266,
+      "vs_account_median": 5.92
     },
     {
-      "handle": "tarotntia1111",
-      "permalink": "https://www.instagram.com/reel/DfpGBkXRZn3/",
-      "timestamp": "2026-11-12T12:51:40+0000",
-      "format": "REEL",
-      "likes": 2398,
-      "comments": 0,
+      "handle": "witchcraftspellsmagick",
+      "permalink": "https://www.instagram.com/p/DfemywCGyZK/",
+      "timestamp": "2026-11-08T11:04:16+0000",
+      "format": "CAROUSEL_ALBUM",
+      "likes": 523,
+      "comments": 3,
       "likes_hidden": false,
-      "caption": "FROM 11:11  to 12:12, a clean window for energy alignment and forward movement.”Open your path. Release blocks to money, career progress, and spiritual alignment. \nThis road opening work clears the noise. Trust the unfolding. Keywords: Road opening ritual, remove obstacles, financial block clearing, career growth, spiritual alignment. \n\nLove N Light,\nTarot N Tia 1111\n\nHashtags: #RoadOpening, #MoneyFlow, #CareerGrowth, #EnergyAlignment, #tiaram",
-      "engagement_rate": 0.01076,
-      "vs_account_median": 34.71
+      "caption": "✦ What handmade witchcraft tool, object, or talisman do you reach for most often? \n\nThree fallen sticks, a little twine, a few beads, and handmade tassels... the energy is in the intention , action and creation.\n\nFor this DIY, tie the sticks into a triangle, then weave the twine through the centre. With each knot, bring your thoughts back to what you want the charm to hold. You might hang it by your door for protection or near your altar as a reminder of an intention you’re still working with.\n\nWhat intention will you weave into yours?\n\nThe Practicing Witch Diary 2027 – Book of Shadows is full of DIY witchcraft projects, with space to record your spells and rituals so you can come back to what you made, why you made it, and what you noticed afterward.\n\nLook inside at witchcraftspellsmagick.com (link in bio). Available in Northern and Southern Hemisphere editions.\n\nBlessed Be, \nBec Black 🖤\n\n#ThePracticingWitch #WitchDiary2027 #KnotMagick #EverydayWitchcraft #WitchcraftSpellsMagick",
+      "engagement_rate": 0.01252,
+      "vs_account_median": 5.85
+    },
+    {
+      "handle": "witchcraftspellsmagick",
+      "permalink": "https://www.instagram.com/p/DfaUTAhFLgD/",
+      "timestamp": "2026-11-06T19:06:37+0000",
+      "format": "CAROUSEL_ALBUM",
+      "likes": 492,
+      "comments": 5,
+      "likes_hidden": false,
+      "caption": "✦ Do you feel drawn to raven energy?\n\nThe raven is one of the twelve familiars explored in The Practicing Witch Familiars Calendar 2027. \n\nEach month brings a different animal familiar, its symbolism and magickal associations, with ways to work with its energy through spells, rituals and your altar.\n\nA year of animal magick, instinct and familiar wisdom.\n\nThe Practicing Witch Familiars Calendar 2027 is now available at witchcraftspellsmagick.com (link in bio).\n\nBlessed Be, \nBec Black 🖤\n\n#ThePracticingWitch #FamiliarsCalendar2027 #RavenMagick #AnimalMagick #WitchcraftSpellsMagick",
+      "engagement_rate": 0.01183,
+      "vs_account_median": 5.53
+    },
+    {
+      "handle": "darklydivinecrystals",
+      "permalink": "https://www.instagram.com/p/DgIs0YEpaJK/",
+      "timestamp": "2026-11-24T19:24:52+0000",
+      "format": "CAROUSEL_ALBUM",
+      "likes": 1104,
+      "comments": 22,
+      "likes_hidden": false,
+      "caption": "That werewolf glamour candles hitsssss! I’ve never made anything like that before. Everyone has been extremely creative lately, and I’ve been loving bringing your visions to life. \n\nThese are all custom candles and completely one of a kind. If you’re interested in a custom piece for your deities, spellwork, intentions, pets, loved ones, etc, you can fill out the form on our site 🪄\n•\n•\n•\n#witchcraft #deityworship #paganwitch #paganart #witchaltar",
+      "engagement_rate": 0.0115,
+      "vs_account_median": 1.67
+    },
+    {
+      "handle": "thegingerwitchhaus",
+      "permalink": "https://www.instagram.com/p/DfrOPLLsuTK/",
+      "timestamp": "2026-11-13T08:39:42+0000",
+      "format": "IMAGE",
+      "likes": 711,
+      "comments": 8,
+      "likes_hidden": false,
+      "caption": "#fridaythe13th #thegingerwitchhaus #witchyvibes #modernwitches #luckywitch",
+      "engagement_rate": 0.0114,
+      "vs_account_median": 1.57
+    },
+    {
+      "handle": "etherealuniversityy",
+      "permalink": "https://www.instagram.com/reel/Df8V9kJRxLb/",
+      "timestamp": "2026-11-20T00:14:46+0000",
+      "format": "REEL",
+      "likes": 1085,
+      "comments": 13,
+      "likes_hidden": false,
+      "caption": "",
+      "engagement_rate": 0.01104,
+      "vs_account_median": 4.51
+    },
+    {
+      "handle": "sacredknowledgetarot",
+      "permalink": "https://www.instagram.com/reel/DgbWgvPhc_7/",
+      "timestamp": "2026-12-02T01:16:48+0000",
+      "format": "REEL",
+      "likes": 155,
+      "comments": 8,
+      "likes_hidden": false,
+      "caption": "Justice is being served. ⚖️ \n\n Karma is about to show up! You don't need to take matters into your own hands. Trust that the universe knows what you've been through. A difficult cycle is closing, a new one is beginning, and it's finally your time to shine. \n\nWatch full reading here: https://youtu.be/-VbIRhErvQ8?si=HOQSvod-PNtwJQZG\n\nRhea ❤️\n\n#karma #tarotreading #divinetiming #spiritualawakening #newbeginnings",
+      "engagement_rate": 0.0107,
+      "vs_account_median": 0.62
     },
     {
       "handle": "darklydivinecrystals",
       "permalink": "https://www.instagram.com/p/DfS7q17Ea8h/",
       "timestamp": "2026-11-03T22:15:38+0000",
       "format": "CAROUSEL_ALBUM",
-      "likes": 975,
+      "likes": 978,
       "comments": 9,
       "likes_hidden": false,
       "caption": "Custom candles and tealights I’ve crafted this week for my fellow witches & pagans 🕯️✨ \n\nFrom pet memorials to deity devotionals, this week was full of emotion.\n\nIf you’re interested in a custom candle, you can find the form on our site! \n•\n•\n•\n#witchcraft #deityworship #witchcandles #paganwitch #paganart",
-      "engagement_rate": 0.01005,
+      "engagement_rate": 0.01008,
       "vs_account_median": 1.47
     },
     {
@@ -545,36 +557,72 @@
       "permalink": "https://www.instagram.com/p/DgCzBwigBdB/",
       "timestamp": "2026-11-22T12:23:40+0000",
       "format": "CAROUSEL_ALBUM",
-      "likes": 1204,
+      "likes": 1226,
       "comments": 9,
       "likes_hidden": false,
       "caption": "A fantastic day of talks yesterday at the London Fortean Society event at Conway Hall.  Modern Fairy Sightings: Personal Encounters in Extraordinary Times\nJo Hickey-Hall \n\nThe Return of the Horned God\nRonald Hutton \n\nPanic: Visions of the Horned Gods\nSara Hannant \n\nThe Piper Beneath My Ribs\nSimon Costin \n\nA History of European Fairy Traditions\nFrancis Young\n\nMad, Bad or Sad? Ghost Monks and their Hidden Treasures\nJeremy Harte\n\nStone Lands: A Journey of Darkness and Light Through Britain’s Ancient Places\nFiona Robertson\n\nWitchland: A Tale of Witch Hunting and War in Seventeenth-Century Britain\nMarion Gibson. \nHuge thanks to Scott and Sarah and their team for organising everything. Keep an eye out for their upcoming events. The wristbands this year were fantastic londonforteansociety witchesetcinsta #francisyoung sarahannant #ronaldhutton _remain_curious stone_lands #jeremyharte thefolkloresociety conwayhall",
-      "engagement_rate": 0.00985,
-      "vs_account_median": 1.69
+      "engagement_rate": 0.01002,
+      "vs_account_median": 1.75
     },
     {
-      "handle": "thegingerwitchhaus",
-      "permalink": "https://www.instagram.com/reel/DfMTOeCMApw/",
-      "timestamp": "2026-11-01T08:27:25+0000",
+      "handle": "tarotntia1111",
+      "permalink": "https://www.instagram.com/reel/DfpGBkXRZn3/",
+      "timestamp": "2026-11-12T12:51:40+0000",
       "format": "REEL",
-      "likes": 597,
+      "likes": 2203,
       "comments": 0,
       "likes_hidden": false,
-      "caption": "#nolight #justdarkness #darknessmyoldfriend",
-      "engagement_rate": 0.00947,
-      "vs_account_median": 1.54
+      "caption": "FROM 11:11  to 12:12, a clean window for energy alignment and forward movement.”Open your path. Release blocks to money, career progress, and spiritual alignment. \nThis road opening work clears the noise. Trust the unfolding. Keywords: Road opening ritual, remove obstacles, financial block clearing, career growth, spiritual alignment. \n\nLove N Light,\nTarot N Tia 1111\n\nHashtags: #RoadOpening, #MoneyFlow, #CareerGrowth, #EnergyAlignment, #tiaram",
+      "engagement_rate": 0.00989,
+      "vs_account_median": 31.9
+    },
+    {
+      "handle": "amsterdamhermetica",
+      "permalink": "https://www.instagram.com/p/DgYFeIUtl31/",
+      "timestamp": "2026-11-30T18:50:35+0000",
+      "format": "IMAGE",
+      "likes": 223,
+      "comments": 5,
+      "likes_hidden": false,
+      "caption": "🌟UVA ESOTERIC WINTER SCHOOL🌟\n\nThere is still time to apply until December 13!🪄\n\nForbidden Knowledge: Introduction to Esotericism\n\nIf you’re interested in scholarly inquiry into the esoteric and the occult, but don’t know where to start, then this programme is ideal for you. Participants from diverse backgrounds from around the world will join us online to study these topics in depth, and introduce each other to varying perspectives, while also locating esotericism within a historical and contemporary scholarly tradition. \n\nOur investigation into representations of the esoteric and the occult will go beyond the written word to include film, music, and graphic novels, as we explore together the important movements in esotericism in the past and reflect on how it manifests itself today, in the present.\n\nOrganised by Dr. J. Christian Greer and Corey Andrews\n\nangelheadedhipstersarchive \npraguegnosis \n\n🗓️Monday 18 January - Friday 29 January 2027\n🌐ONLINE\n\nApplication deadline: \nEarly bird deadline - 1 November 2026\nRegular deadline - 13 December 2026\n\nhttps://www.uva.nl/en/summerschool/winter-programmes/introduction-to-western-esotericism\n(Link can be found also in our bio 🪄)\n\n#amsterdamhermetica #winterschool2027 #esotericism #forbiddenknowledge",
+      "engagement_rate": 0.00886,
+      "vs_account_median": 5.57
+    },
+    {
+      "handle": "sacredknowledgetarot",
+      "permalink": "https://www.instagram.com/reel/DgbgFnMMObS/",
+      "timestamp": "2026-12-02T02:41:01+0000",
+      "format": "REEL",
+      "likes": 122,
+      "comments": 3,
+      "likes_hidden": false,
+      "caption": "What if everything that feels like it's falling apart is actually coming together in a better way? \n\nThe chaos you're experiencing right now might be making room for a beautiful new chapter in your life. Trust the process, even when you can't see the bigger picture. \n\nWatch the full reading here: https://youtu.be/-VbIRhErvQ8?si=CvpzAF6KN9GRtMyq\n\nLove,\nRhea ❤️\n\n#sacredknowledgetarot #newbeginnings #trusttheprocess #spiritualawakening #divinetiming",
+      "engagement_rate": 0.0082,
+      "vs_account_median": 0.48
     },
     {
       "handle": "witchcraftspellsmagick",
       "permalink": "https://www.instagram.com/p/DfjbutGHC4o/",
       "timestamp": "2026-11-10T08:03:49+0000",
       "format": "CAROUSEL_ALBUM",
-      "likes": 333,
+      "likes": 334,
       "comments": 4,
       "likes_hidden": false,
       "caption": "✦ Would you follow this path?\n\nAncient trees hold their secrets deep within the woods. Their branches arch above a path that disappears into mist. There is something about it that makes you want to see what lies beyond.\n\nWitchcraft grows through curiosity and attention. \n\nPart One of The Practicing Witch Diary 2027 - Book of Shadows is dedicated to nature magick, with seasonal guidance, plant witchery and space to record your own discoveries.\n\nKeep a record of what you notice, what you try and what you learn. \nOver time, your Book of Shadows becomes a history of your own witch’s path.\n\nNorthern and Southern Hemisphere editions are available at witchcraftspellsmagick.com (link in bio).\n\nBlessed Be,\nBec Black 🖤\n\n#NatureMagick #WitchcraftPractice #ThePracticingWitch #WitchDiary2027 #WitchcraftSpellsMagick",
-      "engagement_rate": 0.00806,
-      "vs_account_median": 3.3
+      "engagement_rate": 0.00805,
+      "vs_account_median": 3.76
+    },
+    {
+      "handle": "curio_esoterica",
+      "permalink": "https://www.instagram.com/p/Df3rhQnHSww/",
+      "timestamp": "2026-11-18T04:46:25+0000",
+      "format": "CAROUSEL_ALBUM",
+      "likes": 872,
+      "comments": 4,
+      "likes_hidden": false,
+      "caption": "This depiction of a preparatory ritual space is part of larger work, entitled “Depart pour le sabat” (Departure for the Sabbath). The pleasingly-situated, vanitas-esque arrangement belies the frenzied scene of night-flight taking place above. \n\nThe image commingles classic sabbatic motifs: an old crone mixing prerequisite accoutrements, likely of a Solanaceous or Somniferous variety. A bestial and atavistic spirit-form overlooks her. Further afield, a younger, unclothed female figure appears prepared to ascend the chimney behind a goat’s backside. Extending from it, a broom or rod. Here, we see dual intimations of the broom and the beast; both classic vehicles for night-flight — their depiction here also representing ministers of cosmic reversals, and inversions of normative order. \n\nA strange, multi-temporal element can certainly be implied: perhaps the crone is herself the nude maiden, shown in the very same field of imagery. Ostensibly, her liquid concoction has assisted in transmogrifying her into a shape-shifted youth headed off to a nocturnal convocation. \n•••••••••••••••••••••••••••••••••••••••••••••••••••••\nThis engraving was created by Jacques Aliamet after an earlier painted iteration by David Teniers the Younger. The Wellcome Collection in London, where it is accessioned, catalogs the work as “Preparation for the witches’ sabbath.” \n\nThe British Museum lists the production date of this particular work as 1755.\n•••••••••••••••••••••••••••••••••••••••••••••••••••••\nThe cataloging description from the Wellcome Collection reads: \n\n“The original Teniers painting is lost but it has also been preserved in a print by Vivant-Denon […], which shows a somewhat different scene. On the right a young naked woman is seen preparing to ascend the chimney; she is surrounded by demons and a woman who is kneeling and reading from a book.”\n••••••••••••••••••••••••••••••••••••••••••••••••••••• Licensed under Creative Commons — Attribution Public Domain Mark\n•••••••••••••••••••••••••••••••••••••••••••••••••••••\n#witchessabbath #sabbat #magiccircle #witchcraftart #occultart",
+      "engagement_rate": 0.00801,
+      "vs_account_median": 1.0
     },
     {
       "handle": "grimoiresontape",
@@ -589,28 +637,28 @@
       "vs_account_median": 1.15
     },
     {
-      "handle": "curio_esoterica",
-      "permalink": "https://www.instagram.com/p/Df3rhQnHSww/",
-      "timestamp": "2026-11-18T04:46:25+0000",
-      "format": "CAROUSEL_ALBUM",
-      "likes": 815,
-      "comments": 3,
-      "likes_hidden": false,
-      "caption": "This depiction of a preparatory ritual space is part of larger work, entitled “Depart pour le sabat” (Departure for the Sabbath). The pleasingly-situated, vanitas-esque arrangement belies the frenzied scene of night-flight taking place above. \n\nThe image commingles classic sabbatic motifs: an old crone mixing prerequisite accoutrements, likely of a Solanaceous or Somniferous variety. A bestial and atavistic spirit-form overlooks her. Further afield, a younger, unclothed female figure appears prepared to ascend the chimney behind a goat’s backside. Extending from it, a broom or rod. Here, we see dual intimations of the broom and the beast; both classic vehicles for night-flight — their depiction here also representing ministers of cosmic reversals, and inversions of normative order. \n\nA strange, multi-temporal element can certainly be implied: perhaps the crone is herself the nude maiden, shown in the very same field of imagery. Ostensibly, her liquid concoction has assisted in transmogrifying her into a shape-shifted youth headed off to a nocturnal convocation. \n•••••••••••••••••••••••••••••••••••••••••••••••••••••\nThis engraving was created by Jacques Aliamet after an earlier painted iteration by David Teniers the Younger. The Wellcome Collection in London, where it is accessioned, catalogs the work as “Preparation for the witches’ sabbath.” \n\nThe British Museum lists the production date of this particular work as 1755.\n•••••••••••••••••••••••••••••••••••••••••••••••••••••\nThe cataloging description from the Wellcome Collection reads: \n\n“The original Teniers painting is lost but it has also been preserved in a print by Vivant-Denon […], which shows a somewhat different scene. On the right a young naked woman is seen preparing to ascend the chimney; she is surrounded by demons and a woman who is kneeling and reading from a book.”\n••••••••••••••••••••••••••••••••••••••••••••••••••••• Licensed under Creative Commons — Attribution Public Domain Mark\n•••••••••••••••••••••••••••••••••••••••••••••••••••••\n#witchessabbath #sabbat #magiccircle #witchcraftart #occultart",
-      "engagement_rate": 0.00748,
-      "vs_account_median": 1.0
-    },
-    {
       "handle": "thehoodwitch",
       "permalink": "https://www.instagram.com/p/Df20KY6GG6h/",
       "timestamp": "2026-11-17T20:42:42+0000",
       "format": "CAROUSEL_ALBUM",
-      "likes": 3502,
+      "likes": 3514,
       "comments": 28,
       "likes_hidden": false,
       "caption": "Mars is VERY active this week, and patience is running thin for everyone. People are quicker to argue, defend themselves, and take everything personally. BUT…just because you’re ready to fight doesn’t mean every battle deserves your energy. Your words can do real damage right now. Think before you react, and be willing to own your part.\n\n🔥KEY ASTROLOGICAL DATES🔥\n\nNOV 16 — Mars conjunct Jupiter in Leo. Big feelings, big egos, and even bigger reactions. Learn from the past instead of repeating it.\n\nNOV 17 — Sun in Scorpio square the Nodes of Destiny. Today brings a crossroads. Make decisions based on where you want to go, not who you’re afraid to disappoint.\n\nNOV 18 — Sun square Jupiter. Confidence is high, but so is the temptation to compete, exaggerate, or make everything about ourselves.\n\nNOV 19 — Sun square Mars. Tempers flare. Be mindful of projection, defensiveness, and arguments that escalate faster than expected.\n\nNOV 22 — The Sun enters Sagittarius! After an intense Scorpio season, we move into the final month of fall with renewed courage, curiosity, and hope.\n\nYour weekly horoscopes are FREE at TheHoodwitch.com but for your extended horoscopes and a witch tip tailored to your zodiac sign, join us at Patreon.com/thehoodwitch.\n\n#astrology #astrologia #thehoodwitch #zodiac",
-      "engagement_rate": 0.00734,
-      "vs_account_median": 43.18
+      "engagement_rate": 0.00736,
+      "vs_account_median": 43.29
+    },
+    {
+      "handle": "museum_of_witchcraft_and_magic",
+      "permalink": "https://www.instagram.com/p/Df49RY6kdm8/",
+      "timestamp": "2026-11-18T16:40:47+0000",
+      "format": "CAROUSEL_ALBUM",
+      "likes": 869,
+      "comments": 30,
+      "likes_hidden": false,
+      "caption": "Saturday 13th February. Simon will deliver the Keynote Lecture at next year’s Glastonbury Occult Conference (no pressure!) occultconferenceglastonbury",
+      "engagement_rate": 0.0073,
+      "vs_account_median": 1.27
     },
     {
       "handle": "thegingerwitchhaus",
@@ -622,31 +670,19 @@
       "likes_hidden": false,
       "caption": "#witch #witches #witchcircle #witchlife #witchcraft",
       "engagement_rate": 0.00725,
-      "vs_account_median": 1.18
+      "vs_account_median": 1.0
     },
     {
-      "handle": "thehoodwitch",
-      "permalink": "https://www.instagram.com/p/DfX56JDko1E/",
-      "timestamp": "2026-11-05T20:36:27+0000",
-      "format": "CAROUSEL_ALBUM",
-      "likes": 3357,
-      "comments": 86,
+      "handle": "darklydivinecrystals",
+      "permalink": "https://www.instagram.com/reel/DgN9NA9iugz/",
+      "timestamp": "2026-11-26T20:31:00+0000",
+      "format": "REEL",
+      "likes": 699,
+      "comments": 4,
       "likes_hidden": false,
-      "caption": "The Hoodwitch turns 13 on Friday the 13th! You know I had to celebrate that with all of you. 🖤\n\nSave the date for Friday, November 13. I’m throwing a virtual party on Patreon, and I’ll be answering your questions live. Ask me about the early days of The Hoodwitch, my spiritual practice, or what it’s actually like to build a business around your magic.\n\nEmail your questions to Press@thehoodwitch.com. If TheHoodwitch.com has shaped your practice or helped you build your business, send me your story, too. I wanna hear it!\n\nLeave some love in the comments! To everyone who’s read the blog, sat with me for a reading, or passed one of my books to a friend, thank you. I can’t wait to see you on the 13th.",
-      "engagement_rate": 0.00716,
-      "vs_account_median": 42.12
-    },
-    {
-      "handle": "museum_of_witchcraft_and_magic",
-      "permalink": "https://www.instagram.com/p/Df49RY6kdm8/",
-      "timestamp": "2026-11-18T16:40:47+0000",
-      "format": "CAROUSEL_ALBUM",
-      "likes": 842,
-      "comments": 29,
-      "likes_hidden": false,
-      "caption": "Saturday 13th February. Simon will deliver the Keynote Lecture at next year’s Glastonbury Occult Conference (no pressure!) occultconferenceglastonbury",
-      "engagement_rate": 0.00707,
-      "vs_account_median": 1.21
+      "caption": "20% off ALL CANDLES AND TEALIGHTS! Because hand crafted candles to connect with the divine in her spiritual practice is better than a boring gift card 🪄🕯️ \n\nI’m incredibly grateful for everyone who has supported my business this year. Whether it’s a purchase, a follow, a like, or sending my page to someone you think might resonate with our products, it means the world to me. Thank you for being here 🖤❤️🖤❤️\n•\n•\n#witchcraft #deitywork #deityworship #paganwitch #witchart",
+      "engagement_rate": 0.00718,
+      "vs_account_median": 1.05
     },
     {
       "handle": "occult.afflecks",
@@ -657,77 +693,29 @@
       "comments": 0,
       "likes_hidden": false,
       "caption": "Want to win these?🤔\n\nHead to the pinned post on our page to find out how 👀",
-      "engagement_rate": 0.00696,
-      "vs_account_median": 1.27
-    },
-    {
-      "handle": "thegingerwitchhaus",
-      "permalink": "https://www.instagram.com/p/DgNRpX3seTM/",
-      "timestamp": "2026-11-26T14:03:40+0000",
-      "format": "IMAGE",
-      "likes": 429,
-      "comments": 6,
-      "likes_hidden": false,
-      "caption": "WAMBLI comes to bring peace and remove all the bad people. #thewhiteeagle #native #nativeamerican #whiteeagle #wambli",
-      "engagement_rate": 0.0069,
-      "vs_account_median": 1.12
-    },
-    {
-      "handle": "darklydivinecrystals",
-      "permalink": "https://www.instagram.com/reel/DgN9NA9iugz/",
-      "timestamp": "2026-11-26T20:31:00+0000",
-      "format": "REEL",
-      "likes": 668,
-      "comments": 4,
-      "likes_hidden": false,
-      "caption": "20% off ALL CANDLES AND TEALIGHTS! Because hand crafted candles to connect with the divine in her spiritual practice is better than a boring gift card 🪄🕯️ \n\nI’m incredibly grateful for everyone who has supported my business this year. Whether it’s a purchase, a follow, a like, or sending my page to someone you think might resonate with our products, it means the world to me. Thank you for being here 🖤❤️🖤❤️\n•\n•\n#witchcraft #deitywork #deityworship #paganwitch #witchart",
-      "engagement_rate": 0.00686,
-      "vs_account_median": 1.0
-    },
-    {
-      "handle": "darklydivinecrystals",
-      "permalink": "https://www.instagram.com/reel/DfiGu88phQ4/",
-      "timestamp": "2026-11-09T19:41:52+0000",
-      "format": "REEL",
-      "likes": 662,
-      "comments": 8,
-      "likes_hidden": false,
-      "caption": "Because you don’t have to imagine anymore. Our Dead of Night: 12 Days of Yule Advent Calendars are out for all my fellow witches & pagans who want to celebrate death, rebirth, and the abundance the season of stillness can bring ❄️🕯️ \n\nEvery box comes with 12 items curated or crafted by me that you can use in your spiritual practice this winter. Think spelled candles, divination tools, crystals, herbs, and so much more. \n•\n•\n•\n#witchcraft #paganwitch #pagancommunity #witchlife #paganart",
-      "engagement_rate": 0.00684,
-      "vs_account_median": 1.0
+      "engagement_rate": 0.00697,
+      "vs_account_median": 1.18
     }
   ],
   "breakout_posts": [
-    {
-      "handle": "tarotntia1111",
-      "permalink": "https://www.instagram.com/reel/DfNj_6PR9KW/",
-      "timestamp": "2026-11-01T20:18:03+0000",
-      "format": "REEL",
-      "likes": 11785,
-      "comments": 0,
-      "likes_hidden": false,
-      "caption": "❤️‍🔥 TWO HEARTS. ONE CONNECTION. BUT ARE THEY FEELING THE SAME THING? 🔮\n🔥DON’T MISS PART 2🔥\n\nWhat goes on in their mind when they think about you? What emotions are they holding back? And what does each of you truly feel about this connection?\n\nSometimes, what’s left unsaid reveals the most intriguing part of a connection. 👀\n\nIn this LIVE LOVE READING, we explore both partners’ feelings, emotional perspectives, thoughts about each other and the deeper dynamics surrounding their connection.\n\nBut here’s the interesting part… their feelings and their way of expressing them may tell two very different stories. 🗝️\n\nStay till the end. There’s more to this connection than what meets the eye.Don’t Miss Part 2\n\n✨ General collective reading. Take what resonates and leave what doesn’t.\nLove N Light,\nTarot N Tia 1111\n\n#LiveTarotReading #LoveReading #RelationshipTarot #tarotntia1111  #tiaram",
-      "engagement_rate": 0.05286,
-      "vs_account_median": 170.52
-    },
     {
       "handle": "thehoodwitch",
       "permalink": "https://www.instagram.com/p/DffhzcPmLH1/",
       "timestamp": "2026-11-08T19:39:45+0000",
       "format": "CAROUSEL_ALBUM",
-      "likes": 11008,
+      "likes": 11030,
       "comments": 28,
       "likes_hidden": false,
       "caption": "NEW MOON IN SCORPIO ♏️🌑\n\nThe second New Moon of fall arrives tonight, November 8, at 11:02 PM Pacific, bringing us face-to-face with our fears, buried emotions, and the things we’ve allowed to have power over us for far too long.\n\nScorpio doesn’t allow us to comfortably ignore what’s happening beneath the surface. This New Moon asks us to confront some uncomfortable truths about ourselves, our relationships, and what we’ve continued to tolerate long after knowing better.\n\nWith the New Moon squaring Mars in Leo, frustrations are running HIGH. We may feel ready to confront people, make drastic changes, or finally say what’s been on our minds. But with Mercury and Venus still retrograde until November 13, I encourage you to think before reacting. Not every situation requires an immediate response.\n\nThis New Moon is about taking our power back. We cannot undo the past, but we can decide how much longer we’re willing to let it dictate our lives.\n\nFor your magical work tonight, consider what you’ve been holding onto out of fear, and what needs to change.\n\nI’ve created a Scorpio New Moon Digital Grimoire with astrology, magical correspondences, an in-depth ritual, tarot spread, and journal prompts.\n\nDownload yours for $10 in my Patreon shop:\nPatreon.com/thehoodwitch\n\nIf my free astrology posts, rituals, and magical teachings have helped you, and you’d like to leave an offering to support my work:\n\n🖤 Venmo: thehoodwitch\n🖤 Cash App: $BigwitchEnergy\n\nThank you for supporting and helping me keep magical education accessible.\n\nHappy New Moon💋\n\n#Scorpio #ScorpioNewMoon #astrology #moonmagic #thehoodwitch",
-      "engagement_rate": 0.02295,
-      "vs_account_median": 135.0
+      "engagement_rate": 0.02299,
+      "vs_account_median": 135.24
     },
     {
       "handle": "thehoodwitch",
       "permalink": "https://www.instagram.com/p/Dfp7JUnmBlR/",
       "timestamp": "2026-11-12T20:33:36+0000",
       "format": "CAROUSEL_ALBUM",
-      "likes": 8190,
+      "likes": 8189,
       "comments": 194,
       "likes_hidden": false,
       "caption": "Time to pay up. LMAOOOO. 😂😂😂\n\nAfter 13 years of The Hoodwitch, I think it’s fair to say that I innovated an entirely new visual language and style of storytelling that has influenced a generation of witches, creatives, influencers, brands, and even television series.\n\nLooking back at these images, from my Vogue feature with marjon_carlos to my refinery29 installation, I’m reminded of just how much of what you see in the world of modern witchcraft today has been influenced by the work I’ve created over the years. The photography, the imagery, the aesthetics, the way we tell stories about magic. I’ve watched so much of it become part of the mainstream.\n\nI’ve loved watching my own work evolve, too. From my early obsession with crystals and beautiful altars to exploring my shadow, confronting the uncomfortable parts of myself, and developing a much deeper relationship with my magical practice. I’ve grown up alongside The Hoodwitch, and the work has grown with me. This is my Scorpio baby 🥹\n\nI don’t claim to have invented witchcraft (Obviously) 🤣 but  I do know what I’ve contributed to its visual culture, and after 13 years, I’m not going to pretend otherwise.\n\nI’m incredibly proud of what I’ve built, the doors I’ve opened, and the people I’ve inspired along the way.\n\nAnyway, check your inboxes tomorrow. Those invoices are LONG overdue. 💋\n\nXo, Bri\n\nMy very first real voguemagazine feature by marjon_carlos I was blown away to be featured for my nail art and stiletto shaped nails that would go on to become my brands most identifiable signature in all of my  marketing materials my nail art became synonymous with The Hooodwitch\n\nOn Set for “All Of Them Witches documentary”, 2023 \nAvailable for streaming on AMC+\n\nMy first website design 🥹 my love for nail art and crystals became my visual identity. At that time I only posted photos of my hands.\n\nThe Hoodwitch x Smashbox 2018 I launched an entire cosmetics collection that I personally designed with the team of smashbox I was the FIRST witch to ever launch a major cosmetics collection on social media.\n\nArtwork for my book Blood Sex Magic. Fun fact: most people don’t know that I designed my book 100% full creative",
@@ -736,94 +724,70 @@
     },
     {
       "handle": "occult.afflecks",
-      "permalink": "https://www.instagram.com/reel/DfmhdJdxLrC/",
-      "timestamp": "2026-11-11T12:52:27+0000",
-      "format": "REEL",
-      "likes": 12953,
-      "comments": 210,
-      "likes_hidden": false,
-      "caption": "Behind the counter it is…\n\nOur resident FOB fan Alyssa won the war btw. Anyone else?🖤",
-      "engagement_rate": 0.49287,
-      "vs_account_median": 89.78
-    },
-    {
-      "handle": "occult.afflecks",
       "permalink": "https://www.instagram.com/reel/DgPeE3CxybN/",
       "timestamp": "2026-11-27T10:31:08+0000",
       "format": "REEL",
-      "likes": 12201,
-      "comments": 37,
+      "likes": 13334,
+      "comments": 40,
       "likes_hidden": false,
       "caption": "How many faves can you spot?🤔\n\nFind this tree in our afflecks_manchester shop, bonus points if you take a pic with it ghouls!",
-      "engagement_rate": 0.45823,
-      "vs_account_median": 83.47
+      "engagement_rate": 0.50088,
+      "vs_account_median": 84.61
+    },
+    {
+      "handle": "occult.afflecks",
+      "permalink": "https://www.instagram.com/reel/DfmhdJdxLrC/",
+      "timestamp": "2026-11-11T12:52:27+0000",
+      "format": "REEL",
+      "likes": 12976,
+      "comments": 211,
+      "likes_hidden": false,
+      "caption": "Behind the counter it is…\n\nOur resident FOB fan Alyssa won the war btw. Anyone else?🖤",
+      "engagement_rate": 0.49388,
+      "vs_account_median": 83.43
     },
     {
       "handle": "thehoodwitch",
       "permalink": "https://www.instagram.com/p/DfyPWfdDVHf/",
       "timestamp": "2026-11-16T02:04:05+0000",
       "format": "CAROUSEL_ALBUM",
-      "likes": 6423,
+      "likes": 6424,
       "comments": 43,
       "likes_hidden": false,
       "caption": "I’ve been thinking a lot about this over the past few days, especially after celebrating 13 years of The Hoodwitch on Friday.\n\nHow much of our lives we spend collecting things…\nPeople, places, memories, experiences, books, music, photographs, friendships, heartbreaks, and all the different versions of ourselves we’ve had to become along the way. \n\nSome things we outgrow or lose. Some things we carry with us forever, but looking  back at the last 13 years, I can see pieces of every version of myself in the work I’ve created. The things I was obsessed with, people who inspired me, lessons i’ve learned, and even the things I no longer believe in.\n\nI think there’s something really beautiful about being able to look back at your life and recognize just how much you’ve loved, destroyed, created, and changed.\n\nNothing we genuinely love ever leaves us entirely. It becomes part of our history and a part of who we are. ❤️🌹",
-      "engagement_rate": 0.01344,
-      "vs_account_median": 79.06
+      "engagement_rate": 0.01345,
+      "vs_account_median": 79.12
     },
     {
       "handle": "thehoodwitch",
       "permalink": "https://www.instagram.com/p/DgDXjFtmI_6/",
       "timestamp": "2026-11-22T17:42:48+0000",
       "format": "CAROUSEL_ALBUM",
-      "likes": 5961,
-      "comments": 80,
+      "likes": 6130,
+      "comments": 81,
       "likes_hidden": false,
       "caption": "♐️ WELCOME TO SAGITERRORIST SEASON. 🏹\n\nNovember 22 – December 21.\n\nThe Sun has officially entered Sagittarius, the ninth sign of the zodiac, ruled by Jupiter, the planet of expansion, philosophy, wisdom, and occasionally, an absolutely outrageous amount of confidence.\n\nIn mythology, Sagittarius is represented by the archer, a half-human, half-horse figure pointing an arrow toward the heavens. The symbolism speaks to our eternal pursuit of knowledge, truth, and something greater than ourselves.\n\nI’ve always found it interesting that Sagittarius is associated with Temperance, a card representing moderation, patience, and restraint, considering Sagittarians are notoriously convinced that their opinions are universal truths But maybe that’s the whole point. Temperance represents the very lessons Sagittarius is here to learn.\n\nThis Sagittarius season is anything but quiet. With Uranus activated in Gemini, unexpected information, sudden revelations, and changing circumstances may disrupt what we thought we knew. The next several weeks challenge us to question our beliefs, reconsider our assumptions, and recognize where we’ve mistaken certainty for understanding.\n\n✨Read your Sagittarius season horoscope and discover what the coming weeks have in store for your sign at TheHoodwitch.com\n\nKEY ASTROLOGICAL DATES:\n\n🏹 Nov 22 — Sun enters Sagittarius, bringing adventure, excitement, and intellectual curiosity.\n\n🌕 Nov 24 — Super Full Beaver Moon in Gemini strengthens communication and understanding.\n\n♂ Nov 25 — Mars enters Virgo, encouraging practical action and a more disciplined approach.\n\n♀ Dec 4 — Venus enters Scorpio, deepening our emotional connections and desires.\n\n☿ Dec 6 — Mercury enters Sagittarius, expanding our perspectives and thirst for knowledge.\n\n🌑 Dec 8 — New Moon in Sagittarius offers clarity, independence, and fresh beginnings.\n\n♄ Dec 10 — Saturn stations direct in Aries, bringing structure and accountability.\n\n♆ Dec 12 — Neptune stations direct in Aries, encouraging us to turn our dreams into reality.\n\n♃ Dec 12 — Jupiter stations retrograde in Leo, asking us to reconsider our beliefs and philosophies.\n\nThe archer may have their sights set on the horizon",
-      "engagement_rate": 0.01256,
-      "vs_account_median": 73.88
+      "engagement_rate": 0.01291,
+      "vs_account_median": 75.94
     },
     {
       "handle": "thehoodwitch",
       "permalink": "https://www.instagram.com/p/Df20KY6GG6h/",
       "timestamp": "2026-11-17T20:42:42+0000",
       "format": "CAROUSEL_ALBUM",
-      "likes": 3502,
+      "likes": 3514,
       "comments": 28,
       "likes_hidden": false,
       "caption": "Mars is VERY active this week, and patience is running thin for everyone. People are quicker to argue, defend themselves, and take everything personally. BUT…just because you’re ready to fight doesn’t mean every battle deserves your energy. Your words can do real damage right now. Think before you react, and be willing to own your part.\n\n🔥KEY ASTROLOGICAL DATES🔥\n\nNOV 16 — Mars conjunct Jupiter in Leo. Big feelings, big egos, and even bigger reactions. Learn from the past instead of repeating it.\n\nNOV 17 — Sun in Scorpio square the Nodes of Destiny. Today brings a crossroads. Make decisions based on where you want to go, not who you’re afraid to disappoint.\n\nNOV 18 — Sun square Jupiter. Confidence is high, but so is the temptation to compete, exaggerate, or make everything about ourselves.\n\nNOV 19 — Sun square Mars. Tempers flare. Be mindful of projection, defensiveness, and arguments that escalate faster than expected.\n\nNOV 22 — The Sun enters Sagittarius! After an intense Scorpio season, we move into the final month of fall with renewed courage, curiosity, and hope.\n\nYour weekly horoscopes are FREE at TheHoodwitch.com but for your extended horoscopes and a witch tip tailored to your zodiac sign, join us at Patreon.com/thehoodwitch.\n\n#astrology #astrologia #thehoodwitch #zodiac",
-      "engagement_rate": 0.00734,
-      "vs_account_median": 43.18
-    },
-    {
-      "handle": "thehoodwitch",
-      "permalink": "https://www.instagram.com/p/DfX56JDko1E/",
-      "timestamp": "2026-11-05T20:36:27+0000",
-      "format": "CAROUSEL_ALBUM",
-      "likes": 3357,
-      "comments": 86,
-      "likes_hidden": false,
-      "caption": "The Hoodwitch turns 13 on Friday the 13th! You know I had to celebrate that with all of you. 🖤\n\nSave the date for Friday, November 13. I’m throwing a virtual party on Patreon, and I’ll be answering your questions live. Ask me about the early days of The Hoodwitch, my spiritual practice, or what it’s actually like to build a business around your magic.\n\nEmail your questions to Press@thehoodwitch.com. If TheHoodwitch.com has shaped your practice or helped you build your business, send me your story, too. I wanna hear it!\n\nLeave some love in the comments! To everyone who’s read the blog, sat with me for a reading, or passed one of my books to a friend, thank you. I can’t wait to see you on the 13th.",
-      "engagement_rate": 0.00716,
-      "vs_account_median": 42.12
-    },
-    {
-      "handle": "tarotntia1111",
-      "permalink": "https://www.instagram.com/reel/DfpGBkXRZn3/",
-      "timestamp": "2026-11-12T12:51:40+0000",
-      "format": "REEL",
-      "likes": 2398,
-      "comments": 0,
-      "likes_hidden": false,
-      "caption": "FROM 11:11  to 12:12, a clean window for energy alignment and forward movement.”Open your path. Release blocks to money, career progress, and spiritual alignment. \nThis road opening work clears the noise. Trust the unfolding. Keywords: Road opening ritual, remove obstacles, financial block clearing, career growth, spiritual alignment. \n\nLove N Light,\nTarot N Tia 1111\n\nHashtags: #RoadOpening, #MoneyFlow, #CareerGrowth, #EnergyAlignment, #tiaram",
-      "engagement_rate": 0.01076,
-      "vs_account_median": 34.71
+      "engagement_rate": 0.00736,
+      "vs_account_median": 43.29
     },
     {
       "handle": "thehoodwitch",
       "permalink": "https://www.instagram.com/reel/DfsBUmJCgf1/",
       "timestamp": "2026-11-13T16:10:43+0000",
       "format": "REEL",
-      "likes": 2539,
+      "likes": 2540,
       "comments": 202,
       "likes_hidden": false,
       "caption": "13 YEARS OF THE HOODWITCH! 🦂🌹\n\nHappy Friday the 13th! I couldn’t have imagined a more perfect day to celebrate my Scorpio baby.\n\nThirteen years of witchcraft, creativity, taking risks, and doing things my own way. One of the greatest gifts has been the incredible friends, artists, and witches I’ve met along the way, many of whom are featured in this video.\n\nThank you to everyone who has supported, inspired, and grown with me since 2013. I love you all!\n\nTHE HOODWITCH. 2013 — FOREVA!!!",
@@ -831,52 +795,88 @@
       "vs_account_median": 33.53
     },
     {
+      "handle": "tarotntia1111",
+      "permalink": "https://www.instagram.com/reel/DfpGBkXRZn3/",
+      "timestamp": "2026-11-12T12:51:40+0000",
+      "format": "REEL",
+      "likes": 2203,
+      "comments": 0,
+      "likes_hidden": false,
+      "caption": "FROM 11:11  to 12:12, a clean window for energy alignment and forward movement.”Open your path. Release blocks to money, career progress, and spiritual alignment. \nThis road opening work clears the noise. Trust the unfolding. Keywords: Road opening ritual, remove obstacles, financial block clearing, career growth, spiritual alignment. \n\nLove N Light,\nTarot N Tia 1111\n\nHashtags: #RoadOpening, #MoneyFlow, #CareerGrowth, #EnergyAlignment, #tiaram",
+      "engagement_rate": 0.00989,
+      "vs_account_median": 31.9
+    },
+    {
       "handle": "occultgurukul",
       "permalink": "https://www.instagram.com/reel/DgKjSWjvdWF/",
       "timestamp": "2026-11-25T12:40:24+0000",
       "format": "REEL",
-      "likes": 1623,
-      "comments": 11,
+      "likes": 1674,
+      "comments": 12,
       "likes_hidden": false,
       "caption": "Delhi, you are STILL not ready for this! ✨\n\nFor the very first time in 2026, Astro Arun Pandit Ji is coming LIVE & OFFLINE to Bharat Mandapam for RajVidya Adhyay 1: Astro Vastu Mahakumbh!\n\nWhere Astrology meets Vastu! Learn practical Astro Vastu techniques and remedies without renovation, experience a day full of wisdom, networking, and the powerful energy of Occult Gurukul.\n\n📒 Date: 13th December 2026 (Sunday)\n📍 Venue: Bharat Mandapam, New Delhi\n⏰ Time:10:00 AM – 6:00 PM\n\n🎟️ Book your tickets now! Link in Bio.\n\nDon't miss your chance to be part of this grand experience. \n\n#OccultGurukul #AstroArunPandit #BharatMandapam #AstroVastuMahakumbh #DelhiEvents",
-      "engagement_rate": 0.0238,
-      "vs_account_median": 23.11
+      "engagement_rate": 0.02451,
+      "vs_account_median": 23.8
+    },
+    {
+      "handle": "museumofmagicfortunewitchcraft",
+      "permalink": "https://www.instagram.com/p/Df-NhsRCDZh/",
+      "timestamp": "2026-11-20T17:39:01+0000",
+      "format": "CAROUSEL_ALBUM",
+      "likes": 1287,
+      "comments": 17,
+      "likes_hidden": false,
+      "caption": "After the name change of the museum, we have finally installed the new sign above the museum. It was hand painted with love by the museum's director Ash William Mills. \nJust as we had finished installing it the Sun shined right through Chalmers Close and onto the sign. It was such a magical moment that it felt like even the Gods were showing their approval 🌞.\n\nA BIG thank you to the museum team members whp pain stakingly helped install it today. \n\nAddress: 2 Chalmers Close, \n81 High Street, \nEdinburgh,\nEH1 1SS. \nWe are in the Close opposite the Museum of Childhood between the pharmacy and The Wee Gift Shop \n\n#witchcraftmuseum #magicmuseum #witchmuseum #witchcraft #occult",
+      "engagement_rate": 0.05538,
+      "vs_account_median": 21.72
     },
     {
       "handle": "thehoodwitch",
       "permalink": "https://www.instagram.com/p/DgTN1RJyiof/",
       "timestamp": "2026-11-28T21:31:02+0000",
       "format": "IMAGE",
-      "likes": 1482,
+      "likes": 1509,
       "comments": 13,
       "likes_hidden": false,
       "caption": "There’s a whole lotta fire in the sky right now, with the Sun in Sagittarius, the Moon and Jupiter in Leo, and Saturn and Neptune in Aries.\n\nYou may be feeling restless today, easily irritated, or just fed up with certain people and situations. Mars and Uranus are creating some tension, so please be mindful of impulsive decisions, unnecessary confrontations, or rushing through your day. Especially coming out of a busy holiday week, give yourself some breathing room.\n\nThe Leo Moon can bring some BIG feelings to the surface around our relationships, pride, insecurities, and feeling unappreciated. Sometimes we don’t realize how much resentment we’ve been carrying until something seemingly insignificant just sets us off.\n\nThankfully, Venus in Libra and Jupiter in Leo are also bringing some much-needed warmth into today’s astrology. It’s a beautiful day for creativity, romance, spending time with people whose company you genuinely enjoy, and indulging in the things that make life feel good. Just be mindful of excessive spending, especially with all of the holiday sales happening this weekend! \n\nPersonally, I think today is a good day to limit the amount of chaos you’re consuming. Make some art, play your favorite music, cook , clean or redecorate your altar, or spend time outside. We’ve all been processing a lot lately, both personally and collectively.\n\nGo enjoy your life!  Xo - Bri \n\n🪐For more astrology, extended horoscopes, lunar magic you can join me at Patreon.com/thehoodwitch\n\n✨If you enjoy the work I share here and would like to support it directly, offerings are always appreciated.\n\nVenmo: thehoodwitch\nCash App: $BigWitchEnergy\n\n#astrology #astrología #saturdaze #thehoodwitch",
-      "engagement_rate": 0.00311,
-      "vs_account_median": 18.29
+      "engagement_rate": 0.00316,
+      "vs_account_median": 18.59
     },
     {
       "handle": "thehoodwitch",
       "permalink": "https://www.instagram.com/reel/Df-Z2pxicVr/",
       "timestamp": "2026-11-20T19:33:04+0000",
       "format": "REEL",
-      "likes": 1193,
+      "likes": 1220,
       "comments": 49,
       "likes_hidden": false,
       "caption": "Fun fact: I wrote both of my books from my bed, in true Venusian Taurus style! \n\nYou can usually find me in my bed, surrounded by stacks of old books, going down historical rabbit holes, and losing track of time. It’s genuinely one of my favorite hobbies. \n\nI’ve spent years collecting vintage/rare books on the occult, beauty, and all sorts of strange and fascinating research materials. since so many of you have asked over the years about the books I reference, where I find my information, and what I’m reading, I thought it would be fun to start sharing more of my personal library with you.\n\nI’ll be sharing some of my favorite research books, recommendations, and suggested reading lists exclusively with my Veil Tier members on Patreon. It’s the only tier where I’ll be sharing these reading lists and book recommendations.\n\nConsider it a little look into the books behind the books, and the research that goes into my work.\n\nHappy Friday! Come be a bookworm with me! 📚🖤\n\nPatreon.com/thehoodwitch \n\n#Bibliophile #thehoodwitch #Brujabookshop #Patreon",
-      "engagement_rate": 0.00258,
-      "vs_account_median": 15.18
+      "engagement_rate": 0.00264,
+      "vs_account_median": 15.53
+    },
+    {
+      "handle": "thehoodwitch",
+      "permalink": "https://www.instagram.com/p/DfilO0ci9QX/",
+      "timestamp": "2026-11-10T00:16:33+0000",
+      "format": "IMAGE",
+      "likes": 946,
+      "comments": 4,
+      "likes_hidden": false,
+      "caption": "Your weekly horoscopes for November 9–15 are now live! 🖤\n\nWe’re all students of life, and this week’s astrology has a few lessons for us. Sometimes those lessons come through uncomfortable conversations, old mistakes, or finally recognizing what we’ve been refusing to acknowledge.\n\nThe Scorpio New Moon begins the week by bringing some necessary truths to the surface, while Mercury and Venus finally station direct on Friday, giving us a chance to move forward with a little more clarity.\n\nKEY ASTROLOGICAL DATES THIS WEEK:\n\n🌑 November 9 — New Moon in Scorpio: A time to examine our deepest desires, confront what we’ve been avoiding, and make some necessary changes.\n\nNovember 10 — Venus Retrograde sextile Mars: Relationships benefit from compassion, affection, and a willingness to meet each other halfway.\n\nNovember 12 — Jupiter conjunct the South Node: Old beliefs and personal biases could cloud our judgment. Be mindful of assuming you know everything.\n\nNovember 13 — Mercury & Venus station DIRECT! After weeks of miscommunication, relationship complications, and revisiting the past, we can finally begin putting what we’ve learned into practice.\n\nNovember 14 — Mars conjunct the South Node: Watch your ego! Not every disagreement requires a confrontation, and not everything needs to be a competition.\n\nThere’s a lot to unpack this week, but remember that growth isn’t always about doing something new. Sometimes it’s about finally doing something differently.\n\nYour weekly horoscopes are always FREE at TheHoodwitch.com!\n\nWant to go a little deeper? Every Monday on Patreon, I share extended weekly horoscopes for all 12 zodiac signs, along with practical witch tips and traditional magical workings tailored to the astrology of each sign.\n\nJoin us at Patreon.com/thehoodwitch 🖤\n\n#Astrology #Witchtips #zodiac #witchtips #thehoodwitch",
+      "engagement_rate": 0.00198,
+      "vs_account_median": 11.65
     },
     {
       "handle": "occult.afflecks",
       "permalink": "https://www.instagram.com/p/DfUq3BiReNl/",
       "timestamp": "2026-11-04T14:30:36+0000",
       "format": "IMAGE",
-      "likes": 1339,
+      "likes": 1338,
       "comments": 468,
       "likes_hidden": false,
       "caption": "*COMPETITION CLOSED* \n\nWHO WANTS A LIFE SIZE CUTOUT OF EDWARD OR JACOB?🧛\n\nWe’re giving away these to two of our lucky followers! All you have to do to enter is…\n\n🐺 Be FOLLOWING occult.afflecks \n🐺 LIKE this post\n🐺 COMMENT if you’re Team Edward or Team Jacob\n🐺 SHARE or REPOST for an extra entry!\n\nWe’re going to choose the two winners at random a week today 11/11/26.\n\nGood Luck Locas!\n\n*UK Only*",
-      "engagement_rate": 0.06766,
-      "vs_account_median": 12.32
+      "engagement_rate": 0.06764,
+      "vs_account_median": 11.43
     }
   ],
   "hashtags": {
@@ -886,7 +886,7 @@
         "permalink": "https://www.instagram.com/p/DdbsvU8Ivdt/",
         "timestamp": "2026-09-18T14:55:38+0000",
         "format": "IMAGE",
-        "likes": 7398,
+        "likes": 7393,
         "comments": 202,
         "likes_hidden": false,
         "caption": "Powerful Money Magnet Card ,👍✌️👍\n\n#occult"
@@ -896,30 +896,30 @@
         "permalink": "https://www.instagram.com/p/DbtF-HTk0u5/",
         "timestamp": "2026-08-06T16:00:20+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 5627,
+        "likes": 5626,
         "comments": 510,
         "likes_hidden": false,
         "caption": "They told you Harry Potter is just a children’s story. They told you the magic is harmless. They told you the books are about friendship and courage.\n\nBut what if Harry Potter was inspired by demonic practices — and this is proof?\n\nHere’s what they don’t tell you:\n\n✅ The spells are real — Avada Kedavra. Crucio. Imperio. These are not random sounds. They echo real Latin and Hebrew roots used in older grimoires. The books teach children how to speak them with power and intention. Fiction is the packaging. The language is older than the books.\n\n✅ The occult connection — Ask people deep in the occult what their favorite childhood story was. Harry Potter comes up again and again. The Sorting Hat. The houses. The wands. The bloodlines. It plants the idea that magic is normal, power is inherited, and dark forces can be controlled if you are special enough. That is how the gate opens.\n\n✅ The disguise — The movies made it beautiful. The music made it emotional. Millions of children repeated the spells out loud. They wore the symbols. They joined the houses. They learned that witchcraft is exciting and rebellion is heroic. A generation grew up thinking the occult is just entertainment. Entertainment is the perfect disguise.\n\n💬 Comment HARRY if you see the hidden language.\n❤️ Like if you believe entertainment is used to desensitize you to the occult.\n↗️ Share this before they call you a religious fanatic for reading between the lines.\n\n#HarryPotter #Occult #HiddenLanguage #AvadaKedavra #Gateway"
       },
       {
         "handle": null,
-        "permalink": "https://www.instagram.com/p/DeXF1zNIIJa/",
-        "timestamp": "2026-10-11T16:30:05+0000",
-        "format": "CAROUSEL_ALBUM",
-        "likes": 5449,
-        "comments": 21,
-        "likes_hidden": false,
-        "caption": "The Fury Family is BACK in my sequel “Carnival of Furies”! If you love Coven, True Blood or Anne Rice, try my Southern Gothic adventures today! Available on Kindle and in paperback NOW! Link in bio⬆️⬆️⬆️🖤🦇✨🌙🚬🍸👻🎃💀🎭💄👠🦇🖤 #witch #vampire #occult #lgbt #books"
-      },
-      {
-        "handle": null,
         "permalink": "https://www.instagram.com/p/Dd8yp44loj7/",
         "timestamp": "2026-10-01T11:22:11+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 4368,
+        "likes": 4369,
         "comments": 99,
         "likes_hidden": false,
         "caption": "Exvangelical Thoughts - pt. 10\n\nThe Demon Haunted World\n\n#webcomic #christianity #exvangelical #christiannationalism #occult"
+      },
+      {
+        "handle": null,
+        "permalink": "https://www.instagram.com/p/DeSRIWSEqPj/",
+        "timestamp": "2026-10-09T19:32:32+0000",
+        "format": "CAROUSEL_ALBUM",
+        "likes": 4146,
+        "comments": 21,
+        "likes_hidden": false,
+        "caption": "The Fury Family is BACK in my sequel “Carnival of Furies”! The Grrls are rolling into the Big Easy for beignets and black magick! Available on Kindle and in paperback NOW! Link in bio⬆️⬆️⬆️💖🦇🎡🚬🍸🎭💀🎃👻🎠🎢🦇🎪💖 #witch #occult #vampire #lgbt #books"
       },
       {
         "handle": null,
@@ -933,30 +933,10 @@
       },
       {
         "handle": null,
-        "permalink": "https://www.instagram.com/p/DZGuAyBjYwx/",
-        "timestamp": "2026-06-03T01:17:03+0000",
-        "format": "CAROUSEL_ALBUM",
-        "likes": 3382,
-        "comments": 50,
-        "likes_hidden": false,
-        "caption": "Uma breve lista de cinco livros essenciais na estante de todo estudante do oculto e os motivos para estudá-los.\n\n#estante \n#occult \n#FraterGoya"
-      },
-      {
-        "handle": null,
-        "permalink": "https://www.instagram.com/p/DcymauvDcI_/",
-        "timestamp": "2026-09-02T15:51:27+0000",
-        "format": "CAROUSEL_ALBUM",
-        "likes": 3341,
-        "comments": 6,
-        "likes_hidden": false,
-        "caption": "Freehand action 🖤 \n.\n.\n.\n#occult #tradtattoo #fantasytattoo #wizard #tattoo"
-      },
-      {
-        "handle": null,
         "permalink": "https://www.instagram.com/p/DffiuV0oBxp/",
         "timestamp": "2026-11-08T19:47:48+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 3129,
+        "likes": 3143,
         "comments": 103,
         "likes_hidden": false,
         "caption": "Собрала 15 оккультных триллеров: про культы, ритуалы, вуду и чёрную магию, которая по-настоящему работает.  ЧАСТЬ ПЕРВАЯ. \n\nЗдесь дьявол пишет книги, дома строят под жертвоприношения, а один ритуал длится целый год — без права на ошибку.\nОт культового «Князя тьмы» Карпентера и «Девятых врат» Полански до корейского шедевра «Вопль» и беспощадной «Реинкарнации». \n\nСтарое и новое, европейское и азиатское — но всё об одном: о тьме, которую вызвали, и которая ответила.\n\nЛистай до конца — список внутри. И выбирай, что смотреть, когда стемнеет 🕯\n#esucrime #occult #киноподборка"
@@ -966,7 +946,7 @@
         "permalink": "https://www.instagram.com/p/DdZKzYeFVYw/",
         "timestamp": "2026-09-17T15:20:02+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 2832,
+        "likes": 2834,
         "comments": 238,
         "likes_hidden": false,
         "caption": "There’s never been a “pure” feminism. There’s a very dark side of that movement of which few know. #feminism #marywollstonecraft #firstwavefeminism #occult #cadystanton"
@@ -976,10 +956,30 @@
         "permalink": "https://www.instagram.com/p/DfMlhZSCExY/",
         "timestamp": "2026-11-01T11:06:40+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 2623,
+        "likes": 2630,
         "comments": 44,
         "likes_hidden": false,
         "caption": "Nel silenzio della notte, tra ombre e fiamme, qualcosa si risveglia. 🕯️\n\nNon tutto ciò che è oscuro è malvagio.\nNon tutto ciò che è antico è dimenticato.\n\nCi sono segreti che il tempo non ha cancellato…\ne poteri che attendono soltanto di essere risvegliati.\n\n🌑 La notte appartiene a chi sa ascoltarla.\n\n#Halloween #DarkRitual #Occult #DarkAesthetic #Witchcraft"
+      },
+      {
+        "handle": null,
+        "permalink": "https://www.instagram.com/p/DWFz5yGDepT/",
+        "timestamp": "2026-03-20T03:15:06+0000",
+        "format": "CAROUSEL_ALBUM",
+        "likes": 2252,
+        "comments": 35,
+        "likes_hidden": false,
+        "caption": "When police discovered a white Tata hatchback parked on the service lane of Delhi’s Peeragarhi flyover on February 8, a routine check led to a shocking discovery – three dead bodies inside, with no immediate link between the victims. Investigators soon found themselves in the middle of one of the most intriguing multi-state investigations centreing on a 72-year-old former bangle trader who, they discovered, was the alleged mastermind of an occult racket blending superstition and psychology, and suspected in multiple deaths over four decades.\n\nThe prime suspect in the case was identified as Kamruddin, a Firozabad native who now stands accused of running a sprawling occult network. Despite being previously accused in at least two murders, he managed to continue his so-called “practice” and is suspected to have killed more people than he has been formally charged with.\n\nRead: LINK IN BIO! | More in today's epaper 🗞️\n\n#Delhi #MurderCase #Occult #IndiaNews\n\n(Delhi, murder case, occult, India news)"
+      },
+      {
+        "handle": null,
+        "permalink": "https://www.instagram.com/p/Df-reimgLg7/",
+        "timestamp": "2026-11-20T22:00:48+0000",
+        "format": "IMAGE",
+        "likes": 1207,
+        "comments": 76,
+        "likes_hidden": false,
+        "caption": "🖤⚡️Happy friday⚡️🖤\n\nNecklace is from torvenius 🔥\n\n#sisterband#tattoo#piercing#makeup#gothic"
       }
     ],
     "witchcraft": [
@@ -988,8 +988,8 @@
         "permalink": "https://www.instagram.com/p/DePr0fdEoMI/",
         "timestamp": "2026-10-08T19:28:02+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 19071,
-        "comments": 70,
+        "likes": 19091,
+        "comments": 69,
         "likes_hidden": false,
         "caption": "Our staff is hard at work on your divination! We will be with you momentarily.\n.\n#hamster #witchcraft #illustration #procreateart #procreate"
       },
@@ -998,7 +998,7 @@
         "permalink": "https://www.instagram.com/p/Dd_phbBETb4/",
         "timestamp": "2026-10-02T14:00:03+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 17764,
+        "likes": 17754,
         "comments": 18,
         "likes_hidden": false,
         "caption": "Os “alto em” de um(a) bruxo(a)! ✨\n.\nTiragens de tarot particulares pelo link na bio ;)\n.\n.\n.\n.\n.\n.\n.\n.\n#bruxaria #memes #tarot #witchcraft #reels"
@@ -1008,8 +1008,8 @@
         "permalink": "https://www.instagram.com/p/DcwFfwqFmhr/",
         "timestamp": "2026-09-01T16:25:18+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 15744,
-        "comments": 941,
+        "likes": 15794,
+        "comments": 943,
         "likes_hidden": false,
         "caption": "You blow from outside in. Whoever blows the other way is sending off what already lives there. 🕯️\n\nToday is the first, and the month is still empty, which is exactly why it lets itself be filled. Three fingers of ground cinnamon, the right hand, the door wide open and the words said before the breath.\n\nThe powder stays on the floor until the day ends, and on the 2nd there is a right way to sweep it that undoes the whole thing if you get it backwards.\nSwipe to see them all.\n\n#cinnamon #folkmagic #witchcraft #prosperity #witch"
       },
@@ -1018,7 +1018,7 @@
         "permalink": "https://www.instagram.com/p/Dek7e_TDYFK/",
         "timestamp": "2026-10-17T01:28:58+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 9112,
+        "likes": 9110,
         "comments": 65,
         "likes_hidden": false,
         "caption": "“Broom Buddies”\n\nEveryone needs a BFF.\n\n(gouache on paper, 5” x 7”)\n.\n.\n.\n#witch #halloween #happyhalloween #breastcancerawareness #besties"
@@ -1045,10 +1045,20 @@
       },
       {
         "handle": null,
+        "permalink": "https://www.instagram.com/p/DgMTtEqFvNj/",
+        "timestamp": "2026-11-26T05:02:22+0000",
+        "format": "CAROUSEL_ALBUM",
+        "likes": 7060,
+        "comments": 85,
+        "likes_hidden": false,
+        "caption": "New acquisition: This is a one-of-a-kind, handwritten, unpublished 19th-century grimoire in which Éliphas Lévi, one of the most influential occultists of the modern era, lays out the path to the Philosopher’s Stone by blending Kabbalah, Flamel’s legends, and his own vivid symbolic art. #grimoire #witchcraft #kabbalah #philosophersstone"
+      },
+      {
+        "handle": null,
         "permalink": "https://www.instagram.com/p/DfbJzFIR1dI/",
         "timestamp": "2026-11-07T02:53:05+0000",
         "format": "IMAGE",
-        "likes": 6529,
+        "likes": 6667,
         "comments": 95,
         "likes_hidden": false,
         "caption": "Finally got this beauty out of storage & cleaned 🌞✨🌜 Honestly one of my top 3 celestial finds ever 😮‍💨 since our living room will be one of the last rooms I am styling I had to show you a sneak peak 🤭 I cannot wait to show you my plans for this room & the gallery wall behind this epic piece of furniture 🪄 #fypage #livingroom #celestial #90shome #nostalgiacontent"
@@ -1058,30 +1068,20 @@
         "permalink": "https://www.instagram.com/p/Dfczan7EUIE/",
         "timestamp": "2026-11-07T18:15:56+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 5951,
-        "comments": 327,
+        "likes": 6019,
+        "comments": 330,
         "likes_hidden": false,
         "caption": "FOLLOW & SHARE 3 TIMES TO CLAIM ❤️\n\nSAVE FOR LATER\n\nCOMMENT: 1111 ( FOR PERMANENT RESULTS) \n\nYou must draw your sigil with green colour during the auspicious Diwali Muhurat on 8th November 2026 during 5:54 PM–7:50 PM after pooja or 11:11 pm. \n\nIf you miss the 8th November window, you can alternatively draw your sigil on 11/11 Portal 11th November 2026 at exactly 11:11 AM or 11:11 PM \n\n#witchcraft #witchesofinstagram #witchesofig #witch #magic\n\n(Diwali, money, spell, sigil, magic, 11/11 portal)"
       },
       {
         "handle": null,
-        "permalink": "https://www.instagram.com/p/DeUYWAVAmzf/",
-        "timestamp": "2026-10-10T15:15:45+0000",
+        "permalink": "https://www.instagram.com/p/DeNUT8lS8n-/",
+        "timestamp": "2026-10-07T21:46:03+0000",
         "format": "IMAGE",
-        "likes": 4459,
-        "comments": 17,
+        "likes": 4420,
+        "comments": 605,
         "likes_hidden": false,
-        "caption": "10/10 portal & Libra New Moon said manifest bigger, bitch!!!🌙🔑\n\nI made a little free key ritual for Patreon if you wanna actually do something with all this energy instead of just staring at the moon and hoping for the best 😂 Link in bio to join the coven!🖤\n\n#newmooninlibra #witchmemes #manifestation #astrologymemes #zodiacmemes"
-      },
-      {
-        "handle": null,
-        "permalink": "https://www.instagram.com/p/DgUZ3y8oL25/",
-        "timestamp": "2026-11-29T08:30:02+0000",
-        "format": "CAROUSEL_ALBUM",
-        "likes": 3051,
-        "comments": 42,
-        "likes_hidden": false,
-        "caption": "I had a fun time listening to dreleanorjanega talk about witches on historyhit and decided to do a silly lil comic about a witch couple and their penis tree. Honestly? I’m disappointed there aren’t more penis trees out there. Or perhaps there are, they’re just concealed penis trees. 🤔 #comics #webcomics #witches #witchcraft #silly"
+        "caption": "Would you rather visit your ancestors in the past or meet your descendants in the future? \n\nOctober and November are months of ancestral veneration. We tend our altars, prepare offerings, and spend time honoring our dead. This year, Venus retrograde in Scorpio brings questions of love and inheritance into that practice. Some of the beliefs we’re reconsidering have been in our families longer than anyone can remember.\n\nWith Mercury also in Scorpio, I’m interested in what we could learn if we could hear the stories firsthand. Family history changes depending on who is telling it. There are things people take to the grave that everyone else spends a lifetime trying to understand.\n\nIf you could sit down with an ancestor, what would you actually ask? Would you want to know how they practiced their magic? Who taught them? Would you tell them what happened to their children or homes? \n\nI wonder what they would make of us. Would they recognize something they had prayed for, or have some serious questions about what the hell we’re doing. \n\nMeeting our descendants would put us on the other side of that conversation. We would be answering questions about our beliefs, our choices, and things we never imagined anyone would remember.\n\nThat feels like a question worth sitting with this ancestor season. Would you go back, or would you go forward? 🤔🤔\n\n#Ancestors #spiritSeason #witchcraft  #thehoodwitch"
       }
     ],
     "esoteric": [
@@ -1090,20 +1090,10 @@
         "permalink": "https://www.instagram.com/p/DY-UBCwMVtz/",
         "timestamp": "2026-05-30T18:56:25+0000",
         "format": "IMAGE",
-        "likes": 10150,
+        "likes": 10146,
         "comments": 204,
         "likes_hidden": false,
         "caption": "The temples have fallen silent. The priesthoods have vanished. Empires have risen from dust and returned to it. Yet the current of the Ancient Wisdom has never ceased to flow.\n\nFrom the shadowed sanctuaries of Egypt, where the mysteries of divine kingship, cosmic order, and the perfection of the soul were first clothed in symbol and ritual, there emerged a tradition not bound to any single creed or civilization. The outward forms changed with the centuries — pagan, Christian, Enlightenment, and secular, but the inner doctrine endured.\n\nFreemasonry stands as one of the great vessels of that continuity. Neither a religion nor a relic of the past, it serves as a living repository of initiatic knowledge, preserving through allegory, architecture, geometry, and ceremonial drama those perennial truths once taught within the mystery schools of antiquity. The sacred eye, the pillars, the celestial vault, the working tools of the builder; all are fragments of a language far older than the modern world.\n\nThe Pharaoh and the Mason are separated by millennia, yet they stand beneath the same Light. One gazes upon the mysteries through the symbols of Egypt, the other through the symbolism of the Lodge. The garments differ; the wisdom remains.\n\nFor while nations, faiths, and philosophies pass through successive ages, the Brotherhood persists as a guardian of the hidden tradition, preserving the ember of ancient knowledge against the darkness of forgetfulness, carrying it from age to age until the seeker is prepared to receive it.\n\nLux ex Tenebris. Ordo ab Chao.\nThe forms of civilization change; the Mystery endures."
-      },
-      {
-        "handle": null,
-        "permalink": "https://www.instagram.com/p/DTvUQJbAQW0/",
-        "timestamp": "2026-01-20T16:32:27+0000",
-        "format": "CAROUSEL_ALBUM",
-        "likes": 6036,
-        "comments": 177,
-        "likes_hidden": false,
-        "caption": "Xena: Warrior Princess wasn't just a show. It was an esoteric blueprint.\n\nFalse light. Shadow integration. Karma. Sovereignty. The Way of the Spiritual Warrior.\n\nWhat's your favorite episode?\n\n#xenawarriorprincess #esoteric #shadowwork #spiritualsovereignty #hiddenteachings"
       },
       {
         "handle": null,
@@ -1150,7 +1140,7 @@
         "permalink": "https://www.instagram.com/p/DWEaOFCAvBh/",
         "timestamp": "2026-03-19T14:11:26+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 2497,
+        "likes": 2491,
         "comments": 22,
         "likes_hidden": false,
         "caption": "Let’s make one thing clear from the start. God is everything, but religion, as most people know it, is something constructed. Not divine in its current form, but shaped over time by human hands with power and control in mind. History wasn’t just written, it was edited, filtered, and locked away until truth became distant and almost unrecognizable.\n\nWhat we live in is not just a world, it’s a curated version of reality. Information was never meant to be fully free, because free information wakes people up. And once people wake up, the illusion begins to crack. That’s why truth is often hidden, complicated, or drowned in noise.\n\nThey didn’t just organize society, they divided perception. Borders were drawn not only on maps, but in minds. Countries became enclosures, ideologies became identities, and people forgot what unity feels like. Instead, they were placed into systems where they compete for survival, believing that’s natural.\n\nMeanwhile, those at the top never played the same game. They sit at the table while others fight over crumbs and call it competition. In reality, it’s a controlled structure where distraction keeps most from seeing the bigger picture.\n\nEven spirituality was reshaped. People were taught to pray from a place of weakness, hoping to be saved, instead of understanding their connection to something greater. And a person who believes they are powerless is easier to guide.\n\nIf everything broke at once, systems, beliefs, everything people rely on, the truth wouldn’t disappear with it. It would do the opposite. It would surface. Because truth doesn’t depend on structures, only illusions do. And once those structures fail, what’s left is raw understanding. Not comfort, not fear, just clarity that was always there, buried under layers.\n\nWhat we call truth today is often just an inherited version, passed through generations, translated, adjusted, and reshaped until it fits a certain narrative. Not necessarily false, but not untouched either.\n\nSo the real question was never about finding truth. It’s about realizing who shaped the version of truth you’ve been given, and why❓\n\n#33\n#esoteric\n#gnosticism \n#esotericknowledge \n#mason"
@@ -1160,7 +1150,7 @@
         "permalink": "https://www.instagram.com/p/Dd_HfMwq8Oe/",
         "timestamp": "2026-10-02T09:06:01+0000",
         "format": "IMAGE",
-        "likes": 1962,
+        "likes": 1963,
         "comments": 47,
         "likes_hidden": false,
         "caption": "Transmission received ~ detail\n.\n.\n.\n.\n.\n.\n.\n.\n.\n\n#oilpainting \n#symbolism\n#art\n#esoteric \n#surreal"
@@ -1170,20 +1160,30 @@
         "permalink": "https://www.instagram.com/p/DeKRXA4ln1l/",
         "timestamp": "2026-10-06T17:00:04+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 1753,
+        "likes": 1752,
         "comments": 24,
         "likes_hidden": false,
         "caption": "🪽🪽\n\n#esoteric #imjustagirl #womenwhorunwiththewolves #darkfeminine #foryou"
       },
       {
         "handle": null,
-        "permalink": "https://www.instagram.com/p/DQ6mCGFipy2/",
-        "timestamp": "2025-11-11T12:05:17+0000",
-        "format": "CAROUSEL_ALBUM",
-        "likes": 1450,
-        "comments": 68,
+        "permalink": "https://www.instagram.com/p/DSExL9bjOKF/",
+        "timestamp": "2025-12-10T07:26:33+0000",
+        "format": "IMAGE",
+        "likes": 850,
+        "comments": 655,
         "likes_hidden": false,
-        "caption": "💜 Fische lieben still, aber grenzenlos. Ihre Liebe ist kein Besitz, sondern ein Strömen – ein sanftes Hinüberfließen von Seele zu Seele. Sie lieben nicht, um zu halten, sondern um zu verstehen. Für sie bedeutet Liebe nicht Kontrolle, sondern Hingabe. Sie öffnen ihr Herz, ohne Bedingungen, und lassen die Welt durch sich hindurch fließen, als wäre sie Wasser. In ihrer Nähe wird alles weicher, ruhiger, durchlässiger.\n\n🌊 Fische fühlen tiefer, als sie erklären können. Sie sehen im Anderen nicht nur die Person, sondern das, was dahinter liegt – die Sehnsucht, die Wunde, das Unausgesprochene. Ihre Liebe ist ein Glaube, kein Plan. Sie schenken Vertrauen, noch bevor es verdient ist, und bleiben, selbst wenn der Weg schwierig wird. Doch manchmal verlieren sie sich in diesem Mitgefühl, vergeben zu viel, hoffen zu lange, weil sie spüren, dass jede Seele ihren eigenen Grund für Schmerz hat.\n\n💜 Wenn sie gehen, geschieht es leise. Kein Drama, keine Vorwürfe, keine Wut. Sie ziehen sich zurück, wie das Meer sich von der Küste löst – still, würdevoll, friedlich. Doch wer einmal von einem Fisch geliebt wurde, trägt dieses Gefühl weiter: die Erinnerung an etwas Reines, Bedingungsloses, fast Himmlisches.\n\n🌊 Denn Fische lieben nicht, um zu besitzen – sie lieben, um zu verbinden. Und selbst wenn sie loslassen, bleibt etwas in der Tiefe bestehen. Wie das Meer, das jede Berührung bewahrt, lange nachdem die Welle vergangen ist.\n\nWelches Sternzeichen soll als Nächstes kommen? 🧡\n\n#astro #astrology #astrologie #pisces #pisceslove #spiritual #spirituality #esoteric #healing #energyhealing #zodiac #zodiacsigns"
+        "caption": "Questa mattina ti raggiunge una benedizione che illumina, e lo fa nel momento esatto in cui il tuo cuore è pronto a riceverla.\nIl Sigillo dell’Abbondanza Chiara risponde sempre alla tua vibrazione: quando offri energia con amore, l’universo la riconosce e la rimanda indietro moltiplicata, più limpida, più forte, più tua.\n\nL’abbondanza non è solo ciò che arriva, ma ciò che risvegli dentro di te quando scegli di restare in apertura, presenza e gratitudine.\nÈ così che il vero esoterismo si muove: attraverso l’amore che mette ordine, che schiarisce la strada e che ti riconnette alla parte più luminosa della tua visione.\n\nSe senti questa chiamata, scrivi Accolgo nei commenti e permetti a questa energia di aprire la tua giornata con vibrazione alta e passo sicuro. ✨ SORGI 🌟\n\n#Desdemona #Desdetarot #BenedizioneDelMattino #Abbondanza #Accolgo #esoteric #esoterismo #tarotonline #tarotreading #tarotcommunity #tarotgram"
+      },
+      {
+        "handle": null,
+        "permalink": "https://www.instagram.com/p/DcOXHUdlUhb/",
+        "timestamp": "2026-08-19T14:05:04+0000",
+        "format": "CAROUSEL_ALBUM",
+        "likes": 1140,
+        "comments": 108,
+        "likes_hidden": false,
+        "caption": "Many of these texts open doors you cannot close. Which one are you pulling off the shelf?\n\n#occultbooks #rarebooks #occult #esoteric #satanism"
       }
     ],
     "hermeticism": [
@@ -1192,10 +1192,20 @@
         "permalink": "https://www.instagram.com/p/DExM_iJB-zA/",
         "timestamp": "2025-01-13T14:16:35+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 19580,
+        "likes": 19574,
         "comments": 186,
         "likes_hidden": false,
         "caption": "For those unfamiliar with Plato’s allegory of The Cave, it dates back almost 2.5 thousand years and tells of a group of prisoners who have lived their whole lives chained up in a cave. Behind the prisoners is a group of puppet masters, casting shadows from a fire onto the wall in front of the prisoners. The prisoners mistake these shadows for reality, totally oblivious to the outside world. One day, one of the prisoners manages to break free of his chains and escape the cave. He experiences the real world - 3 dimensional shapes, colours and smells for the first time. He realises that this the true reality and that he has lived his entire life in illusion. He returns to the cave to tell the other prisoners about the real world and encourage them to escape. The prisoners don’t believe him. They think he is crazy and they cling to the familiar illusory reality they have always known. \n\nThese powerful metaphors serve as reminders that there is more to reality than we have been conditioned to believe. That we live in illusion and there are oppressive/controlling forces at work. \n\nMost people find comfort in their illusions, they do not want to wake up to Truth, even though Truth means freedom. \n\nThey would rather live a comfortable life of illusion and slavery (blue pill), than face uncomfortable, world-shattering Truths, wake up to reality and strive for freedom (red pill).\n\nWe would be wise to heed these stories, and recognise their insight as we strive to awaken into Truth. \n\nTruth is inseparable from freedom. Thus, to awaken to Truth, is to move toward freedom. \n\nLike, save and follow (alchemical.awakening) for more ☯️\n\n-\n-\n-\n\n#awakening #consciousness #spirituality #philosophy #psychology #spiritualawakening #spiritualgrowth #hermeticism #frequency"
+      },
+      {
+        "handle": null,
+        "permalink": "https://www.instagram.com/p/DKrOSmrs4Ca/",
+        "timestamp": "2025-06-09T09:40:51+0000",
+        "format": "IMAGE",
+        "likes": 8587,
+        "comments": 75,
+        "likes_hidden": false,
+        "caption": "-XCIII-\nCredit: xciiisociety \n#saturn #lucumi #santero #memetics #mememagic #qblh #hermeticorderofthegoldendawn #hermeticism #occultism #voudon #blackcube #93 #gnostic #voodoo #palomayombe #lucifer #blackcubereligion #blackcubeofsaturn #qabbalah #rosecroix #saturnworship #elegba #hermeticism #alchemy #goetia #blackcube #occultmemes #̬̇̐ͥs̹ͧͣͯu̝͉̖r̟͓ͭreͪ̊a̤̜̍l̰̒ͯm̮̲e̱̹̰ͤ̓m̆ͤe͖s̜͚ͨ̂ #discordianism #konxompax #lightinextension #memetics #voudon"
       },
       {
         "handle": null,
@@ -1212,7 +1222,7 @@
         "permalink": "https://www.instagram.com/p/Dd4vRFAz36Q/",
         "timestamp": "2026-09-29T21:35:51+0000",
         "format": "IMAGE",
-        "likes": 1089,
+        "likes": 1088,
         "comments": 1,
         "likes_hidden": false,
         "caption": "Egyn, Demon King of the North. // According to the Grimoire of St. Cyprian, Egyn is one of the Four Demon Kings, and is attributed to the North. He is associated with a blue, crowned bear, representing the element of Earth. In Clavis Inferni, Egyn is placed in opposition to the Archangel Uriel. He is associated with knowledge of the natural world, hidden things, and the revelation of secrets. // Sterling silver, link in profile."
@@ -1222,7 +1232,7 @@
         "permalink": "https://www.instagram.com/p/DffKfFbuY1R/",
         "timestamp": "2026-11-08T16:16:36+0000",
         "format": "IMAGE",
-        "likes": 967,
+        "likes": 964,
         "comments": 1,
         "likes_hidden": false,
         "caption": "ATHENA PARTHENOS. // Athena Parthenos represents another aspect of the Divine Feminine. As Parthenos, the Virgin, Athena belongs to herself. Her virginity can be understood not simply as the absence of sexuality, but as independence and self-possession. She represents wisdom, craftsmanship, protection, and strength. Her power comes from knowing when to create, when to protect, and when to fight. The statue represented Athena as the patron goddess and protector of Athens, embodying wisdom, warfare, and the authority of the city, and is reflected in Athena’s relationship with weaving. // Sterling silver, link in profile."
@@ -1239,33 +1249,13 @@
       },
       {
         "handle": null,
-        "permalink": "https://www.instagram.com/p/CsbWM96pDGV/",
-        "timestamp": "2023-05-19T14:00:00+0000",
-        "format": "CAROUSEL_ALBUM",
-        "likes": null,
-        "comments": 13,
-        "likes_hidden": true,
-        "caption": "#nevillegoddard #newthought #metaphysics #metaphysical #hermeticism #godconciousness #youaregod #imaginationisgod #magick #mentaldiet #thegodwithin #drjosephmurphy #louiseberlay"
-      },
-      {
-        "handle": null,
-        "permalink": "https://www.instagram.com/p/C3DLhD6rl3h/",
-        "timestamp": "2024-02-07T14:30:00+0000",
+        "permalink": "https://www.instagram.com/p/C3UlSgXPZQA/",
+        "timestamp": "2024-02-14T08:42:48+0000",
         "format": "IMAGE",
-        "likes": null,
-        "comments": 10,
-        "likes_hidden": true,
-        "caption": "#nevillegoddard #newthought #metaphysics #metaphysical #hermeticism #godconciousness #youaregod #imaginationisgod #magick #mentaldiet #thegodwithin #drjosephmurphy #louiseberlay"
-      },
-      {
-        "handle": null,
-        "permalink": "https://www.instagram.com/p/C4anp6Uu5QW/",
-        "timestamp": "2024-03-12T13:30:00+0000",
-        "format": "IMAGE",
-        "likes": null,
-        "comments": 9,
-        "likes_hidden": true,
-        "caption": "#nevillegoddard #newthought #metaphysics #metaphysical #hermeticism #godconciousness #youaregod #imaginationisgod #magick #mentaldiet #thegodwithin #drjosephmurphy #louiseberlay"
+        "likes": 510,
+        "comments": 6,
+        "likes_hidden": false,
+        "caption": "#framedpainting #oiloncanvas #theUnmanifest #Nous #unifiedfield #symbolism #hermeticism #Thoth #pleroma #sourceofcreativity&form #abstractart #makeartnotopinions #cosmology"
       },
       {
         "handle": null,
@@ -1286,108 +1276,118 @@
         "comments": 5,
         "likes_hidden": true,
         "caption": "#metaphysical #hermeticism #godconciousness #youaregod #imaginationisgod #magick #mentaldiet #thegodwithin #drjosephmurphy #louiseberlay"
+      },
+      {
+        "handle": null,
+        "permalink": "https://www.instagram.com/p/C5lSszHOixq/",
+        "timestamp": "2024-04-10T13:30:00+0000",
+        "format": "IMAGE",
+        "likes": null,
+        "comments": 5,
+        "likes_hidden": true,
+        "caption": "#nevillegoddard #newthought #metaphysics #metaphysical #hermeticism #godconciousness #youaregod #imaginationisgod #magick #mentaldiet #thegodwithin #drjosephmurphy #louiseberlay"
       }
     ],
     "tarot": [
       {
         "handle": null,
-        "permalink": "https://www.instagram.com/p/DgVxcX4NSNC/",
-        "timestamp": "2026-11-29T21:15:49+0000",
+        "permalink": "https://www.instagram.com/p/Dgaai8IxlnA/",
+        "timestamp": "2026-12-01T16:32:02+0000",
         "format": "IMAGE",
-        "likes": 38279,
-        "comments": 54,
+        "likes": 5287,
+        "comments": 229,
         "likes_hidden": false,
-        "caption": "Salve a malandragem! ❤️ — Consultas a partir de 15,00.\nEntre em contato através do link na bio ou Direct. \n\n.\n\n#umbanda #cartomante #espiritualidade #tarot #orixa"
+        "caption": "#acuario ♒️ \n\n#endiosconfío💯pre❤ #tarot #predicciones #horoscopo"
       },
       {
         "handle": null,
-        "permalink": "https://www.instagram.com/p/DgVO8o8joZ1/",
-        "timestamp": "2026-11-29T16:13:58+0000",
+        "permalink": "https://www.instagram.com/p/DgcgeipG0tI/",
+        "timestamp": "2026-12-02T12:01:50+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 5885,
-        "comments": 62,
+        "likes": 4710,
+        "comments": 29,
         "likes_hidden": false,
-        "caption": "#tarotreadings #linkinbio #tarot #learntarot #relationships"
+        "caption": "⭐️SWIPE➡️| WATER SIGNS 🌊💦 CANCER ♋️ SCORPIO ♏️ PISCES ♓️/ EARTH SIGNS 🌎🌳TAURUS ♉️ VIRGO ♍️ CAPRICORN ♑️ ✨ DAILY HOROSCOPE‼️\nDEC 2nd 2026📍 TAKE WHAT RESONATES AND LEAVE THE REST! Don’t forget to checkout your SUN, MOON, RISING and VENUS Signs for a more detailed message!\n\n✨TO DONATE! THE ANGEL NUMBER OF DONATION IF YOU WOULD LIKE TO DONATE THIS MONTH IS $11.11! May God Bless You Back 10x Fold! Any Donation Is Appreciated!\n💸CASHAPP: $PrincessMecca\n\nSending you an abundance of Peace Love and Light, ALWAYS!🤍✨ \n\n#tarot #zodiac #tarotreadersofig #love #meccasgems"
       },
       {
         "handle": null,
-        "permalink": "https://www.instagram.com/p/DgNYMD5ETLC/",
-        "timestamp": "2026-11-26T15:00:00+0000",
+        "permalink": "https://www.instagram.com/p/DgayGgpkuVC/",
+        "timestamp": "2026-12-01T19:57:21+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 3488,
-        "comments": 39,
+        "likes": 2612,
+        "comments": 20,
         "likes_hidden": false,
-        "caption": "2026 ainda não terminou. ✨\n\nTirei uma carta pra cada signo e trouxe o que ainda vai acontecer até o dia 31. Lê o seu sol e o seu ascendente.\n\nSalva esse post e volta aqui na virada pra me contar se aconteceu. Vou querer saber, hein!\n\nComenta o seu signo e manda pra quem precisa ler isso hoje. 🔮\n\n#tarot #signos #previsao2026 #horoscopo #bruxocris #tarotdodia #astrologia #fimdeano"
+        "caption": "Bidding Starts at 25 usd for a Signed “Moon & Sun” Print comment with your bid below \n.\n#moonlovers #themoon #thesun #tarot #tarotcommunity"
       },
       {
         "handle": null,
-        "permalink": "https://www.instagram.com/p/DgGncOyoydV/",
-        "timestamp": "2026-11-23T23:59:23+0000",
+        "permalink": "https://www.instagram.com/p/DgYdfBCH6jh/",
+        "timestamp": "2026-11-30T22:18:43+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 1782,
-        "comments": 581,
+        "likes": 2574,
+        "comments": 24,
         "likes_hidden": false,
-        "caption": "Siga guilhermeduweterapeuta \n\n#tarot #espiritualidade"
+        "caption": "Diciembre va a ser EPICO 💜💜💜💜💜🕯️🙏🏼🙏🏼🙏🏼🙏🏼🙏🏼🙏🏼🕯️🕯️🕯️🕯️🕯️🕯️🙏🏼🙏🏼🙏🏼🙏🏼 AMEN \n\n- libras déjense de joder \n- escorpio que te pasó 🤨 \n- géminis y piscis están en su lover era mal JAJAJ \n\n#horoscope #astrology #tarot #love"
       },
       {
         "handle": null,
-        "permalink": "https://www.instagram.com/p/DgPXa9Lh7fb/",
-        "timestamp": "2026-11-27T09:33:34+0000",
+        "permalink": "https://www.instagram.com/p/Dgcjti9Jzjc/",
+        "timestamp": "2026-12-02T12:30:06+0000",
+        "format": "CAROUSEL_ALBUM",
+        "likes": 2072,
+        "comments": 8,
+        "likes_hidden": false,
+        "caption": "🔮 Horóscopo para #Libra #Escorpio #Sagitario #Capricornio #Acuario y #Piscis del 1ro al 15 de diciembre 💫\n\nEsto es un pequeño resumen, las predicciones completas ya están signo por signo en mi canal de YouTube: Maya Luna Tarot. Los espero por allá 🔥\n\n🔮 Solicita tu lectura de Tarot personal:\n📲 WhatsApp: +58 424-1037011\n📩 infomayaluna@gmail.com\n.\n.\n.\n.\n#MayaLuna #horóscopo #lecturadetarot #tarot #predicciones #horoscopo #horoscopohoy #Tarotonline #tarotista #consultadetarot #consultadetarotonline #horoscopodiciembre #prediccionesdiciembre #tarotista #tarothoy"
+      },
+      {
+        "handle": null,
+        "permalink": "https://www.instagram.com/p/DgQSrh6lhAy/",
+        "timestamp": "2026-11-27T18:10:23+0000",
+        "format": "CAROUSEL_ALBUM",
+        "likes": 1746,
+        "comments": 13,
+        "likes_hidden": false,
+        "caption": "qual red flag te representa mais? 🤣🚩\n\n#tarot #memestarot #tarotbrasil #arcanos #humor"
+      },
+      {
+        "handle": null,
+        "permalink": "https://www.instagram.com/p/DgXBf0QNOT3/",
+        "timestamp": "2026-11-30T08:56:44+0000",
         "format": "IMAGE",
-        "likes": 2259,
+        "likes": 1532,
         "comments": 2,
         "likes_hidden": false,
-        "caption": "Sempre stato e sempre sarà👁️\n\n#fy #meme #tarot #perte"
-      },
-      {
-        "handle": null,
-        "permalink": "https://www.instagram.com/p/DgUsRvrNHPI/",
-        "timestamp": "2026-11-29T11:12:50+0000",
-        "format": "IMAGE",
-        "likes": 749,
-        "comments": 1364,
-        "likes_hidden": false,
-        "caption": "“Hay algo que necesitas saber HOY…”\n\nSi has llegado hasta aquí, no es casualidad. Tus guías espirituales han traído este mensaje para ti…\n\nHoy el tarot tiene algo importante que revelarte:\n\n💭 ¿Qué necesitas saber en este momento de tu vida?\n\nCierra los ojos unos segundos… conecta con tu intuición…\ny elige el mazo que más te llame:\n\n🃏 Mazo 1\n🃏 Mazo 2\n\nNo lo pienses demasiado… tu alma ya sabe la respuesta.\n\n🌟Escríbeme en comentarios: Mazo 1 o Mazo 2.\n\n🌟Déjame tu ❤️.\n\n🌟Comparte si crees que puedes ayudar a otras personas.\n\n🌟Espera tu respuesta hoy mismo.\n\nRecibirás el mensaje que el universo tiene preparado para ti… ✨\n\n💫 Recuerda: si este mensaje ha llegado a ti, es porque algo dentro de ti está listo para ver la verdad…\n\n💖 Y si sientes que necesitas ir más allá, tener claridad real sobre tu situación y respuestas profundas…\npuedes escribirme por privado o WhatsApp para una consulta personalizada conmigo.\n\nWhatsApp +34 744 609 944\n\nCon amor,\nAngela💖\n\n#angelatarotreiki #tarotistaprofesional #tarot #tarotreadings #tarotlover"
-      },
-      {
-        "handle": null,
-        "permalink": "https://www.instagram.com/p/DgV5oUcH2Kc/",
-        "timestamp": "2026-11-29T22:26:56+0000",
-        "format": "CAROUSEL_ALBUM",
-        "likes": 1937,
-        "comments": 6,
-        "likes_hidden": false,
-        "caption": "Se os arcanos falassem… 🤣 Qual é você?\n\n#tarot #arcanos #memes #humor #cartomancia"
+        "caption": "Scusa ma non posso proprio🙅🏻‍♀️🔮\n\nPreparatevi per le nuove offerte di Dicembre, disponibilità Consulti e Percorsi Energetici LIMITATA⚠️💖\n\n#fy #meme #tarot #perte"
       },
       {
         "handle": null,
         "permalink": "https://www.instagram.com/p/DgShuqkIBqV/",
         "timestamp": "2026-11-28T15:00:05+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 1049,
-        "comments": 26,
+        "likes": 1304,
+        "comments": 27,
         "likes_hidden": false,
         "caption": "¿VOS SABÉS TODO LO QUE HAY DETRÁS DEL HORÓSCOPO CONSCIENTE? 🔭🔮\n\nA veces siento que cada vez que hago un horóscopo escribo un libro entero. ¡Y no exagero! 😂\n\nPrimero hay que estudiar los movimientos astrológicos del mes, observar los tránsitos, comprender cómo se relacionan con cada signo y qué procesos pueden estar activando.\n\nDespués viene el Tarot: abrir las cartas, explorar simbólicamente cómo se van desarrollando esos movimientos y qué mensajes nos ofrecen.\n\nTambién está la canalización, ese espacio de escucha en el que recibo aquello que mis guías espirituales me transmiten.\n\nY entonces... ¡a escribir!\n\nEscribir, desarrollar, resumir, volver a resumir (porque si por mí fuera, les entregaría un tratado astrológico de 300 páginas).\n\nBuscar imágenes, elegir música, preparar el material, subirlo al blog, revisar que todo esté disponible...\n\nY todo esto entre cursos, sesiones, planificaciones, hacer de papá, esposo, entrenar, leer, meditar, ver algún atardecer, comer algo rico, respirar, ducharme y dedicar un ratito a no hacer absolutamente nada.\n\nAhhh... ¡Y contestar mensajeeeeessss! Que a veces es la tarea más ajetreada de todas. Jajajaja.\n\nSer emprendedor tiene mucho de ese famoso do it yourself: uno termina haciendo de todo, todo el tiempo. ¡Una tarea 24/7!\n\nPero todo cobra sentido cuando este trabajo llega a vos y te ayuda a comprender qué está sucediendo en el cielo y cómo esos movimientos pueden resonar en tu propio universo.\n\nPorque no se trata de predecir tu vida, sino de ofrecerte herramientas para transitarla con mayor conciencia.\n\n✨ YA ESTÁ DISPONIBLE EL HORÓSCOPO CONSCIENTE DE DICIEMBRE.\n\nEntrá en caminosdeconocimiento y descubrí las energías que nos acompañarán durante el mes.\n\n¿Querés acceder a la versión extendida? Es un plus de contenido que podés encontrar desde el enlace de nuestro perfil, en la publicación correspondiente y en nuestro Grupo Exclusivo y Silencioso de WhatsApp, donde compartimos el horóscopo todos los meses, sin falta.\n\nAquí y ahora. ¡Que los astros nos encuentren conscientes!\n\nNamasté 🙏\n\nPor AlbertoRoss77\n\n#HoróscopoConsciente #AstrologíaConsciente #Tarot #Diciembre2026 #CaminosDeConocimiento"
       },
       {
         "handle": null,
-        "permalink": "https://www.instagram.com/p/DgLBEd7m_MX/",
-        "timestamp": "2026-11-25T17:00:18+0000",
+        "permalink": "https://www.instagram.com/p/DgZSU55DU9l/",
+        "timestamp": "2026-12-01T06:00:01+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 1038,
-        "comments": 13,
+        "likes": 549,
+        "comments": 753,
         "likes_hidden": false,
-        "caption": "🌕\nMensaje de la luna llena para cada signo \n\n•Lee tu singo solar, lunar y ascendente. Si no resuena uno con tu realidad, puede que el otro te represente más. Quédate con lo que te haga sentido.\n•Si te gusta; comparte, comenta y repostea.\n•La agenda para lecturas está abierta, háblame por interno. \n\nCon amor,\n🌙.\n#lunallenaengéminis #tarot"
+        "caption": "🎄 CASE N°1 🎁\n\nEt si nous commencions ce mois de décembre avec un peu de magie ? ✨\n\nPour cette première case du calendrier de l’Avent, j’ai décidé de vous gâter en vous offrant la possibilité de remporter une séance complète de voyance avec moi, en visio ou par téléphone, selon votre préférence. 🔮\n\nPour tenter de remporter ce cadeau, rien de plus simple :\n\n✨ Être abonné(e) à mon compte emma_lacartomancienne \n💟 Aimer cette publication.\n🔁 Repartager cette publication pour ne pas oublier de revenir découvrir le résultat.\n👯 Inviter une personne à participer en commentaire.\n\nC’est l’occasion de faire le point sur votre vie, d’explorer vos interrogations et d’aborder la nouvelle année avec davantage de clarté.\n\nQue la magie de Noël vous accompagne et que la chance soit avec vous ! 🍀\n\nBonne chance à toutes et à tous ! 🤍\n\nPs : Plus il y a de commentaires et plus vous avez de chance de gagner 🏆 \n\nRésultat en Story Vendredi soir \n\n#CalendrierDeLAvent #ConcoursInstagram #Voyance #Tarot #Guidance"
       },
       {
         "handle": null,
-        "permalink": "https://www.instagram.com/p/DgP7kaDCH3r/",
-        "timestamp": "2026-11-27T14:48:26+0000",
+        "permalink": "https://www.instagram.com/p/DgcqEQ2DYMz/",
+        "timestamp": "2026-12-02T13:25:02+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 1035,
-        "comments": 4,
+        "likes": 1296,
+        "comments": 3,
         "likes_hidden": false,
-        "caption": "XIII. Death \n\n#art #ocart #ocartist #aquarelle #tarot"
+        "caption": "Qual mais combina com seu mundo? ✨\n.\nTiragens de tarot particulares pelo link na bio! \n.\n.\n.\n.\n.\n.\n#bruxaria #tarot #espiritualidade #memes #umbanda"
       }
     ],
     "alchemy": [
@@ -1396,7 +1396,7 @@
         "permalink": "https://www.instagram.com/p/DYLZF-GiWfC/",
         "timestamp": "2026-05-11T00:19:04+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 292303,
+        "likes": 292270,
         "comments": 2944,
         "likes_hidden": false,
         "caption": "Yale has a secret. And it’s been locked behind marble walls for 60 years 🕯️\n\nInside one of the most prestigious universities in America sits a collection of over 300 medieval and Renaissance manuscripts on the dark arts. The kind of books medieval kings would have killed for. The kind of books the Catholic Church tried to burn. The kind of books most people don’t even know exist.\n\nSpells to turn lead into gold. Instructions for summoning spirits. Recipes for the legendary Philosopher’s Stone. Original alchemy notes by Sir Isaac Newton, who spent more of his life chasing magic than he did chasing physics.\nIt’s called The Mellon Alchemy Collection. And it got there because of one woman.\n\nIn the 1940s, Mary Mellon, the wife of one of America’s wealthiest men, fell down a rabbit hole. After meeting psychiatrist Carl Jung, she became obsessed with alchemy and began quietly buying up some of the rarest occult manuscripts on Earth. When she died at just 41 years old, her husband Paul donated her entire collection to Yale in her memory.\n\nToday it lives inside the Beinecke Rare Book Library, a six-story marble tower of books so precious that rumor has it the building will suffocate anyone inside if a fire ever breaks out — to save the manuscripts first.\n\nThe best part? Yale digitized almost all of it. You can read books medieval rulers killed people for. From your couch. For free.\n\nYour move 🕯️\nSave this for your next 2AM rabbit hole.\n\n#DarkAcademia #YaleUniversity #ForbiddenBooks #Occult #Alchemy"
@@ -1406,7 +1406,7 @@
         "permalink": "https://www.instagram.com/p/DUJ5kGmCm-f/",
         "timestamp": "2026-01-31T00:18:55+0000",
         "format": "IMAGE",
-        "likes": 8353,
+        "likes": 8352,
         "comments": 56,
         "likes_hidden": false,
         "caption": "_thecosmicmuse_"
@@ -1416,7 +1416,7 @@
         "permalink": "https://www.instagram.com/p/DeBy9OjoJuA/",
         "timestamp": "2026-10-03T10:01:02+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 7805,
+        "likes": 7804,
         "comments": 4,
         "likes_hidden": false,
         "caption": "On this 3rd October, let’s revise the first law of alchemy in Fullmetal Alchemist: Brotherhood:\n\n“Humankind cannot gain anything without first giving something in return. To obtain, something of equal value must be lost. That is Alchemy’s First Law of Equivalent Exchange”\n\nNever forget 3rd October.\n\n#FullmetalAlchemistBrotherhood #FMAB #EdwardElric #Alchemy #October3rd\n\nFullmetal Alchemist Brotherhood, FMAB, Fullmetal Alchemist, Edward Elric, Alphonse Elric, Alchemy, Equivalent Exchange, Law of Equivalent Exchange, 3rd October, October 3rd, Never Forget 3rd October, Never Forget October 3rd, Edward and Alphonse, Elric Brothers, Amestris, Truth, Gate of Truth, Philosopher’s Stone, Human Transmutation, Roy Mustang, Winry Rockbell, anime, anime quotes, anime edit, anime reels, manga, shonen anime, Brotherhood, Fullmetal Alchemist quote, FMA"
@@ -1426,7 +1426,7 @@
         "permalink": "https://www.instagram.com/p/DWl8gxxiLZr/",
         "timestamp": "2026-04-01T14:47:50+0000",
         "format": "IMAGE",
-        "likes": 7192,
+        "likes": 7186,
         "comments": 36,
         "likes_hidden": false,
         "caption": "𝐇𝐞𝐫 𝐁𝐨𝐝𝐲 & 𝐇𝐞𝐫 𝐇𝐞𝐚𝐫𝐭 𝐂𝐫𝐚𝐯𝐞𝐬 𝐌𝐚𝐬𝐜𝐮𝐥𝐢𝐧𝐞 𝐒𝐚𝐟𝐞𝐭𝐲 🌹 \n\nAt the core of every feminine being is a deep desire to experience a softening into a safe masculine presence. \n\nI know, I know… it seems this desire is going extinct because of how much pain, hurt, and distrust lies between men and women. \n\nBut deep inside of her heart and innermost being, if she is honest enough with herself… is the desire for this sacred surrender. \n\nIt’s built into the anatomy of her body 🌹 \n\nIt’s where she thrives and flourishes the most 🌺 \n\nYes, she can soften and surrender into her own safety but the presence a man provides can be sweet nectar for her heart, body, and soul 💦 \n\nAt the core, this safety and surrender is what all men and women are seeking to experience together. \n\nA sacred elixir to life’s many challenges. \n\nDeep down, feminine power lies in her softness, her ability to listen, surrender, attune, receive, and open. \n\nLet’s not confuse these qualities with weakness, they are the most powerful in the universe in my eyes. \n\nLike water and air, both elements seem soft and feminine yet can penetrate the hardest of things at the deepest of level. \n\nThis is the gift of the feminine surrender. \nThis is the gift a masculine man craves to experience, as well as a feminine woman. \n\nI’ve studied with thousands of women and when you get to the core of their very desire it is this… to soften and surrender into a safe masculine presence. \n\nInside of that container is magic and anything becomes possible. \n\nMay we remember…\n\n☯️"
@@ -1436,7 +1436,7 @@
         "permalink": "https://www.instagram.com/p/DYhWEJpjDKK/",
         "timestamp": "2026-05-19T12:55:54+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 4844,
+        "likes": 4847,
         "comments": 16,
         "likes_hidden": false,
         "caption": "She pops up when I least expect it!!\nThis little sketch is from 'On Alchemy' by Cotnoir.\n\n#hekate #hecate #onalchemy #alchemy #watkinsbooks"
@@ -1446,50 +1446,50 @@
         "permalink": "https://www.instagram.com/p/DPeR51qE8ct/",
         "timestamp": "2025-10-06T15:39:16+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 3741,
+        "likes": 3739,
         "comments": 28,
         "likes_hidden": false,
         "caption": "शरद पूर्णिमा की रात्रि\nजब दूध चंद्रकिरण और औस की बूंदों से स्नान करता है,\nतो वह बन जाता है अमृतोपम औषध –\nआयुर्वेद में जिसे औसपान,\nरसशास्त्र में जीवनी शक्ति का वाहक,\nऔर अल्केमी में Living Water कहा गया।\n\nयह केवल दूध नहीं,\nबल्कि पंचमहाभूतों और ब्रह्मांडीय ऊर्जा का संगम है।\n\nआज की रात इस परंपरा को अनुभव कीजिए –\nयह है प्रकृति और विज्ञान का दिव्य मेल।\n\n#SharadPurnima #Auspan #AmritKsheer #Ayurveda #Alchemy #Rasashastra #CosmicEnergy #DesiAlchemist"
       },
       {
         "handle": null,
-        "permalink": "https://www.instagram.com/p/DUY6MOoEl2O/",
-        "timestamp": "2026-02-05T20:12:50+0000",
+        "permalink": "https://www.instagram.com/p/DUjSJCAjY4C/",
+        "timestamp": "2026-02-09T20:54:31+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 3543,
-        "comments": 25,
+        "likes": 3713,
+        "comments": 54,
         "likes_hidden": false,
-        "caption": "Feeling generally upset about evil men/the patriarchy/f*ckboys, while refusing to give up on believing whole-heartedly in the goodness of men, so made some memes about it because memes are an alchemical healing force in my realm bb🫧⚖️⚔️🌹\n\nAll images sourced from Pinterest, slide two art is by Elena Kukanova\n\n#alchemy #tolkien #romantic #relationshipmeme #enchantedforest"
+        "caption": "\"Kada svi dani postanu jednaki, to je zato što ljudi prestanu primjećivati sve dobre stvari koje se u životu javljaju uvijek kada Sunce iznova prohodi nebom\" \n\n☀🌍✨🌗🌦🌅🌌🌠\n\n#landscape_captures #balconylife #alchemy #adriaticsea #hercegnovi #bokabay #montenegro"
       },
       {
         "handle": null,
         "permalink": "https://www.instagram.com/p/Df0ubewEcSW/",
         "timestamp": "2026-11-17T01:14:08+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 3479,
+        "likes": 3679,
         "comments": 36,
         "likes_hidden": false,
         "caption": "•Full metal Alchemist•\n\n“In order to win something, you must sacrifice another of equivalent value, this is the law of alchemy.”\n\nEsse é meu anime favorito… Na real fica empatado em quase todos os aspectos com HunterxHunter, mas poxa as lições de vida que full metal me ensinou durante a primeira vez que assisti foi algo maravilhoso e levo isso como critério de desempate 🥹\n\nEssa foi para o meu parceiro henrique_stelari que veio de longe para fazer esse projeto e confiou em meu trabalho para essa belezinha cheia de Easter eggs, tmj meu lindo ❤️\n________________________________________________\n#fullmetal #fullmetal_alchemist #alchemy"
       },
       {
         "handle": null,
-        "permalink": "https://www.instagram.com/p/DfhI9NsHLmW/",
-        "timestamp": "2026-11-09T10:41:07+0000",
+        "permalink": "https://www.instagram.com/p/DUY6MOoEl2O/",
+        "timestamp": "2026-02-05T20:12:50+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 3194,
-        "comments": 24,
+        "likes": 3542,
+        "comments": 25,
         "likes_hidden": false,
-        "caption": "“Cat Ouroboros” ♾️ - oil on canvas - 20x20cm. (🔴Sold)\n“The All is One, and the One is All”\n#neomedieval #alchemy #cat #uroboros #traditionalart"
+        "caption": "Feeling generally upset about evil men/the patriarchy/f*ckboys, while refusing to give up on believing whole-heartedly in the goodness of men, so made some memes about it because memes are an alchemical healing force in my realm bb🫧⚖️⚔️🌹\n\nAll images sourced from Pinterest, slide two art is by Elena Kukanova\n\n#alchemy #tolkien #romantic #relationshipmeme #enchantedforest"
       },
       {
         "handle": null,
-        "permalink": "https://www.instagram.com/p/DZISzLSCFQE/",
-        "timestamp": "2026-06-03T15:57:45+0000",
+        "permalink": "https://www.instagram.com/p/DfhI9NsHLmW/",
+        "timestamp": "2026-11-09T10:41:07+0000",
         "format": "CAROUSEL_ALBUM",
-        "likes": 2419,
-        "comments": 199,
+        "likes": 3212,
+        "comments": 24,
         "likes_hidden": false,
-        "caption": "What if the dragon emerging from the Grail was never a symbol of evil, but a symbol of embodied wisdom?\n\nOne of the most overlooked symbols in Christian sacred art is the dragon emerging from a chalice.\n\nIt appears beside John the Beloved.\n\nIt appears beside Mary Magdalene.\n\nYet few people ever question what it means.\n\nWhat if the dragon represented sacred wisdom rather than something to be conquered?\n\nWhat if the Grail was never simply a cup, but the initiated vessel capable of carrying that wisdom?\n\nAnd what if the true Dragon Bloodline was never just about ancestry but a lineage of consciousness carried through those who remembered?\n\nThe deeper I explore the dragon mysteries, the more I see the same symbols reappearing:\n\nThe dragon. The Grail. The rose. Sophia. Venus. Magdalene. The hidden teachings.\n\nTo explore these mysteries further I recommend Ani William’s book, one of the amazing guest authors on my France retreats, Guardians of the Dragon Path. \n\nThis remembrance is at the heart of my work through the School of Feminine Arts and the Rose Path Magdalene Retreats.\n\nThe body remembers.\n\nThe land remembers.\n\nAnd somewhere deep within us, the ancient wisdom is emerging too. \n\nComment ARTS for upcoming courses in the School of Feminine Arts.\n\nComment RETREATS for more information on my Rose Path Magdalene Retreats in France & Spain."
+        "caption": "“Cat Ouroboros” ♾️ - oil on canvas - 20x20cm. (🔴Sold)\n“The All is One, and the One is All”\n#neomedieval #alchemy #cat #uroboros #traditionalart"
       }
     ]
   },
