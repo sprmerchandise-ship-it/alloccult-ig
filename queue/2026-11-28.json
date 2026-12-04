@@ -504,7 +504,17 @@
         "wellcome:hgxwkjq3",
         "wellcome:v2f3wnyv",
         "wellcome:ypvk8wcj",
-        "wellcome:yuvfbssj"
+        "wellcome:yuvfbssj",
+        "wellcome:zfn74bj7",
+        "wellcome:s7v3c9mg",
+        "aic:3671",
+        "aic:84573",
+        "aic:43399",
+        "aic:277551",
+        "aic:277560",
+        "aic:277566",
+        "aic:277568",
+        "aic:189272"
       ],
       "images": [
         null,
@@ -522,7 +532,13 @@
           "credit": "The devil examining the head of a boy; three other boys lurk under the devil's wings; frontispiece to a manual on phrenology. Steel engraving by J.D. Nargeot, 1847, after H. Bruyères. — Wellcome Collection (public domain)",
           "source": "wellcome"
         },
-        null,
+        {
+          "key": "wellcome:tsemgkuv",
+          "url": "https://iiif.wellcomecollection.org/image/L0041638/full/1600,/0/default.jpg",
+          "title": "Two boys tease a carnival reveller wearing a grotesque mask, while a third boy blows a horn. Colour lithograph after L. Boilly, 1824.",
+          "credit": "Two boys tease a carnival reveller wearing a grotesque mask, while a third boy blows a horn. Colour lithograph after L. Boilly, 1824. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
         null
       ],
       "status": "approved"
