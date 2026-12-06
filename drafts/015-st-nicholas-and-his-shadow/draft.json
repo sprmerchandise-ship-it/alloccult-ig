@@ -1,6 +1,6 @@
 {
   "id": "015-st-nicholas-and-his-shadow",
-  "status": "approved",
+  "status": "posted",
   "title": "St Nicholas and His Shadow",
   "route": "/mystical-religion/christian-mysticism",
   "section": "cosmic_calendar",
@@ -188,5 +188,7 @@
       "approved": true,
       "summary": "The carousel is coherent, historically grounded, and visually functional with relevant historical plates and thematic placeholders."
     }
-  ]
+  ],
+  "media_id": "18100330442445908",
+  "posted_at": 1796525288
 }
