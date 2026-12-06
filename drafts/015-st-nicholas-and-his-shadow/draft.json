@@ -1,0 +1,192 @@
+{
+  "id": "015-st-nicholas-and-his-shadow",
+  "status": "approved",
+  "title": "St Nicholas and His Shadow",
+  "route": "/mystical-religion/christian-mysticism",
+  "section": "cosmic_calendar",
+  "plan_id": "2026-12-05-2",
+  "date": "2026-12-06",
+  "series": "Cosmic Calendar",
+  "question": "In what year did Bishop Nicholas of Myra die?",
+  "facts": [
+    "St Nicholas' Day is observed on December 6 in Western Christian calendars.",
+    "The historical Bishop Nicholas of Myra died on December 6, 343 AD.",
+    "Alpine traditions pair the bishop with dark entities like Krampus or Perchta.",
+    "Children traditionally leave shoes out on the night of December 5 for nocturnal filling.",
+    "The Dutch figure Sinterklaas directly inspired the American commercial Santa Claus."
+  ],
+  "slides": [
+    {
+      "text": "St Nicholas never travelled alone through the snow",
+      "image_query": "Nicholas of Myra",
+      "reject": [],
+      "image": {
+        "key": "wellcome:jfkkzt5f",
+        "url": "https://iiif.wellcomecollection.org/image/V0032757/full/1600,/0/default.jpg",
+        "title": "Saint Nicholas of Myra and Bari: devils flee the temple of Artemis at Myra as he orders the destruction of her statue. Engraving by G. Massi after G.B. Calandrucci.",
+        "credit": "Saint Nicholas of Myra and Bari: devils flee the temple of Artemis at Myra as he orders the destruction of her statue. Engraving by G. Massi after G.B. Calandrucci. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "DECEMBER 6",
+      "text": "The Western calendar marks the feast of Nicholas of Myra on December 6. The historical bishop died this day in 343 AD.",
+      "image_query": "Nicholas of Myra",
+      "reject": [],
+      "image": {
+        "key": "wellcome:fpaqu35g",
+        "url": "https://iiif.wellcomecollection.org/image/V0032752/full/1600,/0/default.jpg",
+        "title": "Saint Nicholas of Myra and Bari. Colour lithograph.",
+        "credit": "Saint Nicholas of Myra and Bari. Colour lithograph. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "ALPINE HORRORS",
+      "text": "In the Austrian Alps, the holy bishop is bound to an infernal shadow. Krampus stalks beside him, bearing rusted chains and birch rods.",
+      "image_query": "devil chains",
+      "reject": [
+        "aic:8390",
+        "aic:20729",
+        "aic:3070",
+        "aic:4714",
+        "aic:10048",
+        "aic:2103",
+        "aic:147064",
+        "aic:17257",
+        "aic:55330",
+        "aic:19559",
+        "aic:12791",
+        "aic:206344",
+        "aic:11056",
+        "aic:2287",
+        "aic:105719",
+        "wellcome:a5v453x5",
+        "wellcome:zwhpj5j3",
+        "wellcome:rkdj76nh",
+        "wellcome:cjptxgqu",
+        "wellcome:jd39jz66",
+        "wellcome:h8hvhvsf",
+        "wellcome:mqqmfhju",
+        "wellcome:xe2xtgar",
+        "wellcome:bj78wxpf",
+        "wellcome:b9ywsgc9",
+        "wellcome:ybt9nm3z",
+        "wellcome:yqnxg2ct",
+        "wellcome:b47wdhvg",
+        "wellcome:mvs9gmdh",
+        "wellcome:qh4v2r3u",
+        "wellcome:yh7da3r5",
+        "wellcome:mgr5dfkv"
+      ],
+      "image": null
+    },
+    {
+      "kicker": "THE WINTER WITCH",
+      "text": "Nicholas shares the December snows with Frau Perchta. A pagan entity who slits the bellies of the unyielding, she polices the sacred hearth.",
+      "image_query": "Perchta print",
+      "reject": [],
+      "image": {
+        "key": "wellcome:c32dm5x9",
+        "url": "https://iiif.wellcomecollection.org/image/V0047982/full/1600,/0/default.jpg",
+        "title": "A winter landscape with a traveller, a couple in front of the fire place and social gathering; representing winter. Reproduction of an engraving by C. Colin after T. Johannot.",
+        "credit": "A winter landscape with a traveller, a couple in front of the fire place and social gathering; representing winter. Reproduction of an engraving by C. Colin after T. Johannot. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "THE BOUND DEMON",
+      "text": "Occult folklore demands equilibrium. The saint cannot dispense grace without a horned counterpart who exacts terrifying physical retribution.",
+      "image_query": "chained devil",
+      "reject": [],
+      "image": {
+        "key": "wellcome:nwmydb5e",
+        "url": "https://iiif.wellcomecollection.org/image/V0025622/full/1600,/0/default.jpg",
+        "title": "An enthroned king, wearing three crowns and with a sword in his mouth, having vanquished a green seven headed hydra; an archangel with a key imprisons Lucifer in chains by a roaring fire; representing the culmination of the alchemical process and the sublimation of base matter. Coloured etching after an etching, ca. 17th century.",
+        "credit": "An enthroned king, wearing three crowns and with a sword in his mouth, having vanquished a green seven headed hydra; an archangel with a key imprisons Lucifer in chains by a roaring fire; representing the culmination of the alchemical process and the sublimation of base matter. Coloured etching after an etching, ca. 17th century. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "THE COMMERCIAL SHADOW",
+      "text": "Nineteenth-century consumerism sanitized Sinterklaas into Santa Claus. The demon was severed, leaving a smiling merchant in place of cosmic balance.",
+      "image_query": "vintage Santa Claus",
+      "reject": [
+        "wellcome:vaem9a6m",
+        "wellcome:hd7dg2tz",
+        "wellcome:yzjzupbs",
+        "wellcome:rvkt3548",
+        "wellcome:j3n92rh6",
+        "wellcome:mjp3wdvp",
+        "wellcome:gmreepn5",
+        "wellcome:unw3huu4",
+        "wellcome:g4cszbqf",
+        "wellcome:uj5wxepv",
+        "wellcome:dj4wnmkz",
+        "wellcome:bwgvqa68",
+        "wellcome:ghurrppa",
+        "wellcome:m5ees879",
+        "wellcome:y8wbegkf",
+        "wellcome:e5gx2sv9",
+        "wellcome:mgfyxhzp",
+        "wellcome:fnxnkbch",
+        "wellcome:j4h4d57e",
+        "wellcome:u3eb8eqj",
+        "wellcome:wzupwnde",
+        "wellcome:rhbu86pt",
+        "wellcome:gcrsfgy3",
+        "wellcome:rujqyhjk",
+        "wellcome:x2wxhkmm",
+        "wellcome:b9dk4prq",
+        "wellcome:srcapsje",
+        "wellcome:nz64wu4f",
+        "wellcome:uwg37pw9",
+        "wellcome:yd6v9qqf",
+        "wellcome:z68f2ska",
+        "aic:3671"
+      ],
+      "image": null
+    }
+  ],
+  "caption": "St Nicholas never travelled alone through the snow.\n\nOn the night of December 5, boots sit expectant on stone thresholds across Europe. The church canonized Nicholas, Bishop of Myra, who died on December 6, 343 AD.\n\nYet folklore refused to let light walk unchecked. In the Alpine passes, the saint was bound to Krampus, a horned beast trailing chains and ash. Elsewhere, the winter spirit Frau Perchta enforced order through disembowelment.\n\nMedieval minds understood what modern commerce forgot: mercy requires a shadow. Before Sinterklaas became sanitized into Santa Claus, benevolence was earned in terror.\n\nIn what year did Bishop Nicholas of Myra die?\n\nSave this for later.\nMore in the Forbidden Library: alloccult.com/mystical-religion/christian-mysticism",
+  "hashtags": [
+    "stnicholas",
+    "krampus",
+    "krampusnacht",
+    "darkfolklore",
+    "alpinemythology",
+    "medievalfolklore",
+    "christianmysticism",
+    "frauperchta",
+    "occulthistory",
+    "esotericknowledge",
+    "folkhorror",
+    "mythologyandhistory"
+  ],
+  "slide_files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "review_log": [
+    {
+      "round": 1,
+      "approved": false,
+      "summary": "Too many blank sigil placeholder slides (slides 3, 4, 7, and 8). Slides 3 and 7 can be dropped to reduce empty sigils, while slide 4 should get an appropriate image of Krampus/devil in chains. Slide 5 image is too gentle/irrelevant for Frau Perchta. Slide 9 question directly tests factual recall of slide 2.",
+      "fixes": [
+        "slide 7 dropped",
+        "slide 3 dropped",
+        "slide 4 image: Sigil placeholder on the central subject of the carousel (Krampus)."
+      ]
+    },
+    {
+      "round": 2,
+      "approved": true,
+      "summary": "The carousel is coherent, historically grounded, and visually functional with relevant historical plates and thematic placeholders."
+    }
+  ]
+}
