@@ -2,7 +2,7 @@
   "top_sections": [
     "myth_vs_history",
     "Section 15",
-    "cosmic_calendar"
+    "behind_the_trend"
   ],
   "section_avg": {
     "Section 1": 4.0,
@@ -15,10 +15,11 @@
     "Section 9": 6.0,
     "Section 13": 0.0,
     "Section 8": 1.0,
-    "myth_vs_history": 609.3,
-    "behind_the_trend": 103.3,
-    "forbidden_library": 3.0,
-    "cosmic_calendar": 105.0
+    "myth_vs_history": 457.0,
+    "behind_the_trend": 104.2,
+    "forbidden_library": 94.0,
+    "cosmic_calendar": 98.2,
+    "find_yours": 5.0
   },
-  "updated": 1796067248
+  "updated": 1796673554
 }

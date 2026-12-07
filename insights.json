@@ -11,6 +11,17 @@
     "score": 1530
   },
   {
+    "id": "18137726506785605",
+    "kind": "reel",
+    "ref": "/grimoires-sacred-texts/classical-grimoires",
+    "section": "forbidden_library",
+    "ts": 1796603948,
+    "reach": 132,
+    "saved": 7,
+    "total_interactions": 9,
+    "score": 185
+  },
+  {
     "id": "18073099817789926",
     "kind": "reel",
     "ref": "/ceremonial-magic/goetia-demonology",
@@ -44,6 +55,17 @@
     "score": 149
   },
   {
+    "id": "17930889423443210",
+    "kind": "reel",
+    "ref": "/ancient-mystery-schools/norse-germanic",
+    "section": "cosmic_calendar",
+    "ts": 1796433737,
+    "reach": 137,
+    "saved": 0,
+    "total_interactions": 5,
+    "score": 147
+  },
+  {
     "id": "18047807624822296",
     "kind": "reel",
     "ref": "/death-afterlife/vampirology",
@@ -53,6 +75,17 @@
     "saved": 1,
     "total_interactions": 6,
     "score": 144
+  },
+  {
+    "id": "18081316229764529",
+    "kind": "reel",
+    "ref": "/witchcraft-folk-magic/folk-magic-traditions",
+    "section": "cosmic_calendar",
+    "ts": 1796412316,
+    "reach": 124,
+    "saved": 0,
+    "total_interactions": 8,
+    "score": 140
   },
   {
     "id": "18227191342327997",
@@ -75,6 +108,17 @@
     "saved": 0,
     "total_interactions": 2,
     "score": 112
+  },
+  {
+    "id": "18134620588895821",
+    "kind": "reel",
+    "ref": "/mystical-religion/theosophy-anthroposophy",
+    "section": "behind_the_trend",
+    "ts": 1796199241,
+    "reach": 103,
+    "saved": 0,
+    "total_interactions": 2,
+    "score": 107
   },
   {
     "id": "18133135276877194",
@@ -151,6 +195,17 @@
     "reach": 5,
     "saved": 0,
     "total_interactions": 0,
+    "score": 5
+  },
+  {
+    "id": "18119282450127326",
+    "kind": "lore",
+    "ref": "/plant-magic-herbalism/occult-herbalism",
+    "section": "find_yours",
+    "ts": 1796099372,
+    "reach": 3,
+    "saved": 0,
+    "total_interactions": 1,
     "score": 5
   },
   {
@@ -231,6 +286,17 @@
     "score": 1
   },
   {
+    "id": "18100330442445908",
+    "kind": "lore",
+    "ref": "/mystical-religion/christian-mysticism",
+    "section": "cosmic_calendar",
+    "ts": 1796525288,
+    "reach": 1,
+    "saved": 0,
+    "total_interactions": 0,
+    "score": 1
+  },
+  {
     "id": "17949764391054873",
     "kind": "lore",
     "ref": "/death-afterlife/death-cults-psychopomps",
@@ -269,6 +335,17 @@
     "ref": "/left-hand-path/luciferianism",
     "section": "Section 13",
     "ts": 1792096500,
+    "reach": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "score": 0
+  },
+  {
+    "id": "18016440299988926",
+    "kind": "lore",
+    "ref": "/hidden-history/suppressed-history",
+    "section": "myth_vs_history",
+    "ts": 1796314635,
     "reach": 0,
     "saved": 0,
     "total_interactions": 0,
