@@ -268,11 +268,33 @@
         "wellcome:nbv4f8qb",
         "wellcome:t5gcrpxb",
         "wellcome:xzjx5wyh",
-        "wellcome:j2xqpwa7"
+        "wellcome:j2xqpwa7",
+        "wellcome:ygawzmyp",
+        "wellcome:r7nv4df4",
+        "wellcome:u3fzrse4",
+        "wellcome:zmx6g36t",
+        "wellcome:j9nmj6mk",
+        "wellcome:sj8v3nf7",
+        "wellcome:tkje96qa",
+        "wellcome:a6qv3u56",
+        "wellcome:cdahqpks",
+        "wellcome:j5vky9mt",
+        "wellcome:jrbx3e7z",
+        "wellcome:ygtad2e4",
+        "wellcome:yxd9frw5",
+        "wellcome:kjsg3u3r",
+        "wellcome:rf5h5sh4",
+        "wellcome:nhh5xr8g"
       ],
       "images": [
         null,
-        null,
+        {
+          "key": "aic:146865",
+          "url": "https://www.artic.edu/iiif/2/e4c29b6d-aa33-fadf-5da9-cf3a6a002a0a/full/843,/0/default.jpg",
+          "title": "Mirror",
+          "credit": "Mirror, Carlo Bartolozzi — Art Institute of Chicago (public domain)",
+          "source": "aic"
+        },
         {
           "key": "wellcome:m3qpp3tr",
           "url": "https://iiif.wellcomecollection.org/image/V0025516/full/1600,/0/default.jpg",
