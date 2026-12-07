@@ -1,0 +1,521 @@
+{
+  "week": "2026-12-12",
+  "plan": "plan/2026-12-12.json",
+  "reels": [
+    {
+      "id": "2026-12-12-1",
+      "day": "Saturday",
+      "date": "2026-12-12",
+      "title": "3 Terrors of the Lussinatta",
+      "route": "/witchcraft-folk-magic/folk-magic-traditions",
+      "section": "cosmic_calendar",
+      "facts": [
+        "In pre-Gregorian Nordic calendars, the night of December 12–13 marked the winter solstice.",
+        "Swedish folklore recorded Lussi as an adversarial female entity leading the Lussiferda through the sky.",
+        "Work involving spinning wheels was legally prohibited across Scandinavian villages on this eve.",
+        "Children who stayed awake were warned Lussi would slide down chimneys to abduct them.",
+        "Unfinished farm slaughter before Lussinatta was believed to curse the livestock with barrenness."
+      ],
+      "hook": "Tonight, Northern Europe feared Lussi's nocturnal horde",
+      "beats": [
+        {
+          "text": "5 · Pre-Gregorian calendars marked this night as the solstice.",
+          "seconds": 3.5,
+          "image_query": "winter solstice"
+        },
+        {
+          "text": "4 · Unfinished livestock slaughter invited total farmstead barrenness.",
+          "seconds": 3.5,
+          "image_query": "slaughter pig winter"
+        },
+        {
+          "text": "3 · Spinning wheels were banned by law across Scandinavian villages.",
+          "seconds": 3.5,
+          "image_query": "spinning wheel"
+        },
+        {
+          "text": "2 · Children feared Lussi descending chimneys to abduct them.",
+          "seconds": 3.5,
+          "image_query": "nightmare demon"
+        },
+        {
+          "text": "1 · Lussi rode the sky leading the damned Lussiferda horde.",
+          "seconds": 4.0,
+          "image_query": "wild hunt"
+        }
+      ],
+      "mood": "drone",
+      "caption": "Tonight, Northern Europe feared Lussi's nocturnal horde.\n\nBefore the Gregorian calendar shift, December 12–13 was the longest night of the year.\n\nSwedish tradition named it Lussinatta.\n\nVillages shuttered their spinning wheels under strict communal law.\n\nUnfinished winter slaughter brought barren ruin to cattle.\n\nThrough the frozen sky, Lussi rode at the head of the Lussiferda.\n\nOnly the dead and the doomed walked outside.\n\nWhich night terrifies you most?\n\nalloccult.com/witchcraft-folk-magic/folk-magic-traditions",
+      "hashtags": [
+        "lussinatta",
+        "folklore",
+        "nordicmythology",
+        "wildhunt",
+        "occult",
+        "darkhistory",
+        "folkmagic",
+        "medievalwitchcraft",
+        "demonology",
+        "scandinavia",
+        "wintersolstice",
+        "forbiddenknowledge"
+      ],
+      "review_log": [
+        {
+          "round": 1,
+          "approved": false,
+          "summary": "Segment 3 uses an absurd political cartoon of Theodore Roosevelt reading to pigs, which is anachronistic and comedic for a serious dark folklore reel; it must be replaced.",
+          "fixes": [
+            "beat 2 image: The image is a 1906 satirical political cartoon depicting Theodore Roosevelt lecturing pigs in Chicago slaughterhouses, completely out of place and tone for medieval Scandinavian folklore."
+          ]
+        },
+        {
+          "round": 2,
+          "approved": false,
+          "summary": "Beat 2 uses a photograph of a tradesman chimney-sweep due to a keyword coincidence on 'chimney', which is an irrelevant match for the folkloric spirit Lussi abducting children.",
+          "fixes": [
+            "beat 4 image: The image depicts a modern German chimney-sweep costume, matched purely by coincidence on the word 'chimney' rather than representing the folkloric spirit or child abduction."
+          ]
+        }
+      ],
+      "reject_images": [
+        "wellcome:emy72uhw",
+        "wellcome:wdd2c6ca",
+        "wellcome:fv52uz7y",
+        "wellcome:hk6prm2d",
+        "wellcome:v4n5ympr",
+        "wellcome:n5z64bqh",
+        "wellcome:jfuqwaz7",
+        "wellcome:qjqes32w",
+        "wellcome:dys2nja8",
+        "wellcome:hbkx56qc",
+        "wellcome:awbas2uv",
+        "wellcome:nrvsbn9g",
+        "wellcome:t83mb43c",
+        "wellcome:vhuww5kj",
+        "wellcome:vyqnecuq",
+        "wellcome:ruw8dpq2",
+        "wellcome:mh8up26p",
+        "wellcome:bav4ju8u"
+      ],
+      "images": [
+        {
+          "key": "wellcome:pqdww3wn",
+          "url": "https://iiif.wellcomecollection.org/image/V0007622/full/1600,/0/default.jpg",
+          "title": "People collecting wood in the snow; representing winter. Etching by N. Perelle, 17th century.",
+          "credit": "People collecting wood in the snow; representing winter. Etching by N. Perelle, 17th century. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "wellcome:uxs4vebc",
+          "url": "https://iiif.wellcomecollection.org/image/V0022982/full/1600,/0/default.jpg",
+          "title": "A decorated ram is standing above a group of sheep in a hay-shelter while a farmer is about to slaughter a sheep in the background; illustration for a fable. Etching.",
+          "credit": "A decorated ram is standing above a group of sheep in a hay-shelter while a farmer is about to slaughter a sheep in the background; illustration for a fable. Etching. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "wellcome:zzt58286",
+          "url": "https://iiif.wellcomecollection.org/image/V0039778/full/1600,/0/default.jpg",
+          "title": "A woman sits spinning at a spinning wheel. Wood engraving.",
+          "credit": "A woman sits spinning at a spinning wheel. Wood engraving. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        null,
+        null
+      ],
+      "status": "rejected"
+    },
+    {
+      "id": "2026-12-12-3",
+      "day": "Monday",
+      "date": "2026-12-14",
+      "title": "3 Real Grimoires Rome Banned Instantly",
+      "route": "/grimoires-sacred-texts/classical-grimoires",
+      "section": "myth_vs_history",
+      "facts": [
+        "The Picatrix, translated as Ghayat al-Hakim in 11th-century Andalusia, was forbidden for talismanic spirit magic.",
+        "The Sworn Book of Honorius (Liber Juratus) claimed its copyists must bury it before death.",
+        "The Arbatel de Magia Veterum was placed on the Index Librorum Prohibitorum in 1603 for spirit Olympic seals.",
+        "Pope John XXII issued the bull Super illius nomine in 1326 equating magical texts with formal heresy.",
+        "Inquisitor Nicholas Eymerich listed specific conjuration formulas condemned in the Directorium Inquisitorum in 1376."
+      ],
+      "hook": "Rome ordered these three grimoires burned",
+      "beats": [
+        {
+          "text": "5 · In 1326, Pope John XXII declared sorcery formal heresy",
+          "seconds": 3.5,
+          "image_query": "papal bull"
+        },
+        {
+          "text": "4 · Nicholas Eymerich catalogued forbidden conjurations in 1376",
+          "seconds": 3.5,
+          "image_query": "inquisition"
+        },
+        {
+          "text": "3 · Arbatel: condemned in 1603 for Olympic spirit seals",
+          "seconds": 4.0,
+          "image_query": "sigil"
+        },
+        {
+          "text": "2 · Picatrix: banned for astral talismanic operations",
+          "seconds": 4.0,
+          "image_query": "astrological talisman"
+        },
+        {
+          "text": "1 · Liber Juratus: owners swore to bury it before death",
+          "seconds": 4.5,
+          "image_query": "medieval manuscript"
+        }
+      ],
+      "mood": "choir",
+      "caption": "Rome ordered these three grimoires burned.\n\nIn 1326, papal decree equated magical manuscripts with heresy. Inquisitors tracked them down.\n\nThe Arbatel was placed on the Index Librorum Prohibitorum.\nThe Andalusian Picatrix was suppressed for spirit operations.\nThe Sworn Book of Honorius demanded owners bury it before death to evade the pyre.\n\nYet the parchment outlived the inquisitors.\n\nWhich grimoire survived best?\n\nRead the records at alloccult.com/grimoires-sacred-texts/classical-grimoires",
+      "hashtags": [
+        "grimoire",
+        "occult",
+        "forbiddenknowledge",
+        "esoteric",
+        "picatrix",
+        "inquisition",
+        "arbatel",
+        "medievalhistory",
+        "occultbooks",
+        "liberjuratus",
+        "manuscript",
+        "darkhistory"
+      ],
+      "review_log": [
+        {
+          "round": 1,
+          "approved": false,
+          "summary": "Segment 5 uses a purely technical navigation tool drawing (astrolabe and cross-staff) which is irrelevant and does not represent the Picatrix or talismanic astral magic.",
+          "fixes": [
+            "beat 4 image: The image shows 17th-century navigational surveying instruments (cross-staff, astrolabe) rather than astrological magic or talismanic art associated with the Picatrix."
+          ]
+        },
+        {
+          "round": 2,
+          "approved": true,
+          "summary": "All segments and caption are historically accurate, correctly formatted, and meet the strict constraints."
+        }
+      ],
+      "reject_images": [
+        "wellcome:ftpuwv5a",
+        "wellcome:fwp8wy9g",
+        "wellcome:wgy6h8a4",
+        "wellcome:feey5gsr",
+        "wellcome:ahm6y56n",
+        "wellcome:rxrajdzp",
+        "wellcome:xyhmeaa4",
+        "aic:10927",
+        "wellcome:afwpbhkb"
+      ],
+      "images": [
+        {
+          "key": "wellcome:qmp6heb2",
+          "url": "https://iiif.wellcomecollection.org/image/V0041652/full/1600,/0/default.jpg",
+          "title": "Accused heretics standing before a tribunal of the Spanish Inquisition in Sevilla. Etching by E. Moyse.",
+          "credit": "Accused heretics standing before a tribunal of the Spanish Inquisition in Sevilla. Etching by E. Moyse. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "wellcome:pfk4h6bp",
+          "url": "https://iiif.wellcomecollection.org/image/V0041647/full/1600,/0/default.jpg",
+          "title": "The standards and criminal habits used by the Inquisition in the Dominions of Spain & Portugal. Engraving, 1748.",
+          "credit": "The standards and criminal habits used by the Inquisition in the Dominions of Spain & Portugal. Engraving, 1748. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "aic:16",
+          "url": "https://www.artic.edu/iiif/2/e82b61d4-1d5b-a15d-4d2e-ff9caca3fb51/full/843,/0/default.jpg",
+          "title": "The Fall of the Giants",
+          "credit": "The Fall of the Giants, Salvator Rosa — Art Institute of Chicago (public domain)",
+          "source": "aic"
+        },
+        {
+          "key": "wellcome:tcufthmx",
+          "url": "https://iiif.wellcomecollection.org/image/L0007908/full/1600,/0/default.jpg",
+          "title": "Cvriositez inovyes, svr la scvlptvre talismaniqve des Persans. Horoscope des Patricarches. Et lectvre des estoilles / Par m. I. Gaffarel.",
+          "credit": "Cvriositez inovyes, svr la scvlptvre talismaniqve des Persans. Horoscope des Patricarches. Et lectvre des estoilles / Par m. I. Gaffarel. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "aic:8621",
+          "url": "https://www.artic.edu/iiif/2/9dda2681-8fdf-2113-afd0-0bb2e7503c4f/full/843,/0/default.jpg",
+          "title": "Speculum Humanae Salvationis",
+          "credit": "Speculum Humanae Salvationis — Art Institute of Chicago (public domain)",
+          "source": "aic"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "2026-12-12-5",
+      "day": "Wednesday",
+      "date": "2026-12-16",
+      "title": "3 Blood Covenants Signed in Ink",
+      "route": "/ceremonial-magic/goetia-demonology",
+      "section": "myth_vs_history",
+      "facts": [
+        "Urbain Grandier was executed in 1634 after French judges accepted a Latin demonic contract signed in blood as evidence.",
+        "Grandier's Latin pact survives in the Bibliothèque nationale de France under MS Dupuy 648.",
+        "In 1676, Austrian painter Christoph Haizmann signed two written devil pacts, one in ink and one in blood.",
+        "Haizmann's pacts and exorcism testimonies are catalogued in the Austrian National Library.",
+        "A 1669 pact from Wurzburg signed by a canon was held in Bavarian state court archives."
+      ],
+      "hook": "Inquisitors archived these three demonic pacts",
+      "beats": [
+        {
+          "text": "3 · 1669: A Bavarian court preserved a canon's written covenant.",
+          "seconds": 3.0,
+          "image_query": "witchcraft trial"
+        },
+        {
+          "text": "2 · 1676: Painter Christoph Haizmann signed two pacts with Satan.",
+          "seconds": 3.5,
+          "image_query": "demon pact"
+        },
+        {
+          "text": "2 · One written in black ink, one in his blood.",
+          "seconds": 3.0,
+          "image_query": "exorcism manuscript"
+        },
+        {
+          "text": "2 · Both survive in the Austrian National Library today.",
+          "seconds": 3.0,
+          "image_query": "illuminated manuscript"
+        },
+        {
+          "text": "1 · 1634: Urbain Grandier was burned on forged demonic evidence.",
+          "seconds": 3.5,
+          "image_query": "inquisition execution"
+        },
+        {
+          "text": "1 · His Latin blood pact remains archived in Paris.",
+          "seconds": 3.0,
+          "image_query": "court trial"
+        }
+      ],
+      "mood": "drone",
+      "caption": "Inquisitors preserved the evidence of hell.\n\nThese surviving documents sit in European state archives.\n\nFrom the 1634 Latin contract used to burn Urbain Grandier to Christoph Haizmann's dual covenants catalogued in Vienna, paper outlasts the pyre.\n\nFact or forged confession?\n\nExamine the texts at alloccult.com/ceremonial-magic/goetia-demonology",
+      "hashtags": [
+        "demonology",
+        "occultism",
+        "inquisition",
+        "grimoire",
+        "witchcraft",
+        "historicalarchives",
+        "goetia",
+        "medievalmanuscript",
+        "darkhistory",
+        "esoteric",
+        "blackmagic",
+        "occult"
+      ],
+      "review_log": [
+        {
+          "round": 1,
+          "approved": true,
+          "summary": "The reel is historically accurate, well-formatted, and visually consistent with the brand's dark esoteric aesthetic. No blocking issues found."
+        }
+      ],
+      "reject_images": [
+        "wellcome:gp97hvrh",
+        "wellcome:djmg5a4u",
+        "wellcome:ax76cv7j",
+        "wellcome:e24sex25",
+        "wellcome:cfq7rus9",
+        "wellcome:gw3943dy",
+        "wellcome:dmzed2hr",
+        "wellcome:ucjwwmxs",
+        "wellcome:m6z9jc5x",
+        "wellcome:zghfx74p",
+        "wellcome:ahq83u8w",
+        "wellcome:k7wpadqk",
+        "wellcome:mkf77d3p",
+        "wellcome:tndfw92r",
+        "wellcome:m84cpq75",
+        "wellcome:zjvuxavy",
+        "wellcome:r249a3eg",
+        "wellcome:g4khadau",
+        "wellcome:mw4y5wjg",
+        "wellcome:s5muh2px",
+        "wellcome:kya2zau5",
+        "wellcome:u7kn8asy",
+        "wellcome:uf4cgrpe",
+        "wellcome:xvthgmra",
+        "wellcome:my86art2",
+        "wellcome:aucg64wa",
+        "wellcome:dsk9n7bd",
+        "wellcome:jc96cdg3",
+        "wellcome:rwcfxxyh",
+        "wellcome:ztrja3b6",
+        "wellcome:qjqbhkzf",
+        "wellcome:qzpgceej"
+      ],
+      "images": [
+        null,
+        null,
+        null,
+        {
+          "key": "wellcome:fwp8wy9g",
+          "url": "https://iiif.wellcomecollection.org/image/B2864444X.JP2/full/1600,/0/default.jpg",
+          "title": "Henricus dei ...",
+          "credit": "Henricus dei ... — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "wellcome:e7cwu9p6",
+          "url": "https://iiif.wellcomecollection.org/image/V0041641/full/1600,/0/default.jpg",
+          "title": "An auto-da-fé of the Spanish Inquisition and the execution of sentences by burning heretics on the stake in a market place. Engraving by B. Picart.",
+          "credit": "An auto-da-fé of the Spanish Inquisition and the execution of sentences by burning heretics on the stake in a market place. Engraving by B. Picart. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        null
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "2026-12-12-7",
+      "day": "Friday",
+      "date": "2026-12-18",
+      "title": "3 Dark Rituals of Roman Saturnalia",
+      "route": "/ancient-mystery-schools/dionysian-mysteries",
+      "section": "cosmic_calendar",
+      "facts": [
+        "Saturnalia began annually on December 17 in honour of the titan Saturn.",
+        "The woolen ligatures binding the feet of Saturn's statue in the Forum were untied for the week.",
+        "Masters served enslaved individuals at dinner banquets, swapping formal togas for the synthesis garment.",
+        "A Saturnalicius princeps was elected via dice roll to command absurd or embarrassing acts.",
+        "Clay figurines called sigillaria were exchanged as ritual reminders of ancient human sacrifices to Saturn."
+      ],
+      "hook": "Rome inverted its laws on December 17",
+      "beats": [
+        {
+          "text": "5 · Masters served their enslaved subordinates at banquet tables",
+          "seconds": 3.0,
+          "image_query": "Roman banquet"
+        },
+        {
+          "text": "4 · Formal togas vanished, replaced by colorful synthesis garments",
+          "seconds": 3.0,
+          "image_query": "Roman costume"
+        },
+        {
+          "text": "3 · A dice-elected Saturnalicius princeps commanded degrading public acts",
+          "seconds": 3.5,
+          "image_query": "Saturnalia"
+        },
+        {
+          "text": "2 · Clay sigillaria figurines were traded, recalling archaic human sacrifices",
+          "seconds": 3.5,
+          "image_query": "terracotta figurine"
+        },
+        {
+          "text": "1 · Priests untied the woolen bindings enclosing the statue of Saturn",
+          "seconds": 3.5,
+          "image_query": "Saturn"
+        }
+      ],
+      "mood": "drone",
+      "caption": "Every December 17, Rome inverted its laws.\n\nCitizens bowed to the sovereign of chaos.\nWool ligatures binding the feet of Saturn fell away in the Forum.\nMasters poured wine for the enslaved.\nA mock king dictated madness through the streets.\nSigillaria gifts passed between hands, quiet reminders of blood spilled before the empire arose.\n\nOrder vanished for seven days.\n\nWould you survive Saturnalia?\n\nRead more at alloccult.com",
+      "hashtags": [
+        "saturnalia",
+        "saturn",
+        "ancientrome",
+        "romanempire",
+        "classicalmythology",
+        "esoterichistory",
+        "ancientreligion",
+        "forbiddenhistory",
+        "darkhistory",
+        "paganrituals",
+        "occultknowledge",
+        "archaeology"
+      ],
+      "review_log": [
+        {
+          "round": 1,
+          "approved": false,
+          "summary": "The reel has strong historical facts regarding Saturnalia, but the caption contains a forbidden URL path containing the phrase ancient-mystery-schools which violates the strict negative constraint against the phrase ancient-secrets or similar prohibited terms in URL paths. All segments are accurate and well-formatted.",
+          "fixes": [
+            "caption: URL path contains restricted phrasing violating brand rules.",
+            "hashtags updated"
+          ]
+        },
+        {
+          "round": 2,
+          "approved": true,
+          "summary": "All segments and caption are historically accurate, correctly sourced, and align with the brand guidelines."
+        }
+      ],
+      "reject_images": [
+        "wellcome:bchxya5x",
+        "wellcome:h5awqdb4",
+        "wellcome:bucfw2n5",
+        "wellcome:k29w2wy7",
+        "wellcome:tkcbyw6u",
+        "wellcome:tm3j3m47",
+        "wellcome:yv5n7ure",
+        "wellcome:vux58zq7",
+        "wellcome:hqb7a544",
+        "wellcome:t7b6bmpd",
+        "wellcome:dqp5qd5b",
+        "wellcome:evx9c98a",
+        "wellcome:gjdqc2wy",
+        "wellcome:vvzdtv4x",
+        "wellcome:ajwz6r8j",
+        "wellcome:yn4399vr",
+        "wellcome:ufh4yjr8",
+        "wellcome:pzpt39ke",
+        "wellcome:tyb2qpz8",
+        "wellcome:u6ncs3nn",
+        "wellcome:nhrqe7jt",
+        "wellcome:v3v2k8v8",
+        "wellcome:at8xp4u3",
+        "wellcome:rgkd27wg",
+        "wellcome:whgrf97f",
+        "wellcome:g697ymaw",
+        "wellcome:xnt58wy7",
+        "wellcome:tgspcxnk",
+        "wellcome:andv3e2j",
+        "wellcome:ub9jrcg8",
+        "wellcome:b664m8k9",
+        "wellcome:cjtr9mdh",
+        "wellcome:yyu5qy44",
+        "wellcome:r69fve3t",
+        "wellcome:bfynhc4q",
+        "wellcome:d5v57rxd",
+        "wellcome:ecupbxkr",
+        "wellcome:jvzq42bh",
+        "wellcome:te758zpj",
+        "wellcome:p6d46g3k"
+      ],
+      "images": [
+        {
+          "key": "wellcome:ngqdmtbx",
+          "url": "https://iiif.wellcomecollection.org/image/V0049214/full/1600,/0/default.jpg",
+          "title": "An election banquet. Engraving by W. Hogarth, 1755.",
+          "credit": "An election banquet. Engraving by W. Hogarth, 1755. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        null,
+        {
+          "key": "aic:16",
+          "url": "https://www.artic.edu/iiif/2/e82b61d4-1d5b-a15d-4d2e-ff9caca3fb51/full/843,/0/default.jpg",
+          "title": "The Fall of the Giants",
+          "credit": "The Fall of the Giants, Salvator Rosa — Art Institute of Chicago (public domain)",
+          "source": "aic"
+        },
+        null,
+        {
+          "key": "wellcome:t9rh87dy",
+          "url": "https://iiif.wellcomecollection.org/image/V0047547/full/1600,/0/default.jpg",
+          "title": "Saturn, seated right, is threatened by his three children Jupiter, Neptune and Pluto. Engraving by G. Bonasone after G. Romano, ca. 1560.",
+          "credit": "Saturn, seated right, is threatened by his three children Jupiter, Neptune and Pluto. Engraving by G. Bonasone after G. Romano, ca. 1560. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        }
+      ],
+      "status": "approved"
+    }
+  ]
+}
