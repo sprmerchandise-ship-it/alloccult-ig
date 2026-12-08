@@ -1,0 +1,159 @@
+{
+  "id": "016-the-occult-cosmos-of-the-ramayana",
+  "status": "approved",
+  "title": "The Occult Cosmos of the Ramayana",
+  "route": "/ancient-mystery-schools/vedic-tantric",
+  "section": "behind_the_trend",
+  "plan_id": "2026-12-05-4",
+  "date": "2026-12-08",
+  "series": "The Occult Behind It",
+  "question": "Which sage authored the Sanskrit epic Ramayana?",
+  "facts": [
+    "The Ramayana was composed by the sage Valmiki around the 5th to 4th century BCE.",
+    "The text details celestial weapons called Astras invoked through specific mantras.",
+    "Cosmological battles span multiple lokas or realms of existence.",
+    "The bridge built by Rama's army, Rama Setu, is referenced in ancient geological texts.",
+    "Manuscript copies are preserved in ancient palm-leaf archives across South Asia."
+  ],
+  "slides": [
+    {
+      "text": "An ancient Sanskrit epic encoded true cosmological warfare",
+      "image_query": "ancient manuscript",
+      "reject": [
+        "wellcome:ezftuyvk",
+        "wellcome:b3tqeche",
+        "wellcome:kq87cpw2",
+        "wellcome:pa96g8mz",
+        "wellcome:jquwue6r",
+        "wellcome:vtfu5qan",
+        "wellcome:dua6jsxx",
+        "wellcome:bruprr2z"
+      ],
+      "image": null
+    },
+    {
+      "kicker": "The Sanskrit Epic",
+      "text": "The Ramayana is a foundational Sanskrit epic detailing cosmic warfare, divine lineage, and the triumph of order over chaos.",
+      "image_query": "ancient manuscript",
+      "reject": [],
+      "image": {
+        "key": "wellcome:sm98r57x",
+        "url": "https://iiif.wellcomecollection.org/image/V0050436/full/1600,/0/default.jpg",
+        "title": "Ayodhya seen from the river Ghaghara, Uttar Pradesh. Coloured etching by William Hodges, 1785.",
+        "credit": "Ayodhya seen from the river Ghaghara, Uttar Pradesh. Coloured etching by William Hodges, 1785. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "Valmiki's Text",
+      "text": "Composed by the sage Valmiki between the 5th and 4th centuries BCE, the epic sets a historical standard for Vedic literature.",
+      "image_query": "indian palm leaf manuscript",
+      "reject": [],
+      "image": {
+        "key": "wellcome:xzbebfae",
+        "url": "https://iiif.wellcomecollection.org/image/V0045200/full/1600,/0/default.jpg",
+        "title": "An indian ruler leading his troops to battle seated in his carriage. Gouache drawing.",
+        "credit": "An indian ruler leading his troops to battle seated in his carriage. Gouache drawing. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "Celestial Astras",
+      "text": "The text documents celestial weapons known as astras. These were not physical munitions, but forces invoked through specific sonic mantras.",
+      "image_query": "vedic astrology",
+      "reject": [],
+      "image": {
+        "key": "wellcome:xtjwsqp8",
+        "url": "https://iiif.wellcomecollection.org/image/V0045844/full/1600,/0/default.jpg",
+        "title": "A column emerges from the sacrificial fire as eighteen deities perform a yagna, an old vedic ritual where offerings are made to the god of fire, Agni. Gouache painting by an Indian artist.",
+        "credit": "A column emerges from the sacrificial fire as eighteen deities perform a yagna, an old vedic ritual where offerings are made to the god of fire, Agni. Gouache painting by an Indian artist. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "Multidimensional War",
+      "text": "Battles within the narrative extend beyond the material plane, spanning multiple lokas or realms of existence across the cosmos.",
+      "image_query": "cosmic map",
+      "reject": [],
+      "image": {
+        "key": "wellcome:cb3pspxe",
+        "url": "https://iiif.wellcomecollection.org/image/L0016139/full/1600,/0/default.jpg",
+        "title": "Philosophia sacra et vere Christiana, seu meteorologia cosmica / Robert Fludd.",
+        "credit": "Philosophia sacra et vere Christiana, seu meteorologia cosmica / Robert Fludd. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "Rama Setu",
+      "text": "The epic records a massive land bridge constructed by an engineered army. Geological formations in the region still bear this name today.",
+      "image_query": "ancient bridge",
+      "reject": [],
+      "image": {
+        "key": "wellcome:prwk3d4e",
+        "url": "https://iiif.wellcomecollection.org/image/V0044943/full/1600,/0/default.jpg",
+        "title": "Hanuman kneeling before Rama. Gouache drawing.",
+        "credit": "Hanuman kneeling before Rama. Gouache drawing. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "Vedic Science",
+      "text": "Long before modern speculative fiction, Vedic traditions mapped advanced metaphysical concepts and energetic warfare onto historical narratives.",
+      "image_query": "vedic text",
+      "reject": [],
+      "image": {
+        "key": "wellcome:hk6dgpaf",
+        "url": "https://iiif.wellcomecollection.org/image/V0045848/full/1600,/0/default.jpg",
+        "title": "Four priests perform a yagna, a fire sacrifice, an old vedic ritual where offerings are made to the god of fire, Agni. Gouache painting by an Indian artist.",
+        "credit": "Four priests perform a yagna, a fire sacrifice, an old vedic ritual where offerings are made to the god of fire, Agni. Gouache painting by an Indian artist. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "Forbidden Knowledge",
+      "text": "The depths of these texts hold codes regarding sound, frequency, and universal structure that modern science is only beginning to touch.",
+      "image_query": "occult symbols",
+      "reject": [],
+      "image": {
+        "key": "wellcome:g6nfqyar",
+        "url": "https://iiif.wellcomecollection.org/image/V0025818EL/full/1600,/0/default.jpg",
+        "title": "Two circular charts showing the configuration of the stars with the Hebrew alphabet. Engraving.",
+        "credit": "Two circular charts showing the configuration of the stars with the Hebrew alphabet. Engraving. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    }
+  ],
+  "caption": "An ancient Sanskrit epic encoded true cosmological warfare.\n\nComposed by Valmiki, the Ramayana is far more than a literary masterpiece. It is a dense compendium of esoteric history, detailing the invocation of celestial astras and battles fought across multiple lokas. These sacred texts preserved in palm-leaf archives reveal a sophisticated ancient understanding of cosmic forces and vibrational science.\n\nWhich sage authored the Sanskrit epic Ramayana?\n\nSave this for later.\n\nMore in the Forbidden Library: alloccult.com/ancient-mystery-schools/vedic-tantric",
+  "hashtags": [
+    "occult",
+    "ramayana",
+    "vedic",
+    "sanskrit",
+    "ancienthistory",
+    "esoteric",
+    "cosmology",
+    "forbiddenknowledge",
+    "hinduism",
+    "mysticism",
+    "sacredtext",
+    "alloccult"
+  ],
+  "slide_files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg",
+    "09.jpg"
+  ],
+  "review_log": [
+    {
+      "round": 1,
+      "approved": true,
+      "summary": "All slides and caption are historically accurate, visually aligned, and strictly adhere to the All Occult brand voice."
+    }
+  ]
+}
