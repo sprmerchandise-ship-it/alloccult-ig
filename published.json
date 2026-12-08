@@ -229,5 +229,12 @@
     "ref": "/grimoires-sacred-texts/classical-grimoires",
     "section": "forbidden_library",
     "ts": 1796603948
+  },
+  {
+    "id": "17947213566096994",
+    "kind": "lore",
+    "ref": "/ancient-mystery-schools/vedic-tantric",
+    "section": "behind_the_trend",
+    "ts": 1796700228
   }
 ]
