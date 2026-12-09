@@ -76,6 +76,11 @@
           "fixes": [
             "beat 4 image: The image depicts a modern German chimney-sweep costume, matched purely by coincidence on the word 'chimney' rather than representing the folkloric spirit or child abduction."
           ]
+        },
+        {
+          "round": 1,
+          "approved": true,
+          "summary": "All segments, historical claims, and imagery align with folklore scholarship regarding Lussinatta and the Scandinavian tradition of the Lussiferda. Text and caption maintain the brand's tone and formatting standards."
         }
       ],
       "reject_images": [
@@ -96,7 +101,23 @@
         "wellcome:vyqnecuq",
         "wellcome:ruw8dpq2",
         "wellcome:mh8up26p",
-        "wellcome:bav4ju8u"
+        "wellcome:bav4ju8u",
+        "wellcome:m7crp9bp",
+        "wellcome:e9vy4q89",
+        "wellcome:erwv4hg4",
+        "wellcome:z3c8c2f5",
+        "wellcome:afn6qahh",
+        "wellcome:rju3jnsg",
+        "wellcome:qz6gwm6p",
+        "wellcome:t4gr2j9u",
+        "wellcome:zf9qsudq",
+        "wellcome:k6ucwsqx",
+        "wellcome:y9gxy4gd",
+        "wellcome:vbhrjujb",
+        "wellcome:tnqbs8ef",
+        "wellcome:yem7audu",
+        "wellcome:ksv59g6r",
+        "wellcome:smv3fdye"
       ],
       "images": [
         {
@@ -123,7 +144,7 @@
         null,
         null
       ],
-      "status": "rejected"
+      "status": "approved"
     },
     {
       "id": "2026-12-12-3",
