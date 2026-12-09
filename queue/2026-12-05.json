@@ -388,10 +388,24 @@
         "wellcome:qqjs42za",
         "wellcome:vy85m86w",
         "wellcome:hskkbye4",
-        "wellcome:wx9pnaeq"
+        "wellcome:wx9pnaeq",
+        "wellcome:ygpjgt2r",
+        "wellcome:p77dg3mp",
+        "wellcome:udzukjds",
+        "wellcome:p5jjjgzt",
+        "wellcome:rmtfyzjr",
+        "wellcome:z6g3kj5r",
+        "wellcome:knqpkydq",
+        "wellcome:pyc24xjw"
       ],
       "images": [
-        null,
+        {
+          "key": "wellcome:bsu5974r",
+          "url": "https://iiif.wellcomecollection.org/image/V0017675/full/1600,/0/default.jpg",
+          "title": "A witch. Oil painting.",
+          "credit": "A witch. Oil painting. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
         {
           "key": "wellcome:hqrvgv8r",
           "url": "https://iiif.wellcomecollection.org/image/V0041784/full/1600,/0/default.jpg",
