@@ -1,0 +1,142 @@
+{
+  "id": "018-gematria",
+  "status": "approved",
+  "title": "Gematria",
+  "route": "/numerology-cosmic-order/gematria",
+  "section": "Section 15",
+  "slides": [
+    {
+      "text": "Words were never meant to be read.",
+      "image_query": "cuneiform tablet",
+      "reject": [],
+      "image": {
+        "key": "wellcome:mf3n53tn",
+        "url": "https://iiif.wellcomecollection.org/image/V0032856/full/1600,/0/default.jpg",
+        "title": "Saint Peter writing his second epistle on a tablet. Etching.",
+        "credit": "Saint Peter writing his second epistle on a tablet. Etching. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "Pompeii · 79 CE",
+      "text": "Graffiti on Roman plaster reads: I love her whose number is 545. Greek isopsephy encoded identity before cipher machines existed.",
+      "image_query": "Pompeii fresco",
+      "reject": [],
+      "image": {
+        "key": "wellcome:ykkn627s",
+        "url": "https://iiif.wellcomecollection.org/image/V0025285/full/1600,/0/default.jpg",
+        "title": "The discovery of the temple of Isis at Pompeii, buried under pumice and other volcanic matter. Coloured etching by Pietro Fabris, 1776.",
+        "credit": "The discovery of the temple of Isis at Pompeii, buried under pumice and other volcanic matter. Coloured etching by Pietro Fabris, 1776. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "Judea · 2nd Century",
+      "text": "The Sefer Yetzirah declared the universe engraved through thirty-two mystical paths: ten numbers and twenty-two foundational letters.",
+      "image_query": "Kabbalah manuscript",
+      "reject": [],
+      "image": {
+        "key": "wellcome:axdnst4v",
+        "url": "https://iiif.wellcomecollection.org/image/L0038198/full/1600,/0/default.jpg",
+        "title": "The Kabbalah unveiled, containing the following books of the Zohar : 1. The book of concealed mystery. 2. The greater holy assembly. 3. The lesser holy assembly / translated into English from the Latin version of Knorr von Rosenroth, and collated with the original Chaldee and Hebrew text by S.L. MacGregor Mathers.",
+        "credit": "The Kabbalah unveiled, containing the following books of the Zohar : 1. The book of concealed mystery. 2. The greater holy assembly. 3. The lesser holy assembly / translated into English from the Latin version of Knorr von Rosenroth, and collated with the original Chaldee and Hebrew text by S.L. MacGregor Mathers. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "Baghdad · 9th Century",
+      "text": "Sufi mystics codified the Abjad order. Arabic letters became mathematical coordinates mapping planetary spheres and divine attributes.",
+      "image_query": "Arabic calligraphy",
+      "reject": [],
+      "image": {
+        "key": "wellcome:yt73th3h",
+        "url": "https://iiif.wellcomecollection.org/image/V0025818ER/full/1600,/0/default.jpg",
+        "title": "Arabic geomantic signs, wheel of life and death, the zodiac wheel and the Veronica. Engraving.",
+        "credit": "Arabic geomantic signs, wheel of life and death, the zodiac wheel and the Veronica. Engraving. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "Würzburg · 1510",
+      "text": "Heinrich Cornelius Agrippa calculated the secret names of demons using planetary squares. Numbers were keys to celestial hierarchies.",
+      "image_query": "Agrippa woodcut",
+      "reject": [],
+      "image": {
+        "key": "wellcome:bafp4nx3",
+        "url": "https://iiif.wellcomecollection.org/image/L0015113/full/1600,/0/default.jpg",
+        "title": "Henrici Cornelii Agrippae ab Nettesheym ... De occulta philosophia libri tres .... / [Heinrich Cornelius Agrippa von Nettesheim].",
+        "credit": "Henrici Cornelii Agrippae ab Nettesheym ... De occulta philosophia libri tres .... / [Heinrich Cornelius Agrippa von Nettesheim]. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "London · 1582",
+      "text": "John Dee used numerical letter substitutions to decipher what he believed were angelic transmissions in the Enochian tongue.",
+      "image_query": "John Dee",
+      "reject": [
+        "wellcome:bwdyb656"
+      ],
+      "image": {
+        "key": "wellcome:av53e54t",
+        "url": "https://iiif.wellcomecollection.org/image/V0001506/full/1600,/0/default.jpg",
+        "title": "John Dee. Line engraving.",
+        "credit": "John Dee. Line engraving. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "The Calculation",
+      "text": "If every letter carries weight, which word in your life holds the darkest equation?",
+      "image_query": "alchemical diagram",
+      "reject": [],
+      "image": {
+        "key": "wellcome:kwndqhwq",
+        "url": "https://iiif.wellcomecollection.org/image/V0025487/full/1600,/0/default.jpg",
+        "title": "Mathematics: cutaway diagrams of the internal workings of Pascal's calculating machine. Engraving by Benard.",
+        "credit": "Mathematics: cutaway diagrams of the internal workings of Pascal's calculating machine. Engraving by Benard. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    }
+  ],
+  "caption": "The alphabet was not invented for speech.\n\nTo the mystic, every letter is a number. Every word is a hidden sum.\n\nHebrew Kabbalists balanced cosmic equations through gematria.\nGraeco-Roman scribes concealed true names with isopsephy.\nIslamic scholars mapped the heavens using the Abjad order.\n\nThey understood what modern readers forget:\nTexts are cryptographic engines.\nReality was computed into existence through scripture.\n\nWhen you read, you are calculating.\n\nThe full entry waits in the Forbidden Library: alloccult.com/numerology-cosmic-order/gematria",
+  "hashtags": [
+    "gematria",
+    "isopsephy",
+    "kabbalah",
+    "esotericism",
+    "occultism",
+    "sacredgeometry",
+    "mysticism",
+    "numerology",
+    "hermeticism",
+    "grimoire",
+    "renaissancemagic",
+    "darkhistory"
+  ],
+  "backup_for": "2026-12-05-6",
+  "slide_files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg"
+  ],
+  "review_log": [
+    {
+      "round": 1,
+      "approved": false,
+      "summary": "Slide 6 uses an unrelated East Asian painting of four sages for John Dee and Enochian transmissions, which is completely disconnected from Elizabethan ceremonial magic and Dee's angelic tables.",
+      "fixes": [
+        "slide 6 image: The image is an unrelated East Asian Tibetan or Chinese gouache showing four sages and a mandala, completely disconnected from John Dee and Renaissance Enochian magic."
+      ]
+    },
+    {
+      "round": 2,
+      "approved": true,
+      "summary": "All slides are historically accurate, visually fitting, and align directly with esoteric scholarship on gematria, isopsephy, and occult alphabetic number systems. The previous slide 6 image issue has been resolved with a legitimate Wellcome portrait of John Dee."
+    }
+  ]
+}
