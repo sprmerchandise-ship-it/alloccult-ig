@@ -1,0 +1,129 @@
+{
+  "id": "017-the-real-witch-trials-record",
+  "status": "rejected",
+  "title": "The Real Witch Trials Record",
+  "route": "/witchcraft-folk-magic/traditional-witchcraft",
+  "section": "myth_vs_history",
+  "plan_id": "2026-12-05-6",
+  "date": "2026-12-10",
+  "series": "Myth vs History",
+  "question": "In what year was James VI's Daemonologie published?",
+  "facts": [
+    "The North Berwick witch trials in Scotland began in 1590 under King James VI.",
+    "King James VI personally interrogated accused practitioners of weather-raising magic.",
+    "Torture was legally regulated by the Privy Council in Scotland during trials.",
+    "Court clerks recorded confessions verbatim in the Justiciary Court records.",
+    "The Daemonologie treatise was published by James VI in Edinburgh in 1597."
+  ],
+  "slides": [
+    {
+      "text": "Court transcripts from 1590 reveal what actually happened",
+      "image_query": "witch trial",
+      "reject": [
+        "wellcome:rseyccuc",
+        "wellcome:pnrxarqm",
+        "wellcome:ckpsqq33",
+        "wellcome:qf43kdb4",
+        "wellcome:ygqk68fz",
+        "wellcome:zhtc4vtu",
+        "wellcome:zk9v42bp",
+        "wellcome:a8kn7xmr",
+        "wellcome:esxpasue"
+      ],
+      "image": null
+    },
+    {
+      "kicker": "MYTH: INQUISITORS WERE ANONYMOUS",
+      "text": "History: King James VI personally examined suspects at Holyrood Palace, directly questioning accused sorcerers over alleged conspiracies against his crown.",
+      "image_query": "King James VI",
+      "reject": [],
+      "image": {
+        "key": "wellcome:nyv48x69",
+        "url": "https://iiif.wellcomecollection.org/image/V0048339/full/1600,/0/default.jpg",
+        "title": "King James I of England and VI of Scotland, as King of Scotland. Engraving, 18-- (?) after R. Elstrack.",
+        "credit": "King James I of England and VI of Scotland, as King of Scotland. Engraving, 18-- (?) after R. Elstrack. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "MYTH: RANDOM RITUAL TORTURE",
+      "text": "History: Torture was not lawless frenzy. The Scottish Privy Council formally issued warrants regulating specific instruments, including the pilliwinks and turkas.",
+      "image_query": "torture instruments woodcut",
+      "reject": [],
+      "image": {
+        "key": "wellcome:av5a99gs",
+        "url": "https://iiif.wellcomecollection.org/image/V0031378/full/1600,/0/default.jpg",
+        "title": "Wellcome Historical Medical Museum, Wigmore Street, London: a display of instruments of torture and appliances for restraint of the insane. Photograph.",
+        "credit": "Wellcome Historical Medical Museum, Wigmore Street, London: a display of instruments of torture and appliances for restraint of the insane. Photograph. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "MYTH: SECRET COVENS UNRECORDED",
+      "text": "History: Judicial clerks systematically catalogued names, meeting places at North Berwick Kirk, and specific oaths sworn directly to Lucifer.",
+      "image_query": "witches Sabbath",
+      "reject": [
+        "wellcome:y4636s4e"
+      ],
+      "image": {
+        "key": "wellcome:t2n9bmdg",
+        "url": "https://iiif.wellcomecollection.org/image/V0025816/full/1600,/0/default.jpg",
+        "title": "A witches' sabbath. Line engraving, 17--.",
+        "credit": "A witches' sabbath. Line engraving, 17--. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "MYTH: ACCUSED CONFESSED FREELY",
+      "text": "History: Formal depositions reveal systematic state coercion engineered to confirm the monarch's paranoia, establishing precedent for decades of purges.",
+      "image_query": "trial torture",
+      "reject": [
+        "wellcome:qbfannrv"
+      ],
+      "image": null
+    }
+  ],
+  "caption": "Primary court transcripts from 1590 reveal what actually occurred in the trial chambers.\n\nPopular culture paints the Scottish witch hunts as lawless hysteria.\nThe archives of Edinburgh tell a far colder story.\n\nUnder King James VI, the North Berwick trials operated with bureaucratic precision.\nClerks transcribed every forced confession into official ledgers.\nThe Privy Council formally authorized specific instruments of torment.\n\nThis was not peasant superstition running wild.\nIt was absolute state power codifying a theological nightmare.\nThe monarch himself interrogated suspects at Holyrood Palace.\nSeven years later, he published his terrifying manifesto on the occult world.\n\nIn what year was James VI's Daemonologie published?\n\nSave this for later.\n\nMore in the Forbidden Library: alloccult.com/witchcraft-folk-magic/traditional-witchcraft",
+  "hashtags": [
+    "daemonologie",
+    "witchtrials",
+    "traditionalwitchcraft",
+    "scottishhistory",
+    "occulthistory",
+    "northberwick",
+    "esoteric",
+    "darkhistory",
+    "historicalarchives",
+    "grimoire",
+    "witchcraft",
+    "courtrecords"
+  ],
+  "slide_files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "review_log": [
+    {
+      "round": 1,
+      "approved": false,
+      "summary": "Slide 2 uses an Indian miniature painting of a king holding court for 16th-century Scotland, and Slide 5 uses an engraving of Matthew Hopkins (1640s English Witchfinder General) for the 1590 North Berwick Scottish trials. Both images are severe contextual mismatches and must be corrected.",
+      "fixes": [
+        "slide 2 image: The image is an Indian Mughal/courtly ink drawing of an Eastern potentate, completely mismatched for a 1590 Scottish High Court trial.",
+        "slide 5 image: Matthew Hopkins operated in England during the 1640s Civil War, completely irrelevant to the 1590 North Berwick Scottish trials and James VI."
+      ]
+    },
+    {
+      "round": 2,
+      "approved": false,
+      "summary": "Slide 1 cover image is an Indian gouache drawing completely unrelated to 1590 Scotland or European witch trials, and Slide 5 uses an engraving of the Spanish Inquisition for Scottish Justiciary trials.",
+      "fixes": [
+        "slide 1 image: The image is an Indian gouache drawing of a Mughal/courtly ruler, completely mismatched for the 1590 Scottish North Berwick witch trials.",
+        "slide 5 image: The image depicts the Spanish Inquisition with Catholic priests, whereas Scotland in 1590 was Calvinist/Presbyterian under a civil privy council and crown court."
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "counter": 91,
+  "counter": 92,
   "posted_products": [
     15404881543543,
     15404883411319,
@@ -93,16 +93,17 @@
     "/plant-magic-herbalism/occult-herbalism",
     "/hidden-history/suppressed-history",
     "/mystical-religion/christian-mysticism",
-    "/ancient-mystery-schools/vedic-tantric"
+    "/ancient-mystery-schools/vedic-tantric",
+    "/numerology-cosmic-order/gematria"
   ],
   "recent_sections": [
-    "Section 10",
     "behind_the_trend",
     "forbidden_library",
     "Section 4",
     "find_yours",
     "myth_vs_history",
     "cosmic_calendar",
-    "behind_the_trend"
+    "behind_the_trend",
+    "Section 15"
   ]
 }
