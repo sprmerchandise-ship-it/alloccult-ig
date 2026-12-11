@@ -521,7 +521,13 @@
           "credit": "Alchemical devices. Watercolour after George Ripley. — Wellcome Collection (public domain)",
           "source": "wellcome"
         },
-        null,
+        {
+          "key": "wellcome:qt96sfkv",
+          "url": "https://iiif.wellcomecollection.org/image/L0004932/full/1600,/0/default.jpg",
+          "title": "Tratato de las siete enfermedades, 1623, in British Library",
+          "credit": "Tratato de las siete enfermedades, 1623, in British Library — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
         {
           "key": "wellcome:duu28x8s",
           "url": "https://iiif.wellcomecollection.org/image/V0025588/full/1600,/0/default.jpg",
