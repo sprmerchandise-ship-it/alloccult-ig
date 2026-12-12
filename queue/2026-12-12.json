@@ -117,7 +117,15 @@
         "wellcome:tnqbs8ef",
         "wellcome:yem7audu",
         "wellcome:ksv59g6r",
-        "wellcome:smv3fdye"
+        "wellcome:smv3fdye",
+        "wellcome:jznqkjug",
+        "wellcome:bxn9a7u6",
+        "wellcome:eepxt7df",
+        "wellcome:p6hn42kb",
+        "wellcome:b6b5g4dy",
+        "wellcome:jev2rn5j",
+        "wellcome:ux7kee3z",
+        "wellcome:w3arxbdy"
       ],
       "images": [
         {
@@ -141,7 +149,13 @@
           "credit": "A woman sits spinning at a spinning wheel. Wood engraving. — Wellcome Collection (public domain)",
           "source": "wellcome"
         },
-        null,
+        {
+          "key": "wellcome:hhjekmsj",
+          "url": "https://iiif.wellcomecollection.org/image/V0025830/full/1600,/0/default.jpg",
+          "title": "Three old hags surround a basket of new-born babies with bats in the distance. Etching by F. Goya, 1796/98.",
+          "credit": "Three old hags surround a basket of new-born babies with bats in the distance. Etching by F. Goya, 1796/98. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
         null
       ],
       "status": "approved"
