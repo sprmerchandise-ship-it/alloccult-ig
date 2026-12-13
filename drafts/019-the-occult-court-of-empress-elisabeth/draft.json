@@ -1,6 +1,6 @@
 {
   "id": "019-the-occult-court-of-empress-elisabeth",
-  "status": "approved",
+  "status": "posted",
   "title": "The Occult Court of Empress Elisabeth",
   "route": "/death-afterlife/necromancy",
   "section": "behind_the_trend",
@@ -151,5 +151,7 @@
       "approved": true,
       "summary": "All slides and imagery are historically and thematically fitting. Slide 2 correctly uses a single drawn sigil fallback, Slide 3 shows Heinrich Heine, Slide 4 features an ecstatic eye fitting trance writing, and Slide 5 shows an astral projection engraving. The caption and historical claims align accurately with Elisabeth's known occult and spiritualist practices."
     }
-  ]
+  ],
+  "media_id": "18116739352887859",
+  "posted_at": 1797139613
 }

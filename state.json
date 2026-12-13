@@ -1,5 +1,5 @@
 {
-  "counter": 92,
+  "counter": 93,
   "posted_products": [
     15404881543543,
     15404883411319,
@@ -94,16 +94,17 @@
     "/hidden-history/suppressed-history",
     "/mystical-religion/christian-mysticism",
     "/ancient-mystery-schools/vedic-tantric",
-    "/numerology-cosmic-order/gematria"
+    "/numerology-cosmic-order/gematria",
+    "/death-afterlife/necromancy"
   ],
   "recent_sections": [
-    "behind_the_trend",
     "forbidden_library",
     "Section 4",
     "find_yours",
     "myth_vs_history",
     "cosmic_calendar",
     "behind_the_trend",
-    "Section 15"
+    "Section 15",
+    "behind_the_trend"
   ]
 }
