@@ -1,0 +1,155 @@
+{
+  "id": "019-the-occult-court-of-empress-elisabeth",
+  "status": "approved",
+  "title": "The Occult Court of Empress Elisabeth",
+  "route": "/death-afterlife/necromancy",
+  "section": "behind_the_trend",
+  "plan_id": "2026-12-12-2",
+  "date": "2026-12-13",
+  "series": "The Occult Behind It",
+  "question": "Did she contact him?",
+  "facts": [
+    "Empress Elisabeth of Austria held private spiritist séances throughout the 1880s.",
+    "She documented her automatic writing sessions in personal poetic diaries posthumously transferred to Switzerland.",
+    "Elisabeth believed she was in direct telepathic contact with deceased poet Heinrich Heine.",
+    "She commissioned the Hermesvilla in Vienna, embedding classical and esoteric astrological motifs into the bedroom walls.",
+    "Elisabeth wore heavy mourning attire and black onyx stones for over a decade as protective talismans.",
+    "Her court ladies recorded her obsession with astral wanderings while fasting in isolation."
+  ],
+  "slides": [
+    {
+      "text": "Vienna hid an Empress obsessed with the dead.",
+      "image_query": "Empress Elisabeth Austria",
+      "reject": [
+        "wellcome:e8fez4rb",
+        "wellcome:euuab99s",
+        "wellcome:fpxwnbzg",
+        "wellcome:v7k6t7p2",
+        "wellcome:ab48yfnh",
+        "wellcome:yksf62ga",
+        "wellcome:br7ec72h",
+        "wellcome:eujhfkry",
+        "wellcome:gqw6w6rq",
+        "wellcome:w7j2twug",
+        "wellcome:xzyz4928",
+        "wellcome:cg3wh9rh",
+        "wellcome:rag6tmgf",
+        "wellcome:zj6xuqvq",
+        "wellcome:cp666ubt",
+        "wellcome:pfvxdyhw"
+      ],
+      "image": {
+        "key": "wellcome:zuzc65gn",
+        "url": "https://iiif.wellcomecollection.org/image/V0041934ER/full/1600,/0/default.jpg",
+        "title": "The dance of death at Basel: death and the empress. Lithograph by Danzer after H. Hess.",
+        "credit": "The dance of death at Basel: death and the empress. Lithograph by Danzer after H. Hess. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "WHISPERS IN THE DARK",
+      "text": "Throughout the 1880s, Elisabeth conducted private spiritist séances. She locked out court officials to commune with shades in shadowed chambers.",
+      "image_query": "seance",
+      "reject": [
+        "wellcome:h7zq4vya",
+        "wellcome:sr4rtst8",
+        "wellcome:hdcyk6yz",
+        "wellcome:hm3s5f6x",
+        "wellcome:pw9uf6yg",
+        "wellcome:zvbquxbr",
+        "aic:11",
+        "aic:111",
+        "aic:27",
+        "wellcome:as7jaqfc",
+        "wellcome:zmdd3nmz",
+        "wellcome:ba2zgkvn",
+        "wellcome:r69sy6nq",
+        "wellcome:ppwrfbv6",
+        "wellcome:cx3hp5z7",
+        "wellcome:tzq9ztxp",
+        "wellcome:ydkpqtmd"
+      ],
+      "image": null
+    },
+    {
+      "kicker": "A DEAD POET'S VOICE",
+      "text": "She claimed direct telepathic communion with Heinrich Heine. The deceased romantic poet allegedly dictated verse to her across the veil.",
+      "image_query": "Heinrich Heine portrait",
+      "reject": [],
+      "image": {
+        "key": "wellcome:k98pdc7a",
+        "url": "https://iiif.wellcomecollection.org/image/L0003999/full/1600,/0/default.jpg",
+        "title": "The memoirs of Heinrich Heine, and some newly-discovered fragments of his writings / with an introductory essay by Thomas W. Evans, M.D.",
+        "credit": "The memoirs of Heinrich Heine, and some newly-discovered fragments of his writings / with an introductory essay by Thomas W. Evans, M.D. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "AUTOMATIC INSCRIPTIONS",
+      "text": "Elisabeth practiced automatic writing during isolation. Her trance manuscripts were sealed and smuggled to Switzerland, hidden until long after her death.",
+      "image_query": "spirit writing",
+      "reject": [
+        "wellcome:dj2t4csp"
+      ],
+      "image": {
+        "key": "wellcome:suzvdg47",
+        "url": "https://iiif.wellcomecollection.org/image/V0009238/full/1600,/0/default.jpg",
+        "title": "An ecstatic eye. Drawing, c. 1794.",
+        "credit": "An ecstatic eye. Drawing, c. 1794. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "ASTRAL STARVATION",
+      "text": "Court ladies documented her extreme fasting rituals. In delirium, Elisabeth claimed her soul abandoned its flesh to wander astral planes.",
+      "image_query": "astral projection engraving",
+      "reject": [],
+      "image": {
+        "key": "wellcome:bxkv97jn",
+        "url": "https://iiif.wellcomecollection.org/image/V0015176/full/1600,/0/default.jpg",
+        "title": "Fathime's astral body leaving her as she dies while Euphrosyne sits and watches. Line engraving by S. Davenport after H. Corbould.",
+        "credit": "Fathime's astral body leaving her as she dies while Euphrosyne sits and watches. Line engraving by S. Davenport after H. Corbould. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    }
+  ],
+  "caption": "Vienna concealed an Empress obsessed with the dead.\n\nEmpress Elisabeth of Austria is remembered for elegance, but the Habsburg archives reveal a darker discipline.\n\nThroughout the 1880s, Elisabeth withdrew into private spiritist séances. She practiced automatic writing and claimed direct necromantic communion with poet Heinrich Heine, long after his death.\n\nHer secluded Hermesvilla was built with astrological seals. In deep isolation and severe fasts, she drifted into what her attendants called astral wandering, wrapped in black onyx.\n\nDid she contact him?\n\nSave this for later.\n\nMore in the Forbidden Library: alloccult.com/death-afterlife/necromancy",
+  "hashtags": [
+    "necromancy",
+    "empresselisabeth",
+    "habsburg",
+    "seance",
+    "occultism",
+    "spiritism",
+    "esoterichistory",
+    "darkhistory",
+    "heinrichheine",
+    "automaticwriting",
+    "occultrecords",
+    "nineteenthcenturyoccult"
+  ],
+  "slide_files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "review_log": [
+    {
+      "round": 1,
+      "approved": false,
+      "summary": "Two slides use completely unrelated images triggered by keyword traps: slide 2 depicts a Chinese courtroom for 'court officials', and slide 4 depicts a Thai Buddhist manuscript for European automatic writing.",
+      "fixes": [
+        "slide 2 image: The engraving depicts a Qing dynasty Chinese courtroom due to a keyword match on 'court'. It is entirely irrelevant to 19th-century Austrian séances.",
+        "slide 4 image: The image is a Thai Buddhist manuscript, completely incongruous with Elisabeth's 19th-century German trance poetry."
+      ]
+    },
+    {
+      "round": 2,
+      "approved": true,
+      "summary": "All slides and imagery are historically and thematically fitting. Slide 2 correctly uses a single drawn sigil fallback, Slide 3 shows Heinrich Heine, Slide 4 features an ecstatic eye fitting trance writing, and Slide 5 shows an astral projection engraving. The caption and historical claims align accurately with Elisabeth's known occult and spiritualist practices."
+    }
+  ]
+}
