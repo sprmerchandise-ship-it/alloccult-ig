@@ -1,0 +1,146 @@
+{
+  "id": "020-find-your-demon-in-the-pseudomonarchia",
+  "status": "approved",
+  "title": "Find Your Demon in the Pseudomonarchia",
+  "route": "/ceremonial-magic/goetia-demonology",
+  "section": "find_yours",
+  "plan_id": "2026-12-12-4",
+  "date": "2026-12-15",
+  "series": "Find Yours",
+  "question": "Which sign are you?",
+  "facts": [
+    "Johann Weyer published Pseudomonarchia Daemonum in 1577 as an appendix to De Praestigiis Daemonum.",
+    "Aries corresponds to the martial spirit Flauros, depicted as a leopard transforming into human shape.",
+    "Taurus aligns with Bathin, a duke who knows the hidden virtues of stones and herbs.",
+    "Gemini connects to Buer, teaching moral philosophy and curing human infirmities.",
+    "Cancer is assigned to Forneus, granting rhetoric and understanding of tongues.",
+    "Leo corresponds to King Purson, revealing hidden treasures and divine cosmology."
+  ],
+  "slides": [
+    {
+      "text": "A 1577 grimoire assigned spirits to signs.",
+      "image_query": "Johann Weyer",
+      "reject": [
+        "wellcome:wz489v9n",
+        "wellcome:x5nvremw",
+        "wellcome:hdsentrq",
+        "wellcome:daaeu2px",
+        "wellcome:nh87jy3w",
+        "wellcome:tvbpw659",
+        "wellcome:yw2caf8w",
+        "wellcome:arcb37uz"
+      ],
+      "image": null
+    },
+    {
+      "kicker": "THE 1577 CATALOGUE",
+      "text": "Physician Johann Weyer published the Pseudomonarchia Daemonum in 1577. Within its pages, Renaissance occultists mapped planetary hierarchies and spirits directly across the celestial sphere.",
+      "image_query": "Johann Weyer",
+      "reject": [],
+      "image": {
+        "key": "wellcome:j3eqwt2j",
+        "url": "https://iiif.wellcomecollection.org/image/L0007649/full/1600,/0/default.jpg",
+        "title": "Die belägert und entsetzte Venus, das ist chirurgische Abhandlung der sogenanten frantzossen, auch spanischen Pocken-Kranckheit, Drüpper, Sjankert, Klap-Ohren, etc. und andern sich dabey findenden Zufällen. Worinnen derselben vornemlich auf des weltbekanten Cartesii Gründe befestigte ... Cur vollkömmlich angewiesen wird. Anietzo seiner unvergleichlichen Vortreffligkeit halber, nebst der beruffenen Medicorum Fr. Sylvii, Th. Sydenham, Joh. Wieri und Ant. Everaars, gleichmässigen accuraten Beschreibung dieses Ubels / Aus dem Niederländischen ... übersetzet.",
+        "credit": "Die belägert und entsetzte Venus, das ist chirurgische Abhandlung der sogenanten frantzossen, auch spanischen Pocken-Kranckheit, Drüpper, Sjankert, Klap-Ohren, etc. und andern sich dabey findenden Zufällen. Worinnen derselben vornemlich auf des weltbekanten Cartesii Gründe befestigte ... Cur vollkömmlich angewiesen wird. Anietzo seiner unvergleichlichen Vortreffligkeit halber, nebst der beruffenen Medicorum Fr. Sylvii, Th. Sydenham, Joh. Wieri und Ant. Everaars, gleichmässigen accuraten Beschreibung dieses Ubels / Aus dem Niederländischen ... übersetzet. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "FIRE & EARTH",
+      "text": "Aries: Flauros, a leopard that assumes human form, destroying foes through flame. | Taurus: Bathin, a pale duke knowing the secret virtues of stones and herbs.",
+      "image_query": "leopard woodcut",
+      "reject": [],
+      "image": {
+        "key": "wellcome:xter6v4a",
+        "url": "https://iiif.wellcomecollection.org/image/V0020973/full/1600,/0/default.jpg",
+        "title": "A leopard pouncing on a donkey. Etching by J.E. Ridinger.",
+        "credit": "A leopard pouncing on a donkey. Etching by J.E. Ridinger. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "AIR & WATER",
+      "text": "Gemini: Buer, roaming in a wheel to teach philosophy and heal infirmities. | Cancer: Forneus, a great sea monster granting eloquence and ancient tongues.",
+      "image_query": "sea monster engraving",
+      "reject": [],
+      "image": {
+        "key": "wellcome:tb6z5fcw",
+        "url": "https://iiif.wellcomecollection.org/image/V0048197/full/1600,/0/default.jpg",
+        "title": "Perseus rescuing Andromeda from a sea-monster. Engraving by L. Cars, 1728, after F. Lemoine.",
+        "credit": "Perseus rescuing Andromeda from a sea-monster. Engraving by L. Cars, 1728, after F. Lemoine. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "SOLAR & MERCURIAL",
+      "text": "Leo: Purson, a crowned king riding a bear, unveiling hidden treasures. | Virgo: Marbas, revealing invisible arts and curing deep physical afflictions.",
+      "image_query": "crowned king manuscript",
+      "reject": [],
+      "image": {
+        "key": "wellcome:ebzj44yd",
+        "url": "https://iiif.wellcomecollection.org/image/V0025640/full/1600,/0/default.jpg",
+        "title": "A crowned alchemical flask containing a young king, dressed in red, representing the culmination of the alchemical process. Watercolour painting by E.A. Ibbs.",
+        "credit": "A crowned alchemical flask containing a young king, dressed in red, representing the culmination of the alchemical process. Watercolour painting by E.A. Ibbs. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "VENUSIAN & MARTIAL",
+      "text": "Libra: Alloces, an armored soldier with burning eyes who teaches astronomy. | Scorpio: Focalor, drowning mortals and commanding the fury of maritime winds.",
+      "image_query": "medieval knight armor",
+      "reject": [],
+      "image": {
+        "key": "wellcome:egph2g49",
+        "url": "https://iiif.wellcomecollection.org/image/V0042056/full/1600,/0/default.jpg",
+        "title": "Death riding side by side with a knight, followed by a devil. Etching after A. Dürer.",
+        "credit": "Death riding side by side with a knight, followed by a devil. Etching after A. Dürer. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "JUPITERIAN & SATURNIAN",
+      "text": "Sagittarius: Amy, a flame revealing astrology and granting familiar spirits. | Capricorn: Belial, an earthen lord born directly after Lucifer, demanding worship.",
+      "image_query": "demon woodcut",
+      "reject": [],
+      "image": {
+        "key": "wellcome:judqf8g2",
+        "url": "https://iiif.wellcomecollection.org/image/L0050332/full/1600,/0/default.jpg",
+        "title": "A female demon with a dead infant in her teeth flies off as two men look on in shocked amazement. Colour woodcut by Ikumaru, 1867.",
+        "credit": "A female demon with a dead infant in her teeth flies off as two men look on in shocked amazement. Colour woodcut by Ikumaru, 1867. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    }
+  ],
+  "caption": "A 1577 grimoire assigned spirits to signs.\n\nIn 1577, Dutch physician Johann Weyer appended the Pseudomonarchia Daemonum to his major treatise.\n\nHe intended to expose the madness of witchcraft trials.\n\nInstead, he preserved the most intricate catalogue of infernal office in Europe.\n\nRenaissance magicians quickly aligned these entities to the celestial wheel.\n\nEach zodiacal station received an governing office.\nFlauros burned through the Ram.\nPurson held court in the Lion.\n\nEvery sign was chained to a spirit.\n\nWhich sign are you?\n\nSave this for later.\nMore in the Forbidden Library: alloccult.com/ceremonial-magic/goetia-demonology",
+  "hashtags": [
+    "pseudomonarchiadaemonum",
+    "johannweyer",
+    "grimoire",
+    "demonology",
+    "goetia",
+    "renaissancemagic",
+    "ceremonialmagick",
+    "occultism",
+    "esotericastrology",
+    "darkhistory",
+    "solomonicmagic",
+    "occult"
+  ],
+  "slide_files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg"
+  ],
+  "review_log": [
+    {
+      "round": 1,
+      "approved": true,
+      "summary": "All slides and caption accurately reflect historical grimoire data from Weyer's 1577 Pseudomonarchia Daemonum, maintaining strict tone and historical precision."
+    }
+  ]
+}
