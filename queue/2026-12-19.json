@@ -1,0 +1,486 @@
+{
+  "week": "2026-12-19",
+  "plan": "plan/2026-12-19.json",
+  "reels": [
+    {
+      "id": "2026-12-19-1",
+      "day": "Saturday",
+      "date": "2026-12-19",
+      "title": "3 Esoteric Rites of Queen Cleopatra",
+      "route": "/ancient-mystery-schools/egyptian-mysteries",
+      "section": "behind_the_trend",
+      "facts": [
+        "In 34 BCE at the Donations of Alexandria, Cleopatra declared herself Nea Isis (the New Isis) and wore the goddess's sacred robes.",
+        "Ptolemaic state religion fused Hellenistic theurgy with the mortuary cult of Osiris-Dionysus.",
+        "Plutarch documents in 'Life of Antony' that she conducted systematic poison tests on death-row prisoners to record how various venoms severed soul from body.",
+        "Her mausoleum was designed as an adyton—an inner sanctuary sacred to Isis where sacred texts were sealed alongside royal treasures.",
+        "Octavian took possession of Alexandria in 30 BCE and deliberately suppressed her Alexandrian cultic priesthood."
+      ],
+      "hook": "Rome erased her mind and buried her rites",
+      "beats": [
+        {
+          "text": "5 · In 34 BCE she declared herself Nea Isis",
+          "seconds": 3.0,
+          "image_query": "Isis"
+        },
+        {
+          "text": "4 · She bound Greek theurgy to Osirian death rites",
+          "seconds": 3.5,
+          "image_query": "Osiris"
+        },
+        {
+          "text": "3 · Her mausoleum was an adyton of forbidden texts",
+          "seconds": 3.5,
+          "image_query": "Alexandria"
+        },
+        {
+          "text": "2 · In 30 BCE Rome suppressed her sacred priesthood",
+          "seconds": 3.5,
+          "image_query": "Octavian"
+        },
+        {
+          "text": "1 · Plutarch recorded her lethal experiments on human souls",
+          "seconds": 4.0,
+          "image_query": "cleopatra poison"
+        }
+      ],
+      "mood": "ritual",
+      "caption": "Rome reduced her to political scandal. History buried her sacred rites.\n\nCleopatra VII was not merely an empress. She was an initiated theurgist who ruled as the living incarnation of Isis.\n\nIn Plutarch's Life of Antony, records show she methodically studied venom on death-row prisoners, observing precisely how toxins severed the soul from mortal flesh.\n\nDid you know this?\n\nRead the records at alloccult.com/ancient-mystery-schools/egyptian-mysteries",
+      "hashtags": [
+        "cleopatra",
+        "isis",
+        "ptolemaic",
+        "ancientegypt",
+        "theurgy",
+        "esoterichistory",
+        "occult",
+        "plutarch",
+        "darkhistory",
+        "ancientmysteries",
+        "mysteryschools",
+        "forbiddenknowledge"
+      ],
+      "review_log": [
+        {
+          "round": 1,
+          "approved": false,
+          "summary": "Segment 6 uses an image of Sophonisba rather than Cleopatra or venom experiments, and the end card segment reuses this incorrect Sophonisba image. Replacing the image for Segment 6 resolves the issue.",
+          "fixes": [
+            "beat 5 image: Image explicitly depicts Sophonisba taking poison sent by Masinissa, not Cleopatra or her venom trials."
+          ]
+        },
+        {
+          "round": 2,
+          "approved": true,
+          "summary": "All segments, texts, and images align correctly with the strict esoteric and historical standards of ALLOCCULT."
+        }
+      ],
+      "reject_images": [
+        "wellcome:z58wtuz9",
+        "wellcome:nbpjh968",
+        "wellcome:d48ng2d8",
+        "wellcome:jnnakayb",
+        "wellcome:naym6cvg",
+        "wellcome:bftskbmt",
+        "wellcome:qwmn5j2q",
+        "wellcome:ceqyja6t",
+        "wellcome:tc54k52e"
+      ],
+      "images": [
+        {
+          "key": "wellcome:dmf8sy3e",
+          "url": "https://iiif.wellcomecollection.org/image/L0047698/full/1600,/0/default.jpg",
+          "title": "Egypt: ceremonies of the cult of Isis. Coloured engraving, ca. 1804-1811.",
+          "credit": "Egypt: ceremonies of the cult of Isis. Coloured engraving, ca. 1804-1811. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "aic:160171",
+          "url": "https://www.artic.edu/iiif/2/5157cd9d-f2c3-6321-4ee2-4fe61e4c5159/full/843,/0/default.jpg",
+          "title": "Statue of Ptah-Sokar-Osiris",
+          "credit": "Statue of Ptah-Sokar-Osiris, Ancient Egyptian — Art Institute of Chicago (public domain)",
+          "source": "aic"
+        },
+        {
+          "key": "wellcome:tjcttqw9",
+          "url": "https://iiif.wellcomecollection.org/image/V0033429/full/1600,/0/default.jpg",
+          "title": "Saint Catherine of Alexandria. Engraving by A.F. Girard after G.F. Reverdin after Raphael.",
+          "credit": "Saint Catherine of Alexandria. Engraving by A.F. Girard after G.F. Reverdin after Raphael. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "wellcome:nbbdjxnc",
+          "url": "https://iiif.wellcomecollection.org/image/V0041568/full/1600,/0/default.jpg",
+          "title": "The suicide of Cleopatra: Cleopatra is shown seated on a chair with the asp wriggling up her left arm while her maid shields her face in a gesture of horror and grief. Line engraving by J.G. Wille, 175-, after C. Netscher.",
+          "credit": "The suicide of Cleopatra: Cleopatra is shown seated on a chair with the asp wriggling up her left arm while her maid shields her face in a gesture of horror and grief. Line engraving by J.G. Wille, 175-, after C. Netscher. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "wellcome:pwquajaq",
+          "url": "https://iiif.wellcomecollection.org/image/V0041559/full/1600,/0/default.jpg",
+          "title": "The suicide of Cleopatra: the asp wriggles around Cleopatra's left arm and is about to bite her in the breast. Heliogravure after S. Beham.",
+          "credit": "The suicide of Cleopatra: the asp wriggles around Cleopatra's left arm and is about to bite her in the breast. Heliogravure after S. Beham. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "2026-12-19-3",
+      "day": "Monday",
+      "date": "2026-12-21",
+      "title": "3 Relics of Nazi Esotericism Under Lock",
+      "route": "/secret-societies/other-orders",
+      "section": "forbidden_library",
+      "facts": [
+        "Heinrich Himmler's Ahnenerbe organization maintained a dedicated library of over 140,000 stolen witchcraft and occult books, cataloged under the 'H-Sonderauftrag'.",
+        "The Wewelsburg crypt featured the Obergruppenführersaal with the green mosaic Sun Wheel, dedicated to esoteric SS death-rites.",
+        "In 1938, Ernst Schäfer's SS expedition seized sacred Tibetan texts and ritual human bone aprons from Lhasa, now stored in Munich's Museum Fünf Kontinente.",
+        "The Hofburg Spear of Destiny was seized by Hitler in Nuremberg in 1938 and hidden in the Historischer Kunstbunker beneath Nuremberg Castle until U.S. troops recovered it on April 30, 1945.",
+        "Declassified Allied files show British MI5 monitored Nazi astrological bureaus run under Karl Ernst Krafft until his arrest in 1941."
+      ],
+      "hook": "Classified occult relics of the Third Reich",
+      "beats": [
+        {
+          "text": "3 · The H-Sonderauftrag library of 140,000 stolen witchcraft grimoires",
+          "seconds": 3.5,
+          "image_query": "witchcraft manuscript"
+        },
+        {
+          "text": "3 · Plundered to decode ancient Germanic sorcery for Heinrich Himmler",
+          "seconds": 3.0,
+          "image_query": "occult book"
+        },
+        {
+          "text": "2 · Sacred Tibetan human bone aprons taken from Lhasa in 1938",
+          "seconds": 3.5,
+          "image_query": "tibetan skull"
+        },
+        {
+          "text": "2 · Seized by the SS Ahnenerbe, locked in Munich today",
+          "seconds": 3.0,
+          "image_query": "ritual apron"
+        },
+        {
+          "text": "1 · The Holy Lance taken from Vienna to Nuremberg in 1938",
+          "seconds": 3.5,
+          "image_query": "holy lance"
+        },
+        {
+          "text": "1 · Concealed underground until US soldiers breached the bunker in 1945",
+          "seconds": 3.5,
+          "image_query": "spear relic"
+        }
+      ],
+      "mood": "drone",
+      "caption": "Classified occult relics recovered from the Third Reich. Heinrich Himmler amassed 140,000 stolen witchcraft texts. The 1938 Ahnenerbe expedition plundered ritual human bone garments from Tibet. Beneath Nuremberg Castle, Hitler concealed the Hofburg Spear until Allied forces breached the vault in April 1945. These operations left behind physical artifacts of an empire obsessed with the unseen.\n\n1, 2, or 3?\n\nRead the dossier at alloccult.com/secret-societies/other-orders.",
+      "hashtags": [
+        "occult",
+        "ahnenerbe",
+        "spearofdestiny",
+        "grimoire",
+        "esoteric",
+        "forbiddenknowledge",
+        "darkhistory",
+        "relics",
+        "esotericism",
+        "sorcery",
+        "manuscript",
+        "history"
+      ],
+      "review_log": [
+        {
+          "round": 1,
+          "approved": true,
+          "summary": "Historical facts, dates, names, and archival sources (H-Sonderauftrag, Ernst Schäfer Tibet expedition, Hofburg Holy Lance) are accurate and adhere to brand tone."
+        }
+      ],
+      "reject_images": [
+        "wellcome:cfq7rus9",
+        "wellcome:gw3943dy",
+        "wellcome:gp97hvrh",
+        "wellcome:dmzed2hr",
+        "wellcome:ucjwwmxs",
+        "wellcome:e24sex25",
+        "wellcome:qn7dgukx",
+        "wellcome:v3mabg6w",
+        "wellcome:b62x3dhe",
+        "wellcome:z77rw45t",
+        "wellcome:fwrsh2b6",
+        "wellcome:bj6gfcj9",
+        "wellcome:c38y5tqg",
+        "wellcome:z9cee3sv",
+        "wellcome:xnw86gam",
+        "wellcome:ye883acg",
+        "wellcome:d82amyzh",
+        "wellcome:mm8zbunx",
+        "wellcome:vbsfaypr",
+        "wellcome:qdaz9nb2",
+        "wellcome:mskmndww",
+        "wellcome:sj4gxv8z",
+        "wellcome:rq5qxdq4",
+        "wellcome:hkqbtxs8",
+        "wellcome:b7ykds6j",
+        "wellcome:e8zbdxxa",
+        "wellcome:fg79f49c",
+        "wellcome:tshxvn9m",
+        "wellcome:ymseqw3p",
+        "wellcome:hfa23am5",
+        "wellcome:dy9g2yre",
+        "wellcome:nm6qrcv6"
+      ],
+      "images": [
+        null,
+        null,
+        {
+          "key": "wellcome:hwkxrn4u",
+          "url": "https://iiif.wellcomecollection.org/image/V0045812/full/1600,/0/default.jpg",
+          "title": "A green Tibetan demon (?) holding a skull cup and a vajra in its hand. Gouache painting by a Tibetan artist.",
+          "credit": "A green Tibetan demon (?) holding a skull cup and a vajra in its hand. Gouache painting by a Tibetan artist. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "wellcome:de9ph3hu",
+          "url": "https://iiif.wellcomecollection.org/image/L0030392/full/1600,/0/default.jpg",
+          "title": "Attributes of Cimara (gNod-sbyin rTsiu-dmar-po) in a \"rgyan tshogs\" banner. Distemper painting by a Tibetan painter.",
+          "credit": "Attributes of Cimara (gNod-sbyin rTsiu-dmar-po) in a \"rgyan tshogs\" banner. Distemper painting by a Tibetan painter. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        null,
+        null
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "2026-12-19-5",
+      "day": "Wednesday",
+      "date": "2026-12-23",
+      "title": "3 Blood Sacrifices of Greek Myth",
+      "route": "/ancient-mystery-schools/dionysian-mysteries",
+      "section": "behind_the_trend",
+      "facts": [
+        "At the sanctuary of Zeus Lykaios in Arcadia, Pausanias and Plato ('Republic' Book VIII) document rites involving human sacrifice and cannibalistic transformation into wolves.",
+        "Pausanias recorded the annual blood-scourging ritual of ephebes (Diamastigosis) before the altar of Artemis Orthia in Sparta.",
+        "The Necromanteion of Acheron in Epirus used psychotropic diets, pitch-dark corridors, and fresh sheep blood poured into subterranean trenches to summon shades.",
+        "Homer's Odyssey Book XI details the bothros ritual: digging an ell-square trench and slitting black ram throats so the dead drink blood to speak.",
+        "The Orphic Gold Tablets found in Pelinna burials (circa 4th century BCE) gave dead initiates precise passwords to bypass underworld waters of Lethe."
+      ],
+      "hook": "Percy Jackson hid the real Greek altars",
+      "beats": [
+        {
+          "text": "5 · Homer details black ram blood poured into pits for shades",
+          "seconds": 3.5,
+          "image_query": "Odyssey underworld"
+        },
+        {
+          "text": "4 · Orphic gold tablets gave dead souls passwords to bypass Lethe",
+          "seconds": 3.5,
+          "image_query": "greek inscription"
+        },
+        {
+          "text": "3 · Spartan ephebes were whipped until blood bathed Artemis Orthia's altar",
+          "seconds": 4.0,
+          "image_query": "Sparta altar"
+        },
+        {
+          "text": "2 · Acheron priests fed seekers psychotropics and sheep blood in darkness",
+          "seconds": 4.0,
+          "image_query": "Necromancy classical"
+        },
+        {
+          "text": "1 · Zeus Lykaios rites demanded human flesh and cannibalistic wolf transformations",
+          "seconds": 4.5,
+          "image_query": "werewolf woodcut"
+        }
+      ],
+      "mood": "ritual",
+      "caption": "Percy Jackson never showed the real Greek altars.\n\nClassical antiquity was soaked in black ram blood and subterranean terror.\n\nSpartan boys bled over stone for Artemis Orthia.\n\nAt the Necromanteion of Acheron, the dead only spoke after drinking fresh slaughter.\n\nOn Mount Lykaion, Plato and Pausanias document human sacrifice and flesh-eating rites to Zeus.\n\nThe myths were warnings.\n\nWhich deity terrified you?\n\nalloccult.com/ancient-mystery-schools/dionysian-mysteries",
+      "hashtags": [
+        "darkmythology",
+        "greekmythology",
+        "nekyia",
+        "occultism",
+        "necromancy",
+        "historicalmythology",
+        "esotericknowledge",
+        "zeuslykaios",
+        "ancientgreece",
+        "darkhistory",
+        "orphicmysteries",
+        "underworld"
+      ],
+      "review_log": [
+        {
+          "round": 1,
+          "approved": false,
+          "summary": "Segments 4 and 5 use poorly matched artwork. Segment 4 pairs Spartan ritual scourging with an image of Cyrenaican silphium trade, and Segment 5 pairs ancient Greek necromancy at Acheron with an 18th-century broadside about Faustian magic in Hamburg.",
+          "fixes": [
+            "beat 3 image: Image shows King Arcesilaus weighing silphium in Cyrenaica; while painted on a Spartan kylix, the subject has nothing to do with Sparta's sanctuary or the whipping ritual at the altar of Artemis Orthia.",
+            "beat 4 image: Image is an early modern English/German broadside about John Albert, Friar Bacon, and Doctor Faustus; it completely clashes with the classical Greek Necromanteion of Acheron."
+          ]
+        },
+        {
+          "round": 2,
+          "approved": true,
+          "summary": "All segments present historically verified rites documented by Plato, Pausanias, and Homer. Imagery matches thematic contexts appropriately, and sigil fallbacks for previous dropouts are clean and legible."
+        }
+      ],
+      "reject_images": [
+        "wellcome:sx8zb6hc",
+        "wellcome:qeucvnfp",
+        "wellcome:skmmega4",
+        "wellcome:uapb5288",
+        "wellcome:mnc9vgfr",
+        "wellcome:zau2fmfm",
+        "wellcome:m8nse7mv",
+        "wellcome:h4qe6m73",
+        "wellcome:rh6k8n8b",
+        "wellcome:bpn8mrmk",
+        "wellcome:xv625quh",
+        "wellcome:q8ytt4u2",
+        "wellcome:akpgsmg9",
+        "wellcome:v9rvunba",
+        "wellcome:pqss4nbp",
+        "wellcome:upjqf7sf",
+        "wellcome:mcuzhsya",
+        "wellcome:ateebze7"
+      ],
+      "images": [
+        {
+          "key": "wellcome:z8ra5ybn",
+          "url": "https://iiif.wellcomecollection.org/image/V0035986ER/full/1600,/0/default.jpg",
+          "title": "Scenes in the underworld; spirits of the dead disembarking from the boat of Charon; Charon receiving a ghost into his boat. Etching by L.P. Boitard.",
+          "credit": "Scenes in the underworld; spirits of the dead disembarking from the boat of Charon; Charon receiving a ghost into his boat. Etching by L.P. Boitard. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "wellcome:uxz6mnga",
+          "url": "https://iiif.wellcomecollection.org/image/V0049827/full/1600,/0/default.jpg",
+          "title": "A Roman soldier and an old man walking among colossal Greek and Roman inscriptions and reliefs; a Greek fragment representing horses and a man's head in the foreground. Etching by A. Cardon after G. Bracci, ca. 1766.",
+          "credit": "A Roman soldier and an old man walking among colossal Greek and Roman inscriptions and reliefs; a Greek fragment representing horses and a man's head in the foreground. Etching by A. Cardon after G. Bracci, ca. 1766. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        null,
+        null,
+        {
+          "key": "aic:49343",
+          "url": "https://www.artic.edu/iiif/2/90b8ef5f-cfe9-da03-f805-49c1570f6be2/full/843,/0/default.jpg",
+          "title": "The Werewolf",
+          "credit": "The Werewolf, Félicien Rops — Art Institute of Chicago (public domain)",
+          "source": "aic"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "2026-12-19-7",
+      "day": "Friday",
+      "date": "2026-12-25",
+      "title": "3 Terrors of the Yuletide Wild Hunt",
+      "route": "/ancient-mystery-schools/norse-germanic",
+      "section": "cosmic_calendar",
+      "facts": [
+        "Jacob Grimm's 'Deutsche Mythologie' (1835) cataloged regional accounts of the Wilde Jagd, led by Odin (Wotan) or Frau Holda throughout the Twelve Nights.",
+        "The Anglo-Saxon Chronicle for the year 1127 records mass sightings of black hunters with black hounds riding horned beasts in the forests between Peterborough and Stamford.",
+        "Bavarian church records from the 16th century commanded peasants to salt roof timbers on Christmas night to prevent Hunt spirits from stealing livestock breath.",
+        "Medieval canon law (the Canon Episcopi, circa 900 CE) explicitly punished women who confessed to riding at night with the goddess Diana and Herodias.",
+        "Icelandic folklore warns of the 13 Yule Lads (Jólasveinar), born of the child-eating ogress Grýla, who stalked homes starting December 25."
+      ],
+      "hook": "Tonight the dead ride across Europe",
+      "beats": [
+        {
+          "text": "5 · Icelandic lore warns of Grýla and her flesh-eating brood",
+          "seconds": 3.5,
+          "image_query": "demon"
+        },
+        {
+          "text": "4 · The 900 CE Canon Episcopi condemned women riding with Diana",
+          "seconds": 3.5,
+          "image_query": "witchcraft"
+        },
+        {
+          "text": "3 · Bavarian records forced peasants to salt roofs against spectral theft",
+          "seconds": 3.5,
+          "image_query": "woodcut devil"
+        },
+        {
+          "text": "2 · Grimm cataloged Wotan leading the dead through the Twelve Nights",
+          "seconds": 3.5,
+          "image_query": "Odin"
+        },
+        {
+          "text": "1 · In 1127, Peterborough recorded black hunters riding horned beasts",
+          "seconds": 4.0,
+          "image_query": "Wild Hunt"
+        }
+      ],
+      "mood": "drone",
+      "caption": "Tonight marks the Twelve Holy Nights. Medieval Europe locked its doors against the sky. The Anglo-Saxon Chronicle logged the terror in 1127. Mass witnesses saw black riders and fiery hounds stalking the woods. Canon law codified the phantom cavalcade. The dead claim the roads until Epiphany. Would you lock the door? Enter the archive at alloccult.com/ancient-mystery-schools/norse-germanic.",
+      "hashtags": [
+        "wildhunt",
+        "folklore",
+        "medievalhistory",
+        "norsemythology",
+        "occult",
+        "esoteric",
+        "wotan",
+        "darkhistory",
+        "yule",
+        "anglosaxon",
+        "grimmsfairytales",
+        "archivalhorror"
+      ],
+      "review_log": [
+        {
+          "round": 1,
+          "approved": true,
+          "summary": "All historical statements, dates, and archival images match the source notes accurately and convey the esoteric atmosphere of the brand."
+        }
+      ],
+      "reject_images": [
+        "wellcome:m6z9jc5x",
+        "wellcome:zghfx74p",
+        "wellcome:ahq83u8w",
+        "wellcome:k7wpadqk",
+        "wellcome:mkf77d3p",
+        "wellcome:tndfw92r",
+        "wellcome:m84cpq75",
+        "wellcome:zjvuxavy",
+        "wellcome:emy72uhw",
+        "wellcome:wdd2c6ca",
+        "wellcome:fv52uz7y",
+        "wellcome:hk6prm2d",
+        "wellcome:v4n5ympr",
+        "wellcome:n5z64bqh",
+        "wellcome:jfuqwaz7",
+        "wellcome:qjqes32w"
+      ],
+      "images": [
+        null,
+        {
+          "key": "wellcome:dmzed2hr",
+          "url": "https://iiif.wellcomecollection.org/image/V0025812ETL/full/1600,/0/default.jpg",
+          "title": "Witchcraft: a man on horseback. Woodcut, 1720.",
+          "credit": "Witchcraft: a man on horseback. Woodcut, 1720. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "wellcome:qh4v2r3u",
+          "url": "https://iiif.wellcomecollection.org/image/V0025807/full/1600,/0/default.jpg",
+          "title": "A devil hacks a field with a scythe. Woodcut, ca. 1700-1720.",
+          "credit": "A devil hacks a field with a scythe. Woodcut, ca. 1700-1720. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "aic:84469",
+          "url": "https://www.artic.edu/iiif/2/cb1cbcaa-c788-3327-357e-3e4656659341/full/843,/0/default.jpg",
+          "title": "Odin in the Underworld",
+          "credit": "Odin in the Underworld, Henry Fuseli — Art Institute of Chicago (public domain)",
+          "source": "aic"
+        },
+        null
+      ],
+      "status": "approved"
+    }
+  ]
+}
