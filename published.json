@@ -278,5 +278,12 @@
     "ref": "/grimoires-sacred-texts/classical-grimoires",
     "section": "myth_vs_history",
     "ts": 1797214225
+  },
+  {
+    "id": "17921621838511733",
+    "kind": "lore",
+    "ref": "/ceremonial-magic/goetia-demonology",
+    "section": "find_yours",
+    "ts": 1797333161
   }
 ]

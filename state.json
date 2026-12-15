@@ -1,5 +1,5 @@
 {
-  "counter": 93,
+  "counter": 94,
   "posted_products": [
     15404881543543,
     15404883411319,
@@ -95,16 +95,17 @@
     "/mystical-religion/christian-mysticism",
     "/ancient-mystery-schools/vedic-tantric",
     "/numerology-cosmic-order/gematria",
-    "/death-afterlife/necromancy"
+    "/death-afterlife/necromancy",
+    "/ceremonial-magic/goetia-demonology"
   ],
   "recent_sections": [
-    "forbidden_library",
     "Section 4",
     "find_yours",
     "myth_vs_history",
     "cosmic_calendar",
     "behind_the_trend",
     "Section 15",
-    "behind_the_trend"
+    "behind_the_trend",
+    "find_yours"
   ]
 }

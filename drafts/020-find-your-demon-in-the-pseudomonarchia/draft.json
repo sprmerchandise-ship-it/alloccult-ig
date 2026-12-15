@@ -1,6 +1,6 @@
 {
   "id": "020-find-your-demon-in-the-pseudomonarchia",
-  "status": "approved",
+  "status": "posted",
   "title": "Find Your Demon in the Pseudomonarchia",
   "route": "/ceremonial-magic/goetia-demonology",
   "section": "find_yours",
@@ -142,5 +142,7 @@
       "approved": true,
       "summary": "All slides and caption accurately reflect historical grimoire data from Weyer's 1577 Pseudomonarchia Daemonum, maintaining strict tone and historical precision."
     }
-  ]
+  ],
+  "media_id": "17921621838511733",
+  "posted_at": 1797333161
 }
