@@ -5,10 +5,21 @@
     "ref": "/witchcraft-folk-magic/traditional-witchcraft",
     "section": "myth_vs_history",
     "ts": 1795744762,
-    "reach": 1115,
+    "reach": 1117,
     "saved": 33,
     "total_interactions": 125,
-    "score": 1530
+    "score": 1532
+  },
+  {
+    "id": "18002293137019905",
+    "kind": "reel",
+    "ref": "/grimoires-sacred-texts/classical-grimoires",
+    "section": "myth_vs_history",
+    "ts": 1797214225,
+    "reach": 323,
+    "saved": 3,
+    "total_interactions": 25,
+    "score": 388
   },
   {
     "id": "18137726506785605",
@@ -16,10 +27,10 @@
     "ref": "/grimoires-sacred-texts/classical-grimoires",
     "section": "forbidden_library",
     "ts": 1796603948,
-    "reach": 132,
+    "reach": 136,
     "saved": 7,
     "total_interactions": 9,
-    "score": 185
+    "score": 189
   },
   {
     "id": "18073099817789926",
@@ -60,10 +71,10 @@
     "ref": "/ancient-mystery-schools/norse-germanic",
     "section": "cosmic_calendar",
     "ts": 1796433737,
-    "reach": 137,
+    "reach": 138,
     "saved": 0,
     "total_interactions": 5,
-    "score": 147
+    "score": 148
   },
   {
     "id": "18047807624822296",
@@ -82,10 +93,10 @@
     "ref": "/witchcraft-folk-magic/folk-magic-traditions",
     "section": "cosmic_calendar",
     "ts": 1796412316,
-    "reach": 124,
+    "reach": 125,
     "saved": 0,
-    "total_interactions": 8,
-    "score": 140
+    "total_interactions": 9,
+    "score": 143
   },
   {
     "id": "18227191342327997",
@@ -132,6 +143,17 @@
     "score": 105
   },
   {
+    "id": "18183497812449754",
+    "kind": "reel",
+    "ref": "/hermeticism-alchemy/alchemy",
+    "section": "forbidden_library",
+    "ts": 1796960864,
+    "reach": 78,
+    "saved": 2,
+    "total_interactions": 3,
+    "score": 94
+  },
+  {
     "id": "18095987987128114",
     "kind": "reel",
     "ref": "/ceremonial-magic/goetia-demonology",
@@ -141,6 +163,17 @@
     "saved": 0,
     "total_interactions": 0,
     "score": 81
+  },
+  {
+    "id": "18138391738743240",
+    "kind": "reel",
+    "ref": "/witchcraft-folk-magic/folk-magic-traditions",
+    "section": "cosmic_calendar",
+    "ts": 1797046878,
+    "reach": 37,
+    "saved": 0,
+    "total_interactions": 1,
+    "score": 39
   },
   {
     "id": "17970030716962853",
@@ -231,6 +264,28 @@
     "score": 3
   },
   {
+    "id": "18135381151772310",
+    "kind": "lore",
+    "ref": "/numerology-cosmic-order/gematria",
+    "section": "Section 15",
+    "ts": 1796877421,
+    "reach": 1,
+    "saved": 0,
+    "total_interactions": 1,
+    "score": 3
+  },
+  {
+    "id": "17947213566096994",
+    "kind": "lore",
+    "ref": "/ancient-mystery-schools/vedic-tantric",
+    "section": "behind_the_trend",
+    "ts": 1796700228,
+    "reach": 2,
+    "saved": 0,
+    "total_interactions": 0,
+    "score": 2
+  },
+  {
     "id": "18081868622679930",
     "kind": "lore",
     "ref": "/mystical-religion/buddhist-esotericism",
@@ -297,6 +352,17 @@
     "score": 1
   },
   {
+    "id": "17979733565940409",
+    "kind": "reel",
+    "ref": "/hidden-history/suppressed-history",
+    "section": "myth_vs_history",
+    "ts": 1796777925,
+    "reach": 1,
+    "saved": 0,
+    "total_interactions": 0,
+    "score": 1
+  },
+  {
     "id": "17949764391054873",
     "kind": "lore",
     "ref": "/death-afterlife/death-cults-psychopomps",
@@ -346,6 +412,17 @@
     "ref": "/hidden-history/suppressed-history",
     "section": "myth_vs_history",
     "ts": 1796314635,
+    "reach": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "score": 0
+  },
+  {
+    "id": "18116739352887859",
+    "kind": "lore",
+    "ref": "/death-afterlife/necromancy",
+    "section": "behind_the_trend",
+    "ts": 1797139613,
     "reach": 0,
     "saved": 0,
     "total_interactions": 0,
