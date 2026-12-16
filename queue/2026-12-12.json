@@ -385,12 +385,40 @@
         "wellcome:rwcfxxyh",
         "wellcome:ztrja3b6",
         "wellcome:qjqbhkzf",
-        "wellcome:qzpgceej"
+        "wellcome:qzpgceej",
+        "wellcome:qn7dgukx",
+        "wellcome:v3mabg6w",
+        "wellcome:wmgts5qa",
+        "wellcome:bj78wxpf",
+        "wellcome:a843bw77",
+        "wellcome:cyxv2wse",
+        "wellcome:btnh4pgs",
+        "wellcome:cqdjfqeq",
+        "wellcome:tpcwz5xx",
+        "wellcome:cfrxywqf",
+        "wellcome:kh259txx",
+        "wellcome:jeek2d8j",
+        "wellcome:p3b4n5du",
+        "wellcome:a2z7udx4",
+        "wellcome:cbvjzam4",
+        "wellcome:aaazvza2"
       ],
       "images": [
         null,
-        null,
-        null,
+        {
+          "key": "wellcome:qw4fy8rb",
+          "url": "https://iiif.wellcomecollection.org/image/V0050333/full/1600,/0/default.jpg",
+          "title": "W.E. Gladstone as Dr. Faustus making a pact with Mephistopheles in order to satisfy his political ambitions. Lithograph by J.M Rogier, 12 December 1885.",
+          "credit": "W.E. Gladstone as Dr. Faustus making a pact with Mephistopheles in order to satisfy his political ambitions. Lithograph by J.M Rogier, 12 December 1885. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "wellcome:d49mt9j4",
+          "url": "https://iiif.wellcomecollection.org/image/V0016608/full/1600,/0/default.jpg",
+          "title": "François Oudot, Viscount of Auxonne, healing and exorcising people in a village square. Etching, 1760, after F. Devosge.",
+          "credit": "François Oudot, Viscount of Auxonne, healing and exorcising people in a village square. Etching, 1760, after F. Devosge. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
         {
           "key": "wellcome:fwp8wy9g",
           "url": "https://iiif.wellcomecollection.org/image/B2864444X.JP2/full/1600,/0/default.jpg",
