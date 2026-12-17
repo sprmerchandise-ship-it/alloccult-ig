@@ -1,6 +1,6 @@
 {
   "id": "021-the-forbidden-library-no-3-the-copiale-c",
-  "status": "approved",
+  "status": "posted",
   "title": "The Forbidden Library No. 3: The Copiale Cipher",
   "route": "/secret-societies/other-orders",
   "section": "forbidden_library",
@@ -139,5 +139,7 @@
       "approved": true,
       "summary": "The carousel accurately details the history and decryption of the Copiale Cipher and the High Enlightened Oculist Order of Wolfenbüttel with historically aligned imagery and copy."
     }
-  ]
+  ],
+  "media_id": "18082940147769234",
+  "posted_at": 1797472966
 }

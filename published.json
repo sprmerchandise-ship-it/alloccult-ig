@@ -292,5 +292,12 @@
     "ref": "/ceremonial-magic/goetia-demonology",
     "section": "myth_vs_history",
     "ts": 1797396792
+  },
+  {
+    "id": "18082940147769234",
+    "kind": "lore",
+    "ref": "/secret-societies/other-orders",
+    "section": "forbidden_library",
+    "ts": 1797472966
   }
 ]
