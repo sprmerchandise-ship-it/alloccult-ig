@@ -1,0 +1,143 @@
+{
+  "id": "021-the-forbidden-library-no-3-the-copiale-c",
+  "status": "approved",
+  "title": "The Forbidden Library No. 3: The Copiale Cipher",
+  "route": "/secret-societies/other-orders",
+  "section": "forbidden_library",
+  "plan_id": "2026-12-12-6",
+  "date": "2026-12-17",
+  "series": "The Forbidden Library · No. 3",
+  "question": "Which cipher remains unread?",
+  "facts": [
+    "The Copiale Cipher is an encrypted manuscript dating between 1760 and 1780 held in the Berlin State Library.",
+    "The volume contains 75,000 characters across 105 pages, bound in gold and green brocade paper.",
+    "The text remained unbroken until 2011 when computer scientists decoded it using translation algorithms.",
+    "The manuscript reveals the inner rites of the 'High Enlightened Oculist Order' of Wolfenbüttel.",
+    "Initiation ceremonies required candidates to pluck an eyebrow hair and undergo mock ophthalmic surgery.",
+    "The final section outlines subversive political plots hidden beneath conventional esoteric ritual robes."
+  ],
+  "slides": [
+    {
+      "text": "105 pages of cipher hid an eye-surgery cult.",
+      "image_query": "cipher manuscript",
+      "reject": [],
+      "image": {
+        "key": "wellcome:m3qpp3tr",
+        "url": "https://iiif.wellcomecollection.org/image/V0025516/full/1600,/0/default.jpg",
+        "title": "A comparison chart of various ciphers for encoding messages. Engraving by Suffield, 1807.",
+        "credit": "A comparison chart of various ciphers for encoding messages. Engraving by Suffield, 1807. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "Cryptology · 75,000 Signs",
+      "text": "Seventy-five thousand characters fill the codex. Greek letters, Latin characters, and unmapped esoteric glyphs woven into an impenetrable wall of text.",
+      "image_query": "occult symbols",
+      "reject": [],
+      "image": {
+        "key": "wellcome:g6nfqyar",
+        "url": "https://iiif.wellcomecollection.org/image/V0025818EL/full/1600,/0/default.jpg",
+        "title": "Two circular charts showing the configuration of the stars with the Hebrew alphabet. Engraving.",
+        "credit": "Two circular charts showing the configuration of the stars with the Hebrew alphabet. Engraving. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "The Lore · Blind Eyes",
+      "text": "Local whispers claimed the book held alchemical sight rituals. Outsiders believed reading its pages would inflict immediate, permanent blindness upon the uninitiated.",
+      "image_query": "eye drawing",
+      "reject": [],
+      "image": {
+        "key": "wellcome:suzvdg47",
+        "url": "https://iiif.wellcomecollection.org/image/V0009238/full/1600,/0/default.jpg",
+        "title": "An ecstatic eye. Drawing, c. 1794.",
+        "credit": "An ecstatic eye. Drawing, c. 1794. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "California · 2011",
+      "text": "In 2011, computer scientists cracked the code. The Roman characters were deliberate misdirection; the abstract symbols carried the actual encrypted German text.",
+      "image_query": "cryptography text",
+      "reject": [],
+      "image": {
+        "key": "wellcome:jbdxhbbj",
+        "url": "https://iiif.wellcomecollection.org/image/L0040198/full/1600,/0/default.jpg",
+        "title": "Page of text from...",
+        "credit": "Page of text from... — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "The Oculists · Revealed",
+      "text": "The decoded words unmasked the 'High Enlightened Oculist Order'—a covert fraternity of real eye doctors preserving forbidden rites under surgical cover.",
+      "image_query": "eye surgery",
+      "reject": [],
+      "image": {
+        "key": "wellcome:h4bcevht",
+        "url": "https://iiif.wellcomecollection.org/image/L0023709/full/1600,/0/default.jpg",
+        "title": "A surgeon performing an operation for cataract. Engraving by Queiroz, 1793, after Silva.",
+        "credit": "A surgeon performing an operation for cataract. Engraving by Queiroz, 1793, after Silva. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "The Rite · The Extraction",
+      "text": "Initiation demanded physical obedience. A novice was seated in darkness, ordered to pluck an eyebrow hair, and subjected to mock eye surgery.",
+      "image_query": "surgical instruments",
+      "reject": [],
+      "image": {
+        "key": "wellcome:bpqvw4nm",
+        "url": "https://iiif.wellcomecollection.org/image/V0016461/full/1600,/0/default.jpg",
+        "title": "Eight ancient Roman surgical instruments. Watercolour, 1850/1910.",
+        "credit": "Eight ancient Roman surgical instruments. Watercolour, 1850/1910. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "The Core · Subversion",
+      "text": "Beneath the surgical theater lay sedition. The final decrypted pages revealed a shadow political cell plotting against the absolute rule of European monarchies.",
+      "image_query": "secret meeting",
+      "reject": [],
+      "image": {
+        "key": "wellcome:xcjv9cyr",
+        "url": "https://iiif.wellcomecollection.org/image/V0048283/full/1600,/0/default.jpg",
+        "title": "Meeting of the Freemason's lodge in which the members perform elaborate secret rituals. Etching by C. Ewart after S. Watson.",
+        "credit": "Meeting of the Freemason's lodge in which the members perform elaborate secret rituals. Etching by C. Ewart after S. Watson. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    }
+  ],
+  "caption": "One hundred and five pages of cipher concealed an eye-surgery cult.\n\nFor nearly two hundred and fifty years, the Copiale Cipher kept its silence inside the Berlin State Library. Bound in green brocade, its 75,000 characters defied cryptographers until machine translation broke the wall in 2011.\n\nThe unmasked text revealed the High Enlightened Oculist Order of Wolfenbüttel.\n\nCandidates were subjected to symbolic operations. An eyebrow hair was plucked from the flesh. A pair of tweezers hovered over the retina to cure spiritual blindness.\n\nYet the surgery was merely an occult disguise. Deeper in the manuscript lay an insurgent manifesto aimed directly at sovereign thrones.\n\nWhich cipher remains unread?\n\nSave this for later.\n\nMore in the Forbidden Library: alloccult.com/secret-societies/other-orders",
+  "hashtags": [
+    "copialecipher",
+    "secretsocieties",
+    "cryptography",
+    "occultmanuscript",
+    "rarebooks",
+    "occultism",
+    "historicalmysteries",
+    "esoterica",
+    "cipher",
+    "archivalresearch",
+    "oculistorder",
+    "forbiddenknowledge"
+  ],
+  "slide_files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg"
+  ],
+  "review_log": [
+    {
+      "round": 1,
+      "approved": true,
+      "summary": "The carousel accurately details the history and decryption of the Copiale Cipher and the High Enlightened Oculist Order of Wolfenbüttel with historically aligned imagery and copy."
+    }
+  ]
+}
