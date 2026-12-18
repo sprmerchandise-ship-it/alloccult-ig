@@ -551,7 +551,15 @@
         "wellcome:ecupbxkr",
         "wellcome:jvzq42bh",
         "wellcome:te758zpj",
-        "wellcome:p6d46g3k"
+        "wellcome:p6d46g3k",
+        "wellcome:urhvn3b6",
+        "wellcome:bav4ju8u",
+        "wellcome:f8agybx7",
+        "wellcome:d67qbs6g",
+        "wellcome:gmbd79ux",
+        "wellcome:gy74awtk",
+        "wellcome:mbyhwk2f",
+        "wellcome:mz9prwq6"
       ],
       "images": [
         {
@@ -569,7 +577,13 @@
           "credit": "The Fall of the Giants, Salvator Rosa — Art Institute of Chicago (public domain)",
           "source": "aic"
         },
-        null,
+        {
+          "key": "wellcome:tmkxmsp8",
+          "url": "https://iiif.wellcomecollection.org/image/V0031351/full/1600,/0/default.jpg",
+          "title": "Wellcome Historical Medical Museum, Wigmore Street, London: figurines in the Hall of Primitive Medicine. Photograph, 1913 (?).",
+          "credit": "Wellcome Historical Medical Museum, Wigmore Street, London: figurines in the Hall of Primitive Medicine. Photograph, 1913 (?). — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
         {
           "key": "wellcome:t9rh87dy",
           "url": "https://iiif.wellcomecollection.org/image/V0047547/full/1600,/0/default.jpg",
