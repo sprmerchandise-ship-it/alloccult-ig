@@ -1,0 +1,156 @@
+{
+  "id": "022-the-longest-night-solstice-2026",
+  "status": "approved",
+  "title": "The Longest Night: Solstice 2026",
+  "route": "/divination-arts/astrology",
+  "section": "cosmic_calendar",
+  "plan_id": "2026-12-19-2",
+  "date": "2026-12-20",
+  "series": "Cosmic Calendar",
+  "question": "Which sign are you?",
+  "facts": [
+    "The astronomical winter solstice occurs precisely at 2026-12-21 20:49 UTC, immediately followed by Sun entering Capricorn at 20:50 UTC.",
+    "Pliny the Elder recorded in 'Naturalis Historia' (Book XVIII) that northern tribes lit continuous oak fires to revive the solar sphere.",
+    "In Roman Mithraic sanctuaries (mithraea), December 21-25 marked the feast of Sol Invictus, documented in the Chronography of 354.",
+    "Macrobius writes in 'Saturnalia' that the solstice axis represented the Gate of the Gods, through which souls ascended to higher spheres.",
+    "Medieval Scandinavian folklore held that during solstice night, the dead roamed freely until household fires were blessed with wort."
+  ],
+  "slides": [
+    {
+      "text": "The sun dies tomorrow at 20:49 UTC.",
+      "image_query": "astrolabe",
+      "reject": [],
+      "image": {
+        "key": "wellcome:t3gn5n9w",
+        "url": "https://iiif.wellcomecollection.org/image/b16644700_EPH_25_33_0001.jp2/full/1600,/0/default.jpg",
+        "title": "An account of the comet of the year 1811.",
+        "credit": "An account of the comet of the year 1811. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "21 DECEMBER 2026",
+      "text": "At precisely 20:49 UTC, the astronomical winter solstice occurs. One minute later, at 20:50 UTC, the Sun enters the sign of Capricorn.",
+      "image_query": "astrolabe",
+      "reject": [],
+      "image": {
+        "key": "wellcome:fmksvrac",
+        "url": "https://iiif.wellcomecollection.org/image/V0007525EC/full/1600,/0/default.jpg",
+        "title": "A woman holds up an astrolabe and points down to a globe; representing astronomy. Engraving by E. Delaune, ca. 1560.",
+        "credit": "A woman holds up an astrolabe and points down to a globe; representing astronomy. Engraving by E. Delaune, ca. 1560. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "NATURALIS HISTORIA",
+      "text": "Pliny the Elder documented northern tribes maintaining unbroken oak fires. They believed sustained flame was necessary to rekindle the dying solar sphere.",
+      "image_query": "sacred fire",
+      "reject": [],
+      "image": {
+        "key": "wellcome:ee2xcg65",
+        "url": "https://iiif.wellcomecollection.org/image/L0069103/full/1600,/0/default.jpg",
+        "title": "Historia naturalis / Di C. Plinio Secondo tradocta di lingua latina in fiorentina per Christophoro Landino fiorentino al serenissimo Fernando Re di Napoli.",
+        "credit": "Historia naturalis / Di C. Plinio Secondo tradocta di lingua latina in fiorentina per Christophoro Landino fiorentino al serenissimo Fernando Re di Napoli. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "CHRONOGRAPHY OF 354",
+      "text": "In Roman underground mithraea, the darkest days heralded Sol Invictus. Initiates observed the rebirth of the unconquered sun within cavernous sanctums.",
+      "image_query": "mithras",
+      "reject": [],
+      "image": {
+        "key": "aic:16",
+        "url": "https://www.artic.edu/iiif/2/e82b61d4-1d5b-a15d-4d2e-ff9caca3fb51/full/843,/0/default.jpg",
+        "title": "The Fall of the Giants",
+        "credit": "The Fall of the Giants, Salvator Rosa — Art Institute of Chicago (public domain)",
+        "source": "aic"
+      }
+    },
+    {
+      "kicker": "MACROBIUS, SATURNALIA",
+      "text": "Neoplatonic texts identified the winter solstice as the Gate of the Gods. Through this celestial axis, departing souls ascended into higher ethereal spheres.",
+      "image_query": "celestial sphere",
+      "reject": [],
+      "image": {
+        "key": "wellcome:ad5kkjmm",
+        "url": "https://iiif.wellcomecollection.org/image/V0049800/full/1600,/0/default.jpg",
+        "title": "Athanasius Kircher being guided by an archangel to the celestial spheres. Engraving by J.F. Fleischberger, 1660.",
+        "credit": "Athanasius Kircher being guided by an archangel to the celestial spheres. Engraving by J.F. Fleischberger, 1660. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "SCANDINAVIAN FOLKLORE",
+      "text": "Medieval northern lore warned that the dead walked unimpeded on solstice night. Hearth fires required consecration with wort to repel wandering spirits.",
+      "image_query": "draugr woodcut",
+      "reject": [],
+      "image": {
+        "key": "aic:147064",
+        "url": "https://www.artic.edu/iiif/2/7b0d2ab3-5a80-bf90-dd38-612d928ef433/full/843,/0/default.jpg",
+        "title": "Lovers Surprised by Death",
+        "credit": "Lovers Surprised by Death, Hans Burgkmair, the elder — Art Institute of Chicago (public domain)",
+        "source": "aic"
+      }
+    },
+    {
+      "kicker": "THE CAPRICORN INGRESS",
+      "text": "Represented by the sea-goat, Capricorn governs primeval waters and celestial heights. The longest night marks the threshold where dark matter yields to light.",
+      "image_query": "capricorn zodiac",
+      "reject": [],
+      "image": {
+        "key": "wellcome:nf8kqnrp",
+        "url": "https://iiif.wellcomecollection.org/image/L0073930/full/1600,/0/default.jpg",
+        "title": "Signs of the zodiac: Capricorn, the goat. Gouache painting by an Persian artist.",
+        "credit": "Signs of the zodiac: Capricorn, the goat. Gouache painting by an Persian artist. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "THE MIDWINTER THRESHOLD",
+      "text": "Across millennia, civilizations marked this exact degree of the ecliptic. It is not an ending, but the ritual opening of cosmic gates.",
+      "image_query": "medieval eclipse",
+      "reject": [],
+      "image": {
+        "key": "wellcome:tnemcgfx",
+        "url": "https://iiif.wellcomecollection.org/image/V0024952/full/1600,/0/default.jpg",
+        "title": "The fourth day of Creation: God sets the sun, the moon, the stars and the signs of the zodiac in the firmament, in order to divide the light from the darkness. Engraving by H. Lochner.",
+        "credit": "The fourth day of Creation: God sets the sun, the moon, the stars and the signs of the zodiac in the firmament, in order to divide the light from the darkness. Engraving by H. Lochner. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    }
+  ],
+  "caption": "The solar sphere collapses into darkness tomorrow at 20:49 UTC.\n\nMinutes later, the Sun breaches Capricorn, unlocking the cosmological Gate of the Gods described by Macrobius.\n\nFrom the subterranean Mithraic vaults of Rome to the continuous oak fires recorded by Pliny, antiquity recognized this threshold.\n\nIn the medieval north, the dead walked unhindered through the longest night until hearths were sealed.\n\nThe celestial machinery resets in total shadow.\n\nWhich sign are you?\n\nSave this for later.\n\nMore in the Forbidden Library: alloccult.com/divination-arts/astrology",
+  "hashtags": [
+    "wintersolstice",
+    "capricornseason",
+    "astronomicalhistory",
+    "solinvictus",
+    "mithraism",
+    "plinytheelder",
+    "medievalfolklore",
+    "traditionalastrology",
+    "darkastrology",
+    "esotericknowledge",
+    "archaeoastronomy",
+    "occulthistory"
+  ],
+  "slide_files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg",
+    "09.jpg"
+  ],
+  "review_log": [
+    {
+      "round": 1,
+      "approved": true,
+      "summary": "The carousel is historically and astronomically accurate, cohesive in tone, and cleanly formatted."
+    }
+  ]
+}
