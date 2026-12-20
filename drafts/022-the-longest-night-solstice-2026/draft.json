@@ -1,6 +1,6 @@
 {
   "id": "022-the-longest-night-solstice-2026",
-  "status": "approved",
+  "status": "posted",
   "title": "The Longest Night: Solstice 2026",
   "route": "/divination-arts/astrology",
   "section": "cosmic_calendar",
@@ -152,5 +152,7 @@
       "approved": true,
       "summary": "The carousel is historically and astronomically accurate, cohesive in tone, and cleanly formatted."
     }
-  ]
+  ],
+  "media_id": "17961910686322400",
+  "posted_at": 1797789734
 }
