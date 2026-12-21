@@ -1,0 +1,165 @@
+{
+  "week": "2026-12-26",
+  "made": "2026-12-21",
+  "theme": "Liminal Thresholds: Relics, Ciphers, and Year-End Rites",
+  "trending": [
+    {
+      "title": "Ramayana (2026 film)",
+      "angle": "The narrative draws directly from the ancient Sanskrit epic detailing the avatar of Vishnu and the cosmic war against demonic forces."
+    },
+    {
+      "title": "Cleopatra",
+      "angle": "The last active ruler of the Ptolemaic Kingdom was deeply intertwined with Hellenistic mystery cults and Egyptian magic."
+    },
+    {
+      "title": "Santa Claus",
+      "angle": "The figure descends from ancient Germanic winter folklore, conflated with the Christian St Nicholas of Myra and shamanic traditions."
+    }
+  ],
+  "items": [
+    {
+      "day": "Saturday",
+      "format": "reel",
+      "pillar": "myth_vs_history",
+      "title": "3 Real Historical Vampires Buried With Iron",
+      "hook": "Archaeologists keep unearthing corpses pinned with iron.",
+      "angle": "A high-retention countdown dissecting verified deviant burials in Eastern Europe, contrasting modern vampire fiction with forensic archaeological records.",
+      "why_now": "Capitalizes on proven engagement trends around vampirology and deviant archaeology following dark folklore winter spikes.",
+      "facts": [
+        "In 2013, Polish archaeologists in Gliwice uncovered 17th-century skeletons buried with severed heads placed between their legs.",
+        "The 2009 Venetian plague pit burial of Lazzaretto Nuovo revealed a 16th-century female skull deliberately wedged with a brick to starve a nachzehrer.",
+        "Drawsko cemetery excavations in Poland cataloged multiple adult burials fitted with iron sickles curved directly over their throats to prevent rising.",
+        "The 1746 treatise Dissertatio de Masticatione Mortuorum by Michael Ranft documented theological explanations for post-mortem shroud chewing.",
+        "In 1725, Imperial Provisor Frombald submitted the first official Austrian state autopsy report documenting suspected vampire Peter Plogojowitz in Kisilova."
+      ],
+      "related_route": "/death-afterlife/vampirology",
+      "question": "Which burial method disturbs you most: 1, 2, or 3?",
+      "id": "2026-12-26-1",
+      "date": "2026-12-26"
+    },
+    {
+      "day": "Sunday",
+      "format": "carousel",
+      "pillar": "behind_the_trend",
+      "title": "The Necromancy of the Ptolemies: Cleopatra's Grave Rites",
+      "hook": "Cleopatra was buried inside an active necropolis.",
+      "angle": "Explores the real Graeco-Egyptian magical practices and dynastic mortuary rites documented during Cleopatra VII's final reign, connecting to current trending curiosity.",
+      "why_now": "Cleopatra is currently trending as a top historical article on Wikipedia.",
+      "facts": [
+        "Plutarch documents in Life of Antony that Cleopatra built her two-story tomb beside the Temple of Isis in Alexandria.",
+        "Greek Magical Papyrus PGM IV.1390-1495 details the binding rites calling upon Osirian spirits, contemporary with late Ptolemaic theurgy.",
+        "Octavian allowed Cleopatra royal funerary honors alongside Mark Antony in 30 BCE, sealed with the embalming traditions of Anubis.",
+        "The Greek Magical Papyri (PGM) confirm the syncretism of Greek defixiones with Demotic funerary incantations in late Ptolemaic Egypt.",
+        "Strabo recorded the royal crypt complex, the Soma, which housed Macedonian sovereigns and anchored imperial ancestor veneration.",
+        "Her court astrologer Serapion cast astrological military charts using Hellenistic decanic divisions rooted in Egyptian astral priesthoods."
+      ],
+      "related_route": "/ancient-mystery-schools/egyptian-mysteries",
+      "question": "Did Octavian conceal her tomb location? Yes or no.",
+      "id": "2026-12-26-2",
+      "date": "2026-12-27"
+    },
+    {
+      "day": "Monday",
+      "format": "reel",
+      "pillar": "myth_vs_history",
+      "title": "3 Royal Grimoire Demons and Their Seals",
+      "hook": "King Solomon supposedly bound 72 spirits in brass.",
+      "angle": "A fast countdown breaking down three specific Goetic demons from early modern grimoires, comparing legendary claims to manuscript sources.",
+      "why_now": "Demonology and Goetia countdown reels are historically top-performing formats for account growth.",
+      "facts": [
+        "British Library Harley MS 6483 contains the 1712 copy of The Lesser Key of Solomon outlining the Goetia.",
+        "Demon King Bael appears as the first spirit in Johann Weyer's 1577 Pseudomonarchia Daemonum, commanding 66 legions of spirits.",
+        "Duke Astaroth is depicted in grimoire tradition riding an infernal beast, directly derived from the Phoenician goddess Astarte.",
+        "The seal of King Paimon requires specific planetary suffumigations according to Reginald Scot's 1584 The Discoverie of Witchcraft.",
+        "The 17th-century Sloane MS 3825 establishes the exact geometrical brass vessel sigils necessary to constrain Goetic entities."
+      ],
+      "related_route": "/ceremonial-magic/goetia-demonology",
+      "question": "Which entity's seal is most complex: 1, 2, or 3?",
+      "id": "2026-12-26-3",
+      "date": "2026-12-28"
+    },
+    {
+      "day": "Tuesday",
+      "format": "carousel",
+      "pillar": "forbidden_library",
+      "title": "The Forbidden Library No. 4: John Dee's Obsidian Mirror",
+      "hook": "The British Museum guards an Aztec spirit glass.",
+      "angle": "Provenance walkthrough of Elizabethan occultist John Dee's obsidian scrying mirror, tracing its trajectory from Mesoamerican ritual directly into court necromancy.",
+      "why_now": "Satisfies the carousels requirement for the designated forbidden_library series installment.",
+      "facts": [
+        "The artifact is held by the British Museum in London under department accession number PE 1966,1001.1.",
+        "Scientific analysis conducted by Stuart Campbell in 2021 proved the mirror is made of obsidian quarried in Pachuca, Mexico.",
+        "The mirror was originally an Aztec religious tool associated with Tezcatlipoca, the Mexica god of ancestral mirrors and nocturnal skies.",
+        "John Dee operated the mirror in Mortlake alongside scryer Edward Kelley between 1582 and 1589 to produce Enochian ciphers.",
+        "Horace Walpole acquired the mirror in the 18th century, housing it at Strawberry Hill inside a dedicated leather travel case.",
+        "Dee recorded in his spiritual diaries that spirits materialized inside the glass as floating luminous hieroglyphs."
+      ],
+      "related_route": "/divination-arts/scrying",
+      "question": "Would you look into this obsidian mirror? Yes or no.",
+      "id": "2026-12-26-4",
+      "date": "2026-12-29",
+      "series_no": 4
+    },
+    {
+      "day": "Wednesday",
+      "format": "reel",
+      "pillar": "myth_vs_history",
+      "title": "3 Words Whose Gematria Equal the Number 666",
+      "hook": "The Number of the Beast is a riddle.",
+      "angle": "A fast-paced breakdown of ancient Hebrew and Greek gematria calculations proving the historically documented targets of apocalyptic numerical codes.",
+      "why_now": "Gematria countdown reels are explicitly cited as our highest-converting discovery content.",
+      "facts": [
+        "In Hebrew gematria, 'Neron Qesar' (NRWN QSR) totals 50 + 200 + 6 + 50 + 100 + 60 + 200, which equals precisely 666.",
+        "Papyrus 115, an early Greek manuscript of Revelation found at Oxyrhynchus, records the Beast's number not as 666, but 616.",
+        "In Latin transliteration, calculating 'Nero Caesar' into Hebrew drop-down values strips the final nun (50), totaling exactly 616.",
+        "Irenaeus of Lyons analyzed alternative gematria solutions in 180 CE in Against Heresies Book V, proposing 'Lateinos' (30+1+300+5+10+50+70+200 = 666).",
+        "The Sibylline Oracles extensively utilize Greek isopsephy to conceal imperial names behind numerical values."
+      ],
+      "related_route": "/numerology-cosmic-order/gematria",
+      "question": "Which reading do you accept: 666 or 616?",
+      "id": "2026-12-26-5",
+      "date": "2026-12-30"
+    },
+    {
+      "day": "Thursday",
+      "format": "carousel",
+      "pillar": "cosmic_calendar",
+      "title": "Omens of Hogmanay: The Threshold of 1600",
+      "hook": "Midnight on Hogmanay decides your entire year.",
+      "angle": "Examines the severe folklore and divination practices surrounding Hogmanay and New Year's Eve, timed exactly to the calendar transition.",
+      "why_now": "Matches the CALENDAR event for 2026-12-31 (Hogmanay / New Year's Eve: first-footing; omens for the year).",
+      "facts": [
+        "In 1600, Scotland formally decreed January 1 as the first day of the year under King James VI, decades before England followed.",
+        "Scottish folk custom required the 'First-Foot' crossing the threshold after midnight to be a dark-haired male carrying bread, salt, and coal.",
+        "A fair-haired or red-haired first-footer was considered an omen of fatal misfortune, historically tied to dread of Norse raiding parties.",
+        "Robert Burns documented Hogmanay house-blessings where juniper branches were burned to fumigate sickness and maleficent spirits.",
+        "Traditional household fires were never allowed to expire on December 31, as an extinguished hearth signaled death before the next winter.",
+        "Folklorist F. Marian McNeill recorded that taking ashes or waste out of the house on Old Year's Night symbolically cast out household fortune."
+      ],
+      "related_route": "/witchcraft-folk-magic/folk-magic-traditions",
+      "question": "Who will be your first-foot tonight: dark or fair?",
+      "id": "2026-12-26-6",
+      "date": "2026-12-31"
+    },
+    {
+      "day": "Friday",
+      "format": "reel",
+      "pillar": "myth_vs_history",
+      "title": "3 Ancient Manuscripts Burned for Heresy",
+      "hook": "These occult books were hunted down and burned.",
+      "angle": "Rapid countdown revealing historical manuscripts destroyed by inquisitorial and imperial decree, citing primary historical mandates.",
+      "why_now": "High-share, forbidden-knowledge hook designed to pull peak reach during holiday mobile browsing on New Year's Day.",
+      "facts": [
+        "In 447 CE, Pope Leo I commanded the public incineration of all confiscated Priscillianist apocryphal manuscripts across Rome.",
+        "Emperor Augustus ordered more than 2,000 prophetic and astrological Greek and Latin scrolls burned in 12 BCE, preserving only the Sibylline Books.",
+        "The Picatrix (Ghayat al-Hakim) was banned and burned across Christian kingdoms following condemnations of its astral talisman rites.",
+        "In 1559, Pope Paul IV promulgated the first Roman Index Librorum Prohibitorum, mandating the destruction of Renaissance alchemical texts.",
+        "The Malleus Maleficarum (1486) urged the immediate seizure and immolation of written domestic binding spells and herbal charms."
+      ],
+      "related_route": "/grimoires-sacred-texts/classical-grimoires",
+      "question": "Which lost text would you save: 1, 2, or 3?",
+      "id": "2026-12-26-7",
+      "date": "2027-01-01"
+    }
+  ]
+}

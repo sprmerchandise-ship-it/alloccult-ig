@@ -1,0 +1,462 @@
+{
+  "week": "2026-12-26",
+  "plan": "plan/2026-12-26.json",
+  "reels": [
+    {
+      "id": "2026-12-26-1",
+      "day": "Saturday",
+      "date": "2026-12-26",
+      "title": "3 Real Historical Vampires Buried With Iron",
+      "route": "/death-afterlife/vampirology",
+      "section": "myth_vs_history",
+      "facts": [
+        "In 2013, Polish archaeologists in Gliwice uncovered 17th-century skeletons buried with severed heads placed between their legs.",
+        "The 2009 Venetian plague pit burial of Lazzaretto Nuovo revealed a 16th-century female skull deliberately wedged with a brick to starve a nachzehrer.",
+        "Drawsko cemetery excavations in Poland cataloged multiple adult burials fitted with iron sickles curved directly over their throats to prevent rising.",
+        "The 1746 treatise Dissertatio de Masticatione Mortuorum by Michael Ranft documented theological explanations for post-mortem shroud chewing.",
+        "In 1725, Imperial Provisor Frombald submitted the first official Austrian state autopsy report documenting suspected vampire Peter Plogojowitz in Kisilova."
+      ],
+      "hook": "Archaeologists keep unearthing corpses pinned with iron",
+      "beats": [
+        {
+          "text": "5 · 1746. Michael Ranft publishes treatise on corpses chewing their shrouds.",
+          "seconds": 3.0,
+          "image_query": "memento mori"
+        },
+        {
+          "text": "4 · 1725. Austrian officials document Peter Plogojowitz rising from his grave.",
+          "seconds": 3.5,
+          "image_query": "autopsy"
+        },
+        {
+          "text": "3 · Gliwice, Poland. Skeletons unearthed with severed heads placed between legs.",
+          "seconds": 3.5,
+          "image_query": "skeleton"
+        },
+        {
+          "text": "2 · Venice plague pit. A skull deliberately wedged with a brick.",
+          "seconds": 3.5,
+          "image_query": "skull"
+        },
+        {
+          "text": "1 · Drawsko cemetery. Iron sickles forged across throats to prevent rising.",
+          "seconds": 4.0,
+          "image_query": "grave"
+        }
+      ],
+      "mood": "drone",
+      "caption": "Archaeologists keep unearthing corpses pinned beneath iron and stone.\n\nDeviant burials across Europe reveal an authentic fear of the dead rising.\n\nIn Venice, grave diggers jammed bricks into suspected shroud-eaters.\n\nIn Poland, forged iron sickles lay directly against throats to decapitate corpses if they twitched.\n\nThese were forensic legal measures, not fiction.\n\nWhich burial method disturbs you most: 1, 2, or 3?\n\nExamine the forensic archives at alloccult.com/death-afterlife/vampirology",
+      "hashtags": [
+        "vampirology",
+        "deviantburial",
+        "archaeology",
+        "darkhistory",
+        "folklore",
+        "esoteric",
+        "occultism",
+        "mementomori",
+        "deathstudies",
+        "macabre",
+        "forbiddenknowledge",
+        "graves"
+      ],
+      "review_log": [
+        {
+          "round": 1,
+          "approved": true,
+          "summary": "All segments, images, text, and caption are accurate, adhere to the brand voice, and meet historical facts."
+        }
+      ],
+      "reject_images": [
+        "wellcome:gmh9mhjh",
+        "wellcome:wwtufhr6",
+        "wellcome:crux6ytk",
+        "wellcome:dx7hxvf4",
+        "wellcome:r4dxcmtt",
+        "wellcome:rd85dmgr",
+        "wellcome:xrj8u2gc",
+        "wellcome:safyd389",
+        "wellcome:gtp8yrz8",
+        "wellcome:m5c2yx7j",
+        "wellcome:asv54tmh",
+        "wellcome:rx9dd3d9",
+        "wellcome:s8ragnrr",
+        "wellcome:ss6xkjvx",
+        "wellcome:tjad4wr2",
+        "wellcome:p3nwaxvv",
+        "wellcome:qb8h86jz",
+        "wellcome:w7gsfbqs",
+        "wellcome:kc4e3nz8",
+        "wellcome:kjsch3dc",
+        "wellcome:e2b46fsw",
+        "wellcome:fp5h4hfa",
+        "wellcome:wevgxy9k",
+        "wellcome:qjvt7fus",
+        "wellcome:evunwxub",
+        "wellcome:qgqgf97u",
+        "wellcome:mkk86jyp",
+        "wellcome:p4yzgr84",
+        "wellcome:d64j4yt3",
+        "wellcome:yw5xuhem",
+        "wellcome:j7jceegq",
+        "wellcome:jvatz6cc"
+      ],
+      "images": [
+        null,
+        {
+          "key": "wellcome:rukb3cnf",
+          "url": "https://iiif.wellcomecollection.org/image/L0034048/full/1600,/0/default.jpg",
+          "title": "Johann Adam Kulmus about to perform an autopsy with autopsy instruments lying on a table in the foreground",
+          "credit": "Johann Adam Kulmus about to perform an autopsy with autopsy instruments lying on a table in the foreground — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        null,
+        null,
+        null
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "2026-12-26-3",
+      "day": "Monday",
+      "date": "2026-12-28",
+      "title": "3 Royal Grimoire Demons and Their Seals",
+      "route": "/ceremonial-magic/goetia-demonology",
+      "section": "myth_vs_history",
+      "facts": [
+        "British Library Harley MS 6483 contains the 1712 copy of The Lesser Key of Solomon outlining the Goetia.",
+        "Demon King Bael appears as the first spirit in Johann Weyer's 1577 Pseudomonarchia Daemonum, commanding 66 legions of spirits.",
+        "Duke Astaroth is depicted in grimoire tradition riding an infernal beast, directly derived from the Phoenician goddess Astarte.",
+        "The seal of King Paimon requires specific planetary suffumigations according to Reginald Scot's 1584 The Discoverie of Witchcraft.",
+        "The 17th-century Sloane MS 3825 establishes the exact geometrical brass vessel sigils necessary to constrain Goetic entities."
+      ],
+      "hook": "Solomon bound 72 spirits in brass",
+      "beats": [
+        {
+          "text": "5 · Sloane MS 3825 preserves the brass vessel sigils.",
+          "seconds": 3.5,
+          "image_query": "grimoire seal"
+        },
+        {
+          "text": "4 · Harley MS 6483 codified the 1712 Goetia.",
+          "seconds": 3.5,
+          "image_query": "occult manuscript"
+        },
+        {
+          "text": "3 · Duke Astaroth derives directly from Phoenician Astarte.",
+          "seconds": 4.0,
+          "image_query": "Astaroth demon"
+        },
+        {
+          "text": "2 · King Paimon requires specific planetary suffumigations.",
+          "seconds": 4.0,
+          "image_query": "Paimon"
+        },
+        {
+          "text": "1 · King Bael commands 66 legions in Weyer's 1577 text.",
+          "seconds": 4.5,
+          "image_query": "Bael demon"
+        }
+      ],
+      "mood": "ritual",
+      "caption": "Solomon bound 72 spirits in brass vessels.\nEarly modern manuscripts recorded their hierarchy and seals.\nJohann Weyer codified King Bael in 1577.\nReginald Scot recorded Paimon in 1584.\nSloane MS 3825 fixed the geometry to hold them.\n\nWhich entity's seal is most complex: 1, 2, or 3?\n\nalloccult.com/ceremonial-magic/goetia-demonology",
+      "hashtags": [
+        "goetia",
+        "demonology",
+        "lesserkeyofsolomon",
+        "grimoire",
+        "kingbael",
+        "paimon",
+        "astaroth",
+        "solomonicmagic",
+        "ceremonialmagic",
+        "esoteric",
+        "occultism",
+        "renaissancemagic"
+      ],
+      "review_log": [
+        {
+          "round": 1,
+          "approved": true,
+          "summary": "All segments, images, and text comply with historical accuracy and brand guidelines."
+        }
+      ],
+      "reject_images": [
+        "wellcome:b62x3dhe",
+        "wellcome:z77rw45t",
+        "wellcome:bj6gfcj9",
+        "wellcome:c38y5tqg",
+        "wellcome:z9cee3sv",
+        "wellcome:xnw86gam",
+        "wellcome:ye883acg",
+        "wellcome:z4ukj3m9",
+        "wellcome:m6z9jc5x",
+        "wellcome:zghfx74p",
+        "wellcome:ahq83u8w",
+        "wellcome:k7wpadqk",
+        "wellcome:mkf77d3p",
+        "wellcome:tndfw92r",
+        "wellcome:m84cpq75",
+        "wellcome:zjvuxavy",
+        "aic:11",
+        "aic:111",
+        "aic:27",
+        "aic:4",
+        "aic:27992",
+        "aic:65",
+        "aic:9",
+        "aic:16",
+        "wellcome:s9kzt6k5",
+        "wellcome:sf3mbmpj",
+        "wellcome:t8hcbmhu",
+        "wellcome:ur84sphr",
+        "wellcome:g78mhnay",
+        "wellcome:apb25wmg",
+        "wellcome:etsdnr6y",
+        "wellcome:atwum36p"
+      ],
+      "images": [
+        {
+          "key": "wellcome:au2my43t",
+          "url": "https://iiif.wellcomecollection.org/image/V0025898/full/1600,/0/default.jpg",
+          "title": "A man reading a grimoire, grinning; next to him a hooded man, kneeling on the floor, is holding a torch: they are conjuring up demons. Mezzotint after D. Teniers the younger, 1750/1790.",
+          "credit": "A man reading a grimoire, grinning; next to him a hooded man, kneeling on the floor, is holding a torch: they are conjuring up demons. Mezzotint after D. Teniers the younger, 1750/1790. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "2026-12-26-5",
+      "day": "Wednesday",
+      "date": "2026-12-30",
+      "title": "3 Words Whose Gematria Equal the Number 666",
+      "route": "/numerology-cosmic-order/gematria",
+      "section": "myth_vs_history",
+      "facts": [
+        "In Hebrew gematria, 'Neron Qesar' (NRWN QSR) totals 50 + 200 + 6 + 50 + 100 + 60 + 200, which equals precisely 666.",
+        "Papyrus 115, an early Greek manuscript of Revelation found at Oxyrhynchus, records the Beast's number not as 666, but 616.",
+        "In Latin transliteration, calculating 'Nero Caesar' into Hebrew drop-down values strips the final nun (50), totaling exactly 616.",
+        "Irenaeus of Lyons analyzed alternative gematria solutions in 180 CE in Against Heresies Book V, proposing 'Lateinos' (30+1+300+5+10+50+70+200 = 666).",
+        "The Sibylline Oracles extensively utilize Greek isopsephy to conceal imperial names behind numerical values."
+      ],
+      "hook": "The Number of the Beast is a riddle",
+      "beats": [
+        {
+          "text": "5 · Greek isopsephy encoded imperial names across the Sibylline Oracles.",
+          "seconds": 3.5,
+          "image_query": "sibyl"
+        },
+        {
+          "text": "4 · In 180 CE, Irenaeus recorded Lateinos as calculating to 666.",
+          "seconds": 3.5,
+          "image_query": "irenaeus"
+        },
+        {
+          "text": "3 · Oxyrhynchus Papyrus 115 records the Beast's number as 616.",
+          "seconds": 3.5,
+          "image_query": "papyrus"
+        },
+        {
+          "text": "2 · Latin Nero Caesar transliterated into Hebrew drops to 616.",
+          "seconds": 3.5,
+          "image_query": "nero"
+        },
+        {
+          "text": "1 · Hebrew gematria for Neron Qesar totals exactly 666.",
+          "seconds": 4.0,
+          "image_query": "beast revelation"
+        }
+      ],
+      "mood": "drone",
+      "caption": "The Number of the Beast is not a prophecy. It is a political cipher.\n\nJohn of Patmos used Hebrew gematria to hide the name of Emperor Nero from Roman authorities: Neron Qesar equals 666.\n\nYet early manuscripts like Papyrus 115 record 616 instead.\n\nStrip the final letter for the Latin spelling, and the sum shifts precisely to 616.\n\nWhich reading do you accept: 666 or 616?\n\nRead the calculations at alloccult.com/numerology-cosmic-order/gematria",
+      "hashtags": [
+        "gematria",
+        "isopsephy",
+        "occult",
+        "numerology",
+        "revelation",
+        "papyrus115",
+        "ancienthistory",
+        "esoteric",
+        "apocalypse",
+        "nero",
+        "darkhistory",
+        "manuscript"
+      ],
+      "review_log": [
+        {
+          "round": 1,
+          "approved": true,
+          "summary": "All segments and caption are historically accurate, correctly cited, and fit the brand voice."
+        }
+      ],
+      "reject_images": [
+        "wellcome:zyvp28v7",
+        "wellcome:rpq2a6ng",
+        "wellcome:wmftnc74",
+        "wellcome:mu47uzuv",
+        "wellcome:ttzthfby",
+        "wellcome:amy39k2w",
+        "wellcome:fj29j6mj",
+        "wellcome:r2us9c3b",
+        "wellcome:rjqa48ba",
+        "wellcome:tcctv2pp",
+        "wellcome:tn98f3fa",
+        "wellcome:twfqc6cz",
+        "wellcome:x5mcmy66",
+        "wellcome:yzt6auzt",
+        "aic:805",
+        "aic:135847",
+        "wellcome:a3m538m9",
+        "wellcome:yjz49ykq",
+        "wellcome:qsa6yq6r",
+        "wellcome:upx7drfa",
+        "wellcome:c9uhtrph",
+        "wellcome:m9qqy4dx",
+        "wellcome:v6vb8z6a",
+        "wellcome:ffgqcp93"
+      ],
+      "images": [
+        {
+          "key": "wellcome:a7n57tqd",
+          "url": "https://iiif.wellcomecollection.org/image/V0035881EL/full/1600,/0/default.jpg",
+          "title": "The Delphic sibyl. Reproduction of an engraving by B. Baldini, ca. 1480.",
+          "credit": "The Delphic sibyl. Reproduction of an engraving by B. Baldini, ca. 1480. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "aic:16",
+          "url": "https://www.artic.edu/iiif/2/e82b61d4-1d5b-a15d-4d2e-ff9caca3fb51/full/843,/0/default.jpg",
+          "title": "The Fall of the Giants",
+          "credit": "The Fall of the Giants, Salvator Rosa — Art Institute of Chicago (public domain)",
+          "source": "aic"
+        },
+        null,
+        {
+          "key": "wellcome:ztz5dntd",
+          "url": "https://iiif.wellcomecollection.org/image/L0049806/full/1600,/0/default.jpg",
+          "title": "Nero, Emperor of Rome. Line engraving, 16--, after A. Sadeler after Titian.",
+          "credit": "Nero, Emperor of Rome. Line engraving, 16--, after A. Sadeler after Titian. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        null
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "2026-12-26-7",
+      "day": "Friday",
+      "date": "2027-01-01",
+      "title": "3 Ancient Manuscripts Burned for Heresy",
+      "route": "/grimoires-sacred-texts/classical-grimoires",
+      "section": "myth_vs_history",
+      "facts": [
+        "In 447 CE, Pope Leo I commanded the public incineration of all confiscated Priscillianist apocryphal manuscripts across Rome.",
+        "Emperor Augustus ordered more than 2,000 prophetic and astrological Greek and Latin scrolls burned in 12 BCE, preserving only the Sibylline Books.",
+        "The Picatrix (Ghayat al-Hakim) was banned and burned across Christian kingdoms following condemnations of its astral talisman rites.",
+        "In 1559, Pope Paul IV promulgated the first Roman Index Librorum Prohibitorum, mandating the destruction of Renaissance alchemical texts.",
+        "The Malleus Maleficarum (1486) urged the immediate seizure and immolation of written domestic binding spells and herbal charms."
+      ],
+      "hook": "Occult books hunted down and burned",
+      "beats": [
+        {
+          "text": "5 · 1486: Domestic binding spells ordered burned by the Malleus Maleficarum.",
+          "seconds": 3.5,
+          "image_query": "witchcraft woodcut"
+        },
+        {
+          "text": "4 · 1559: Pope Paul IV bans and destroys Renaissance alchemical manuscripts.",
+          "seconds": 3.5,
+          "image_query": "alchemy"
+        },
+        {
+          "text": "3 · The Picatrix: Astral magic grimoires incinerated across Christian kingdoms.",
+          "seconds": 3.5,
+          "image_query": "astrological talisman"
+        },
+        {
+          "text": "2 · 447 CE: Pope Leo I commands burning of Priscillianist apocrypha.",
+          "seconds": 3.5,
+          "image_query": "early christian manuscript"
+        },
+        {
+          "text": "1 · 12 BCE: Augustus burns 2,000 prophetic and astrological scrolls.",
+          "seconds": 4.0,
+          "image_query": "burning scrolls"
+        }
+      ],
+      "mood": "drone",
+      "caption": "Entire libraries of forbidden knowledge were reduced to ash.\n\nFrom imperial Rome to Renaissance inquisitions, authorities systematically hunted down prophetic scrolls, celestial talismans, and binding rites.\n\nOnly fragments survived the fire.\n\nWhich lost text would you save: 1, 2, or 3?\n\nRead the records at alloccult.com/grimoires-sacred-texts/classical-grimoires",
+      "hashtags": [
+        "grimoire",
+        "occultism",
+        "forbiddenknowledge",
+        "picatrix",
+        "historyofmagic",
+        "witchcraft",
+        "heresy",
+        "manuscript",
+        "esoteric",
+        "inquisition",
+        "darkhistory",
+        "astrology"
+      ],
+      "review_log": [
+        {
+          "round": 1,
+          "approved": true,
+          "summary": "All segments, texts, images, and caption are accurate, historically sound, and aligned with the dark occult brand voice."
+        }
+      ],
+      "reject_images": [
+        "wellcome:cfq7rus9",
+        "wellcome:dmzed2hr",
+        "wellcome:ucjwwmxs",
+        "wellcome:bj78wxpf",
+        "wellcome:btnh4pgs",
+        "wellcome:b47wdhvg",
+        "wellcome:mvs9gmdh",
+        "wellcome:ax76cv7j",
+        "wellcome:fxxkug9u",
+        "wellcome:kxmgy27z",
+        "wellcome:zw796xqb",
+        "wellcome:agepfrnh",
+        "wellcome:rnuweghy",
+        "wellcome:xua46nt2",
+        "wellcome:yqw3p7a2",
+        "wellcome:ch5duxe5"
+      ],
+      "images": [
+        null,
+        {
+          "key": "wellcome:ey95jj8x",
+          "url": "https://iiif.wellcomecollection.org/image/L0032811/full/1600,/0/default.jpg",
+          "title": "Two Monks practising alchemy",
+          "credit": "Two Monks practising alchemy — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "wellcome:tcufthmx",
+          "url": "https://iiif.wellcomecollection.org/image/L0007908/full/1600,/0/default.jpg",
+          "title": "Cvriositez inovyes, svr la scvlptvre talismaniqve des Persans. Horoscope des Patricarches. Et lectvre des estoilles / Par m. I. Gaffarel.",
+          "credit": "Cvriositez inovyes, svr la scvlptvre talismaniqve des Persans. Horoscope des Patricarches. Et lectvre des estoilles / Par m. I. Gaffarel. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        null,
+        {
+          "key": "wellcome:jvatz6cc",
+          "url": "https://iiif.wellcomecollection.org/image/V0042083/full/1600,/0/default.jpg",
+          "title": "Death holds a scroll while standing at an open grave. Etching.",
+          "credit": "Death holds a scroll while standing at an open grave. Etching. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        }
+      ],
+      "status": "approved"
+    }
+  ]
+}
