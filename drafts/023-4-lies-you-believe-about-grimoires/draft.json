@@ -1,6 +1,6 @@
 {
   "id": "023-4-lies-you-believe-about-grimoires",
-  "status": "approved",
+  "status": "posted",
   "title": "4 Lies You Believe About Grimoires",
   "route": "/grimoires-sacred-texts/classical-grimoires",
   "section": "myth_vs_history",
@@ -123,5 +123,7 @@
       "approved": true,
       "summary": "All slides and caption are historically accurate, visually fitting, and align well with the dark scholarly tone of the brand."
     }
-  ]
+  ],
+  "media_id": "18002159154019525",
+  "posted_at": 1797908403
 }

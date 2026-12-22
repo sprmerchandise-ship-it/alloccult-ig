@@ -327,5 +327,12 @@
     "ref": "/secret-societies/other-orders",
     "section": "forbidden_library",
     "ts": 1797883021
+  },
+  {
+    "id": "18002159154019525",
+    "kind": "lore",
+    "ref": "/grimoires-sacred-texts/classical-grimoires",
+    "section": "myth_vs_history",
+    "ts": 1797908403
   }
 ]
