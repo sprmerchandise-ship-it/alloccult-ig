@@ -1,0 +1,127 @@
+{
+  "id": "023-4-lies-you-believe-about-grimoires",
+  "status": "approved",
+  "title": "4 Lies You Believe About Grimoires",
+  "route": "/grimoires-sacred-texts/classical-grimoires",
+  "section": "myth_vs_history",
+  "plan_id": "2026-12-19-4",
+  "date": "2026-12-22",
+  "series": "Myth vs History",
+  "question": "Which grimoire surprised you?",
+  "facts": [
+    "Myth: Medieval grimoires were penned by isolated pagan witches. History: Almost all European ritual magic texts from 1200-1600 were composed and copied by Catholic clergy and university scholars.",
+    "Myth: The Key of Solomon was written by King Solomon. History: The oldest extant manuscript copies (such as British Library Harley MS 5596) date only to the 15th century.",
+    "Myth: The Grand Grimoire dates to 1521 as its frontispiece claims. History: Textual analysis confirms it was written in the late 18th century and manufactured in France.",
+    "Myth: Owning a magic manuscript brought immediate burning. History: Inquisitorial trial transcripts show clerics were routinely demoted, ordered to do penance, or had books seized rather than executed, provided heresy was renounced.",
+    "Myth: Pentagrams were always demonic. History: In Peter of Abano's 'Heptameron' (circa 1300s), pentagrams were protective divine seals invoking the names of Yahweh and angelic hierarchies."
+  ],
+  "slides": [
+    {
+      "text": "Grimoires were not written by dark sorcerers.",
+      "image_query": "monk writing manuscript",
+      "reject": [
+        "wellcome:j83bzyvq"
+      ],
+      "image": {
+        "key": "wellcome:zqnxejm8",
+        "url": "https://iiif.wellcomecollection.org/image/V0034568/full/1600,/0/default.jpg",
+        "title": "The Annunciation. Etching by Joanos the monk.",
+        "credit": "The Annunciation. Etching by Joanos the monk. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "MYTH: Penned by pagan witches",
+      "text": "History: Between 1200 and 1600, ritual magic texts were composed and copied almost exclusively by literate Catholic clerics and university scholars.",
+      "image_query": "medieval scholar study",
+      "reject": [
+        "wellcome:qwb7rkp6"
+      ],
+      "image": {
+        "key": "wellcome:xr3wq64x",
+        "url": "https://iiif.wellcomecollection.org/image/V0014246/full/1600,/0/default.jpg",
+        "title": "Friar Bacon's Study, Oxford. Line engraving by J. Skelton, 1819, after a drawing in the Bodleian Library.",
+        "credit": "Friar Bacon's Study, Oxford. Line engraving by J. Skelton, 1819, after a drawing in the Bodleian Library. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "MYTH: Ownership brought burning",
+      "text": "History: Inquisitorial records show possession usually led to book seizure, demotion, or mandatory penance. Burning was reserved for unrepentant heretics.",
+      "image_query": "inquisition trial",
+      "reject": [],
+      "image": {
+        "key": "wellcome:qmp6heb2",
+        "url": "https://iiif.wellcomecollection.org/image/V0041652/full/1600,/0/default.jpg",
+        "title": "Accused heretics standing before a tribunal of the Spanish Inquisition in Sevilla. Etching by E. Moyse.",
+        "credit": "Accused heretics standing before a tribunal of the Spanish Inquisition in Sevilla. Etching by E. Moyse. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "MYTH: Scribes sought damnation",
+      "text": "History: Medieval practitioners considered themselves devout Christians. They used complex holy rites, fasting, and prayers to compel infernal spirits.",
+      "image_query": "conjuration circle",
+      "reject": [],
+      "image": {
+        "key": "wellcome:g3x9kwbc",
+        "url": "https://iiif.wellcomecollection.org/image/V0025858/full/1600,/0/default.jpg",
+        "title": "A conjurer casting spells with his wand and fire surrounded by a kneeling man and demons within the magic circle. Engraving by J. Brown after W.M. Craig, 1813.",
+        "credit": "A conjurer casting spells with his wand and fire surrounded by a kneeling man and demons within the magic circle. Engraving by J. Brown after W.M. Craig, 1813. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "MYTH: Burned out of existence",
+      "text": "History: Tens of thousands of manuscript pages survived secretly in monastic vaults, academic collections, and state libraries across Europe.",
+      "image_query": "occult manuscript",
+      "reject": [],
+      "image": {
+        "key": "wellcome:qfdys9f6",
+        "url": "https://iiif.wellcomecollection.org/image/V0041610/full/1600,/0/default.jpg",
+        "title": "The death of Thomas Cranmer at the stake, burned for heresy in 1556. Woodcut.",
+        "credit": "The death of Thomas Cranmer at the stake, burned for heresy in 1556. Woodcut. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    }
+  ],
+  "caption": "Grimoires were not penned by outcasts or pagan sorcerers.\n\nModern fiction invented the solitary witch boiling herbs over blackened parchment. The reality preserved in archival vaults is far colder.\n\nEuropean ritual magic was manufactured inside the walls of the Church.\n\nBetween the 13th and 17th centuries, literate monks, Latin scribes, and university masters copied these manuscripts. They invoked Solomon. They bound demons using Catholic liturgy, holy water, and divine Hebrew names.\n\nTexts claiming biblical antiquity, like the Key of Solomon, trace back no further than the Renaissance. The Grand Grimoire is an eighteenth-century trade print disguised as a sixteenth-century relic.\n\nPossession rarely brought the stake. It brought penance, silence, and confiscation.\n\nThe church did not merely hunt magic. It wrote it.\n\nWhich grimoire surprised you?\n\nSave this for later.\n\nMore in the Forbidden Library: alloccult.com/grimoires-sacred-texts/classical-grimoires",
+  "hashtags": [
+    "grimoire",
+    "occultism",
+    "keyofsolomon",
+    "medievalhistory",
+    "ritualmagic",
+    "grandgrimoire",
+    "darkhistory",
+    "ceremonialmagic",
+    "heptameron",
+    "esotericism",
+    "rarebooks",
+    "manuscript"
+  ],
+  "slide_files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "review_log": [
+    {
+      "round": 1,
+      "approved": false,
+      "summary": "Slide 1 and Slide 2 reuse the same medical genre print ('A sick man is seated in an armchair and a doctor is writing his prescription...'), which depicts a doctor treating a sick villager, completely unrelated to grimoires or monastic scribes. Both slides need fitting imagery.",
+      "fixes": [
+        "slide 1 image: Image shows a village doctor writing a medical prescription for an ill patient, not a monk, scholar, or grimoire scribe.",
+        "slide 2 image: Identical composition to Slide 1; depicts a country doctor prescribing medicine, not medieval clerics or scholars composing ritual texts."
+      ]
+    },
+    {
+      "round": 2,
+      "approved": true,
+      "summary": "All slides and caption are historically accurate, visually fitting, and align well with the dark scholarly tone of the brand."
+    }
+  ]
+}
