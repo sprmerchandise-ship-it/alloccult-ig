@@ -375,7 +375,15 @@
         "wellcome:pqss4nbp",
         "wellcome:upjqf7sf",
         "wellcome:mcuzhsya",
-        "wellcome:ateebze7"
+        "wellcome:ateebze7",
+        "wellcome:f38ta934",
+        "wellcome:d3v9c2v7",
+        "wellcome:y7xf2mkn",
+        "wellcome:rapzxr4a",
+        "wellcome:kmsnjdy7",
+        "wellcome:cuczhqfa",
+        "wellcome:w8tbec7m",
+        "wellcome:byxbghhg"
       ],
       "images": [
         {
@@ -393,7 +401,13 @@
           "source": "wellcome"
         },
         null,
-        null,
+        {
+          "key": "wellcome:gqb23unn",
+          "url": "https://iiif.wellcomecollection.org/image/V0040846/full/1600,/0/default.jpg",
+          "title": "Five elderly ladies caricatured as young women performing a sacrifice in a classical tableau. Etching by J. Gillray, 1787.",
+          "credit": "Five elderly ladies caricatured as young women performing a sacrifice in a classical tableau. Etching by J. Gillray, 1787. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
         {
           "key": "aic:49343",
           "url": "https://www.artic.edu/iiif/2/90b8ef5f-cfe9-da03-f805-49c1570f6be2/full/843,/0/default.jpg",
