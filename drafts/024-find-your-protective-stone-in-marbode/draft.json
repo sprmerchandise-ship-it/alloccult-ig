@@ -1,0 +1,138 @@
+{
+  "id": "024-find-your-protective-stone-in-marbode",
+  "status": "approved",
+  "title": "Find Your Protective Stone in Marbode",
+  "route": "/hermeticism-alchemy/natural-magic",
+  "section": "find_yours",
+  "plan_id": "2026-12-19-6",
+  "date": "2026-12-24",
+  "series": "Find Yours",
+  "question": "Which stone is yours?",
+  "facts": [
+    "Marbode of Rennes (1035–1123), Bishop of Rennes, authored the 60-chapter verse encyclopedia 'Liber Lapidum' (De Lapidibus) documenting the occult virtues of minerals.",
+    "Onyx was prescribed to bind demonic apparitions and restrain nightmares according to Chapter IX of 'De Lapidibus'.",
+    "Emerald (Smaragdus) was documented by Marbode to preserve chastity and break whenever unchaste acts were committed nearby (Chapter VII).",
+    "Agate (Achates) granted eloquence, cured serpent bites, and made the bearer immune to lightning strikes (Chapter II).",
+    "Carnelian (Cornelian) was inscribed to halt excessive hemorraging and banish wrath during public disputes (Chapter XXII).",
+    "Amethyst (Amethystus) prevented drunken stupors and preserved waking alertness in the presence of deceivers (Chapter XXV)."
+  ],
+  "slides": [
+    {
+      "text": "A 900-year-old lapidary holds your birth mineral.",
+      "image_query": "medieval manuscript",
+      "reject": [
+        "wellcome:ftpuwv5a",
+        "wellcome:fwp8wy9g",
+        "wellcome:wgy6h8a4",
+        "wellcome:feey5gsr",
+        "wellcome:ahm6y56n",
+        "wellcome:rxrajdzp",
+        "wellcome:xyhmeaa4",
+        "aic:10927",
+        "aic:14698",
+        "aic:14691",
+        "aic:14694",
+        "aic:14705",
+        "aic:2174",
+        "aic:8205",
+        "aic:11782",
+        "aic:8621"
+      ],
+      "image": null
+    },
+    {
+      "kicker": "Onyx",
+      "text": "Onyx was prescribed to bind demonic apparitions and restrain nightmares according to Chapter IX of De Lapidibus.",
+      "image_query": "polished onyx",
+      "reject": [],
+      "image": {
+        "key": "wellcome:sts5e43k",
+        "url": "https://iiif.wellcomecollection.org/image/V0049649ER/full/1600,/0/default.jpg",
+        "title": "Tools for working and polishing gemstones. Engraving by Defehrt after Boucher.",
+        "credit": "Tools for working and polishing gemstones. Engraving by Defehrt after Boucher. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "Carnelian",
+      "text": "Carnelian (Cornelian) was inscribed to halt excessive hemorrhaging and banish wrath during public disputes.",
+      "image_query": "red carnelian",
+      "reject": [],
+      "image": {
+        "key": "aic:141177",
+        "url": "https://www.artic.edu/iiif/2/e43f830a-b47a-fd08-9417-e1f5ac748f22/full/843,/0/default.jpg",
+        "title": "Finger Ring: Neferkheprure-Wanre (Akhenaton)",
+        "credit": "Finger Ring: Neferkheprure-Wanre (Akhenaton), Ancient Egyptian — Art Institute of Chicago (public domain)",
+        "source": "aic"
+      }
+    },
+    {
+      "kicker": "AGATE",
+      "text": "Agate (Achates) granted eloquence, cured venomous serpent bites, and shielded the bearer from lightning strikes.",
+      "image_query": "agate stone",
+      "reject": [
+        "wellcome:xuxcbka2"
+      ],
+      "image": {
+        "key": "aic:115517",
+        "url": "https://www.artic.edu/iiif/2/ea400f8b-2c6b-2d96-fa53-4407e4e64f34/full/843,/0/default.jpg",
+        "title": "Agate Head of Cleopatra",
+        "credit": "Agate Head of Cleopatra, Giuseppe Grisoni — Art Institute of Chicago (public domain)",
+        "source": "aic"
+      }
+    },
+    {
+      "kicker": "The Tradition",
+      "text": "These medieval virtues formed the bedrock of Renaissance lapidary magic and occult natural philosophy across Europe.",
+      "image_query": "occult symbol",
+      "reject": [],
+      "image": {
+        "key": "wellcome:g6nfqyar",
+        "url": "https://iiif.wellcomecollection.org/image/V0025818EL/full/1600,/0/default.jpg",
+        "title": "Two circular charts showing the configuration of the stars with the Hebrew alphabet. Engraving.",
+        "credit": "Two circular charts showing the configuration of the stars with the Hebrew alphabet. Engraving. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    }
+  ],
+  "caption": "A 900-year-old lapidary holds your birth mineral.\n\nIn 1081, Marbode of Rennes completed his De Lapidibus. This verse encyclopedia cataloged the hidden powers of stones.\n\nFrom binding demons with onyx to detecting poison with emerald, these were not mere ornaments. They were cosmic condensers.\n\nWhich stone is yours?\nSave this for later.\n\nMore in the Forbidden Library: alloccult.com/hermeticism-alchemy/natural-magic",
+  "hashtags": [
+    "occult",
+    "esoteric",
+    "forbiddenknowledge",
+    "lapidary",
+    "medieval",
+    "magic",
+    "crystals",
+    "alchemy",
+    "hermetic",
+    "history",
+    "manuscript",
+    "talismans"
+  ],
+  "slide_files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "review_log": [
+    {
+      "round": 1,
+      "approved": false,
+      "summary": "Slide 3 uses a photo of a Buddhist temple verandah simply because the title contained 'Emerald Buddha', and Slide 5 introduces astrological/calendar filler unrelated to Marbode's text that misrepresents the lapidary tradition.",
+      "fixes": [
+        "slide 3 image: The image shows the verandah of a Buddhist chapel in Bangkok solely because of a lexical match with 'Emerald Buddha'. It is irrelevant to medieval European lapidary lore.",
+        "slide 5 image: Japanese woodcut depicting Genji does not align with medieval European mineral lore; the text also diverges into unrelated lunar/calendar claims.",
+        "slide 5 text: Modraniht and Cancer Full Moon are modern astrological mashups not found in Marbode's De Lapidibus."
+      ]
+    },
+    {
+      "round": 2,
+      "approved": true,
+      "summary": "The carousel accurately reflects the occult virtues from Marbode of Rennes' 11th-century lapidary 'De Lapidibus'. All historical dates, text citations, and visual artifacts are fitting and well-aligned with the brand voice."
+    }
+  ]
+}
