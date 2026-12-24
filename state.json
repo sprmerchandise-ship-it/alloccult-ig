@@ -1,5 +1,5 @@
 {
-  "counter": 97,
+  "counter": 98,
   "posted_products": [
     15404881543543,
     15404883411319,
@@ -99,16 +99,17 @@
     "/ceremonial-magic/goetia-demonology",
     "/secret-societies/other-orders",
     "/divination-arts/astrology",
-    "/grimoires-sacred-texts/classical-grimoires"
+    "/grimoires-sacred-texts/classical-grimoires",
+    "/hermeticism-alchemy/natural-magic"
   ],
   "recent_sections": [
-    "cosmic_calendar",
     "behind_the_trend",
     "Section 15",
     "behind_the_trend",
     "find_yours",
     "forbidden_library",
     "cosmic_calendar",
-    "myth_vs_history"
+    "myth_vs_history",
+    "find_yours"
   ]
 }
