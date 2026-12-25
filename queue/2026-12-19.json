@@ -499,7 +499,15 @@
         "wellcome:v4n5ympr",
         "wellcome:n5z64bqh",
         "wellcome:jfuqwaz7",
-        "wellcome:qjqes32w"
+        "wellcome:qjqes32w",
+        "wellcome:pb8v982f",
+        "wellcome:pdcqcuk5",
+        "wellcome:rk4vnrge",
+        "wellcome:s86e4pa9",
+        "wellcome:wssvpabv",
+        "wellcome:yxgrnf46",
+        "wellcome:z6m83ypq",
+        "aic:7605"
       ],
       "images": [
         null,
@@ -524,7 +532,13 @@
           "credit": "Odin in the Underworld, Henry Fuseli — Art Institute of Chicago (public domain)",
           "source": "aic"
         },
-        null
+        {
+          "key": "wellcome:hbkx56qc",
+          "url": "https://iiif.wellcomecollection.org/image/V0049733/full/1600,/0/default.jpg",
+          "title": "Hunting: dogs baiting a boar in the foreground, while other wild boar scatter through wicker pens or dive into a muddy pond, driven by fear. Engraving by Philipps Galle after J. Stradanus.",
+          "credit": "Hunting: dogs baiting a boar in the foreground, while other wild boar scatter through wicker pens or dive into a muddy pond, driven by fear. Engraving by Philipps Galle after J. Stradanus. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        }
       ],
       "status": "approved"
     }
