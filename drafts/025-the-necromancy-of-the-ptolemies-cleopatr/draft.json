@@ -1,6 +1,6 @@
 {
   "id": "025-the-necromancy-of-the-ptolemies-cleopatr",
-  "status": "approved",
+  "status": "posted",
   "title": "The Necromancy of the Ptolemies: Cleopatra's Grave Rites",
   "route": "/ancient-mystery-schools/egyptian-mysteries",
   "section": "behind_the_trend",
@@ -161,5 +161,7 @@
       "approved": true,
       "summary": "All slides and caption reviewed and verified for historical accuracy, tone, and visual alignment with brand guidelines."
     }
-  ]
+  ],
+  "media_id": "18116500349628899",
+  "posted_at": 1798334607
 }
