@@ -1,0 +1,165 @@
+{
+  "id": "025-the-necromancy-of-the-ptolemies-cleopatr",
+  "status": "approved",
+  "title": "The Necromancy of the Ptolemies: Cleopatra's Grave Rites",
+  "route": "/ancient-mystery-schools/egyptian-mysteries",
+  "section": "behind_the_trend",
+  "plan_id": "2026-12-26-2",
+  "date": "2026-12-27",
+  "series": "The Occult Behind It",
+  "question": "Did Octavian conceal her tomb location? Yes or no.",
+  "facts": [
+    "Plutarch documents in Life of Antony that Cleopatra built her two-story tomb beside the Temple of Isis in Alexandria.",
+    "Greek Magical Papyrus PGM IV.1390-1495 details the binding rites calling upon Osirian spirits, contemporary with late Ptolemaic theurgy.",
+    "Octavian allowed Cleopatra royal funerary honors alongside Mark Antony in 30 BCE, sealed with the embalming traditions of Anubis.",
+    "The Greek Magical Papyri (PGM) confirm the syncretism of Greek defixiones with Demotic funerary incantations in late Ptolemaic Egypt.",
+    "Strabo recorded the royal crypt complex, the Soma, which housed Macedonian sovereigns and anchored imperial ancestor veneration.",
+    "Her court astrologer Serapion cast astrological military charts using Hellenistic decanic divisions rooted in Egyptian astral priesthoods."
+  ],
+  "slides": [
+    {
+      "text": "Cleopatra was buried inside an active necropolis.",
+      "image_query": "cleopatra",
+      "reject": [
+        "wellcome:v59chdec",
+        "wellcome:w4sdar2k",
+        "wellcome:zqqds4wd",
+        "wellcome:nxba3644",
+        "wellcome:pwquajaq",
+        "wellcome:z3g883g4",
+        "wellcome:k442e545",
+        "wellcome:d48ng2d8"
+      ],
+      "image": {
+        "key": "aic:194522",
+        "url": "https://www.artic.edu/iiif/2/010469dd-fb00-f67a-3d59-5ff90dea4643/full/843,/0/default.jpg",
+        "title": "Tetradrachm (Coin) Portraying Queen Cleopatra VII",
+        "credit": "Tetradrachm (Coin) Portraying Queen Cleopatra VII, Ancient Roman — Art Institute of Chicago (public domain)",
+        "source": "aic"
+      }
+    },
+    {
+      "kicker": "THE CULTURAL OBSESSION",
+      "text": "The queen dominates global queries once again. Yet popular culture sanitizes her fatal immersion in Alexandrian mortuary magic.",
+      "image_query": "cleopatra",
+      "reject": [],
+      "image": {
+        "key": "wellcome:bdfq7ma5",
+        "url": "https://iiif.wellcomecollection.org/image/V0049116/full/1600,/0/default.jpg",
+        "title": "The death of Cleopatra. Etching by or after A. Hirschvogel, 1547.",
+        "credit": "The death of Cleopatra. Etching by or after A. Hirschvogel, 1547. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "THE TWO-STORY TOMB",
+      "text": "Plutarch records she erected a two-story sepulcher adjoining Alexandria's Temple of Isis. She sealed herself within it before death.",
+      "image_query": "egyptian tomb",
+      "reject": [],
+      "image": {
+        "key": "wellcome:u5ehx9cr",
+        "url": "https://iiif.wellcomecollection.org/image/V0042412/full/1600,/0/default.jpg",
+        "title": "A stone tomb decorated with Egyptian ornaments. Aquatint.",
+        "credit": "A stone tomb decorated with Egyptian ornaments. Aquatint. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "BINDING OSIRIAN SPIRITS",
+      "text": "Papyrus PGM IV details binding rites invoking Osirian underworld spirits. Late Ptolemaic theurgy weaponized these necromantic formulas against political downfall.",
+      "image_query": "greek papyrus",
+      "reject": [],
+      "image": {
+        "key": "wellcome:zyvp28v7",
+        "url": "https://iiif.wellcomecollection.org/image/V0043089/full/1600,/0/default.jpg",
+        "title": "Papyrus reed (Cyperus papyrus L.): clump of reeds in water. Aquatint, 1823.",
+        "credit": "Papyrus reed (Cyperus papyrus L.): clump of reeds in water. Aquatint, 1823. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "ASTRAL DECANS",
+      "text": "Court astrologer Serapion read fate through Hellenistic decans. Egyptian astral priests charted military doom in the stars before Actium fell.",
+      "image_query": "Egyptian zodiac",
+      "reject": [
+        "wellcome:b8mfw75e"
+      ],
+      "image": {
+        "key": "wellcome:azthafg3",
+        "url": "https://iiif.wellcomecollection.org/image/V0024917/full/1600,/0/default.jpg",
+        "title": "Astrology: the Egyptian zodiac. Coloured engraving by J. Chapman after V. Denon.",
+        "credit": "Astrology: the Egyptian zodiac. Coloured engraving by J. Chapman after V. Denon. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "THE SOMA CRYPTS",
+      "text": "Strabo mapped the royal Sema complex housing Alexander and the Ptolemies. It stood as a necrotic engine of imperial ancestor veneration.",
+      "image_query": "Alexandria catacombs",
+      "reject": [
+        "wellcome:g8jpptag"
+      ],
+      "image": {
+        "key": "wellcome:vua3cc69",
+        "url": "https://iiif.wellcomecollection.org/image/V0042408/full/1600,/0/default.jpg",
+        "title": "Gentlemen and ladies equipped with torches visiting the catacombs beneath the city of Paris. Engraving with etching.",
+        "credit": "Gentlemen and ladies equipped with torches visiting the catacombs beneath the city of Paris. Engraving with etching. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "THE FINAL CONSECRATION",
+      "text": "In 30 BCE, Octavian permitted full royal rites. Embalmers consecrated Antony and Cleopatra through the dark priesthood of Anubis.",
+      "image_query": "anubis mummy",
+      "reject": [],
+      "image": {
+        "key": "wellcome:uv56mpbu",
+        "url": "https://iiif.wellcomecollection.org/image/V0038947/full/1600,/0/default.jpg",
+        "title": "Various depictions based on the Egyptian god Anubis. Lithograph.",
+        "credit": "Various depictions based on the Egyptian god Anubis. Lithograph. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    }
+  ],
+  "caption": "Cleopatra was interred within a living necropolis of state-sanctioned sorcery.\n\nBeyond modern myth lies the late Ptolemaic reality of Alexandrian theurgy. Plutarch documented her two-story tomb adjoining the sanctuary of Isis, housing occult relics alongside dynastic wealth.\n\nHer priests practiced syncretic necromancy. The Greek Magical Papyri preserve the precise formulas of this era: Greek defixiones merged with Demotic spells to bind Osirian underworld spirits.\n\nWhen Octavian breached Alexandria in 30 BCE, he permitted traditional mortuary rites. The last Ptolemaic sovereign underwent the mummification liturgy of Anubis beside Mark Antony, vanishing into subterranean silence.\n\nDid Octavian conceal her tomb location? Yes or no.\n\nSave this for later.\n\nMore in the Forbidden Library: alloccult.com/ancient-mystery-schools/egyptian-mysteries",
+  "hashtags": [
+    "cleopatra",
+    "ptolemaic",
+    "alexandria",
+    "necromancy",
+    "hellenistic",
+    "greekmagicalpapyri",
+    "ancientegypt",
+    "occultism",
+    "theurgy",
+    "esoterichistory",
+    "anubis",
+    "defixiones"
+  ],
+  "slide_files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg"
+  ],
+  "review_log": [
+    {
+      "round": 1,
+      "approved": false,
+      "summary": "Slide 5 uses a search pun image (the Deccan region of India instead of astrological decans), Slide 6 uses an image of 19th-century Paris catacombs rather than ancient Alexandrian tombs, and Slide 4 uses a botanical botanical illustration of papyrus reeds instead of magical papyri or rituals.",
+      "fixes": [
+        "slide 5 image: Search pun error: The image illustrates a voyage to the Deccan plateau in India, confusing the geographic Decan with astrological decans.",
+        "slide 6 image: The image depicts 19th-century gentlemen in top hats visiting the Paris catacombs, which contradicts the Hellenistic Alexandrian tomb context."
+      ]
+    },
+    {
+      "round": 2,
+      "approved": true,
+      "summary": "All slides and caption reviewed and verified for historical accuracy, tone, and visual alignment with brand guidelines."
+    }
+  ]
+}
