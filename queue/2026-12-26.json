@@ -243,7 +243,30 @@
         "wellcome:g78mhnay",
         "wellcome:apb25wmg",
         "wellcome:etsdnr6y",
-        "wellcome:atwum36p"
+        "wellcome:atwum36p",
+        "wellcome:zjbn9btp",
+        "wellcome:bafp4nx3",
+        "wellcome:jp29pt3y",
+        "wellcome:ncxpv5c7",
+        "wellcome:u2pjbbr9",
+        "wellcome:tgxky6dn",
+        "wellcome:akd3gb7s",
+        "aic:10927",
+        "wellcome:pb8v982f",
+        "wellcome:pdcqcuk5",
+        "wellcome:rk4vnrge",
+        "wellcome:s86e4pa9",
+        "wellcome:wssvpabv",
+        "wellcome:yxgrnf46",
+        "wellcome:z6m83ypq",
+        "aic:7605",
+        "aic:20",
+        "aic:28",
+        "aic:24",
+        "aic:19",
+        "aic:2068",
+        "aic:20684",
+        "aic:93"
       ],
       "images": [
         {
@@ -256,7 +279,13 @@
         null,
         null,
         null,
-        null
+        {
+          "key": "aic:35367",
+          "url": "https://www.artic.edu/iiif/2/95f98220-c9ef-3b7d-0299-e93f03c54c61/full/843,/0/default.jpg",
+          "title": "Armored Guardian King (Tianwang) Trampling Demon",
+          "credit": "Armored Guardian King (Tianwang) Trampling Demon — Art Institute of Chicago (public domain)",
+          "source": "aic"
+        }
       ],
       "status": "approved"
     },
