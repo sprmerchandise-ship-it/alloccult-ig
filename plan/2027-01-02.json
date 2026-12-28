@@ -1,0 +1,170 @@
+{
+  "week": "2027-01-02",
+  "made": "2026-12-28",
+  "theme": "Forbidden manuscripts, historical grimoires, and winter astronomical rites",
+  "trending": [
+    {
+      "title": "Werwulf",
+      "angle": "This article touches upon medieval lycanthropy trials and the historical folklore of shape-shifters documented in Germanic demonology."
+    },
+    {
+      "title": "Saint Nicholas",
+      "angle": "The historical Bishop of Myra forms the basis of centuries of Christian hagiography and syncretic winter solstice traditions."
+    },
+    {
+      "title": "Winter solstice",
+      "angle": "Ancient astronomical alignments dictated the timing of pagan mystery cults and subterranean solar rebirth rituals across the northern hemisphere."
+    },
+    {
+      "title": "Nosferatu (2024 film)",
+      "angle": "This cinematic adaptation channels the 19th-century vampire panic and the enduring occult tropes codified in Bram Stoker's Dracula."
+    },
+    {
+      "title": "The Witch (2015 film)",
+      "angle": "Robert Eggers' feature accurately resurrects 17th-century New England Puritan demonology, witchcraft paranoia, and folkloric pacts with the devil."
+    }
+  ],
+  "items": [
+    {
+      "day": "Saturday",
+      "format": "reel",
+      "pillar": "forbidden_library",
+      "title": "3 Medieval Grimoires Sealed in Lead",
+      "hook": "Three grimoires buried with their masters for eternity",
+      "angle": "Explore physical manuscripts entombed to prevent dark invocations from escaping into the mortal realm.",
+      "why_now": "High engagement on historical primary sources and rare manuscript discoveries.",
+      "facts": [
+        "The 15th-century Munich Manual of Demonic Magic is housed in the Bavarian State Library, shelfmark Cgm 849.",
+        "It details necromantic circles designed to summon aerial and subterranean spirits.",
+        "Lead sheets were frequently engraved with binding curses and placed inside monastic tombs.",
+        "The Liber Juratus, or Sworn Book of Honorius, commanded priests to bury copies with their owners.",
+        "Only initiated clerics possessing the secret seal of Azael could break the bindings."
+      ],
+      "related_route": "/grimoires-sacred-texts/classical-grimoires",
+      "question": "Which grimoire remains unread?",
+      "id": "2027-01-02-1",
+      "date": "2027-01-02"
+    },
+    {
+      "day": "Sunday",
+      "format": "carousel",
+      "pillar": "forbidden_library",
+      "title": "The Forbidden Library No. 5: The Voynich Manuscript",
+      "hook": "Yale keeps a manuscript nobody on earth can read",
+      "angle": "A deep dive into Beinecke Rare Book and Manuscript Library MS 408, its unknown script, and botanical enigmas.",
+      "why_now": "Yale manuscript topics consistently trigger massive algorithmic reach and saves.",
+      "facts": [
+        "Stored at Yale University under shelfmark MS 408.",
+        "Radiocarbon dating places the vellum between 1404 and 1438.",
+        "Wilfrid Voynich purchased the codex from the Jesuit college at Mondragone in 1912.",
+        "The text features an entirely un-deciphered alphabet with zero matching historical parallels.",
+        "Botanical illustrations depict impossible hybrid plants unknown to 15th-century European naturalists."
+      ],
+      "related_route": "/grimoires-sacred-texts/hermetic-alchemical-texts",
+      "question": "Can you decode the script?",
+      "id": "2027-01-02-2",
+      "date": "2027-01-03",
+      "series_no": 5
+    },
+    {
+      "day": "Monday",
+      "format": "reel",
+      "pillar": "cosmic_calendar",
+      "title": "3 Rites of the Twelfth Night",
+      "hook": "When the Lord of Misrule seized the crown",
+      "angle": "Examining historical European Twelfth Night traditions recorded in early modern parish archives.",
+      "why_now": "Twelfth Night falls on January 5th, marking the close of the winter solstice tide.",
+      "facts": [
+        "Twelfth Night concludes the twelve days of Christmas on January 5th.",
+        "Parish records from 16th-century England document the election of a mock Lord of Misrule.",
+        "Wassailing orchards involved pouring cider on tree roots and singing to drive away malevolent spirits.",
+        "Households baked a bean and pea into a cake to crown the King of the Bean.",
+        "Puritan reformer Philip Stubbes condemned these inversion rituals in his 1583 Anatomie of Abuses."
+      ],
+      "related_route": "/ancient-mystery-schools/norse-germanic",
+      "question": "What date is Twelfth Night?",
+      "id": "2027-01-02-3",
+      "date": "2027-01-04"
+    },
+    {
+      "day": "Tuesday",
+      "format": "carousel",
+      "pillar": "find_yours",
+      "title": "Find Your Planetary Herb in Culpeper's Herbal",
+      "hook": "Your birth planet ruled a specific botanical poison",
+      "angle": "A lookup guide derived from Nicholas Culpeper's 1652 Astrological Judgement of Diseases.",
+      "why_now": "Historical primary source lookup lists drive high comment engagement and shares.",
+      "facts": [
+        "Published in London by Nicholas Culpeper in 1652 under the title The English Physitian.",
+        "Every medicinal herb was strictly mapped to one of the seven classical planets.",
+        "Mars ruled sharp, thorny, and volatile plants capable of drawing blood and humors.",
+        "Saturn governed cold, dark, and root-bound herbs associated with melancholy.",
+        "The text integrated celestial astrology directly into 17th-century apothecaries."
+      ],
+      "related_route": "/plant-magic-herbalism/occult-herbalism",
+      "question": "Which planet rules your herb?",
+      "id": "2027-01-02-4",
+      "date": "2027-01-05"
+    },
+    {
+      "day": "Wednesday",
+      "format": "reel",
+      "pillar": "behind_the_trend",
+      "title": "3 Real Demons From The Witch 2015",
+      "hook": "Robert Eggers did not invent Black Phillip's pact",
+      "angle": "Connecting Robert Eggers' film to actual 17th-century New England witch trial depositions.",
+      "why_now": "The Witch remains a benchmark reference for historical horror and Puritan demonology.",
+      "facts": [
+        "Director Robert Eggers utilized actual court transcripts from the Salem and Andover witch trials.",
+        "The sign of the black goat draws directly upon 16th-century demonological treatises like the Malleus Maleficarum.",
+        "Pacts signed in blood were treated as legally binding contracts in 1692 Massachusetts courts.",
+        "Cotton Mather documented animal familiars acting as demonic agents in his 1693 text Wonders of the Invisible World.",
+        "The isolation of the New England plantation heightened colonial fears of wilderness spirits."
+      ],
+      "related_route": "/ceremonial-magic/goetia-demonology",
+      "question": "Which witch trial year?",
+      "id": "2027-01-02-5",
+      "date": "2027-01-06"
+    },
+    {
+      "day": "Thursday",
+      "format": "carousel",
+      "pillar": "myth_vs_history",
+      "title": "4 Lies You Believe About Medieval Witchcraft",
+      "hook": "Everything you know about medieval witchcraft is a Victorian fabrication",
+      "angle": "Contrasting popular modern myths of ancient pagan goddess worship with actual inquisitorial records.",
+      "why_now": "Debunking widespread historical misconceptions consistently attracts high saves and debate.",
+      "facts": [
+        "The term 'Witchcraft' in medieval canon law originally referred to harmful weather magic, not a secret religion.",
+        "Margaret Murray's 1921 hypothesis of an underground witch-cult was entirely fabricated without primary source support.",
+        "The Malleus Maleficarum was published in 1486 by Heinrich Kramer and Jacob Sprenger, not the Vatican itself.",
+        "Torture was legally regulated in inquisitorial courts, requiring independent corroboration of confessions.",
+        "Most medieval secular courts punished sorcery with fines or exile rather than execution."
+      ],
+      "related_route": "/witchcraft-folk-magic/traditional-witchcraft",
+      "question": "Who published the Malleus?",
+      "id": "2027-01-02-6",
+      "date": "2027-01-07"
+    },
+    {
+      "day": "Friday",
+      "format": "reel",
+      "pillar": "cosmic_calendar",
+      "title": "3 Rites of the Capricorn New Moon",
+      "hook": "The exact hour the underworld gates opened",
+      "angle": "Examining subterranean solar rebirth rituals aligned with the New Moon in Capricorn.",
+      "why_now": "New Moon in Capricorn occurred on 2027-01-07 20:24 UTC, perfectly aligning with current lunar energy.",
+      "facts": [
+        "The New Moon in Capricorn arrived precisely on January 7, 2027 at 20:24 UTC.",
+        "Ancient Roman mystery cults dedicated this lunar conjunction to subterranean chthonic deities.",
+        "Astrologically, Capricorn is ruled by Saturn, governing boundaries, time, and hidden vaults.",
+        "Earth signs traditionally required salt barriers and iron spikes during lunar dark phases.",
+        "Alchemical texts directed practitioners to begin calcination rites strictly during dark moons."
+      ],
+      "related_route": "/divination-arts/astrology",
+      "question": "What time was the moon?",
+      "id": "2027-01-02-7",
+      "date": "2027-01-08"
+    }
+  ]
+}

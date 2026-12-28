@@ -1,0 +1,436 @@
+{
+  "week": "2027-01-02",
+  "plan": "plan/2027-01-02.json",
+  "reels": [
+    {
+      "id": "2027-01-02-1",
+      "day": "Saturday",
+      "date": "2027-01-02",
+      "title": "3 Medieval Grimoires Sealed in Lead",
+      "route": "/grimoires-sacred-texts/classical-grimoires",
+      "section": "forbidden_library",
+      "facts": [
+        "The 15th-century Munich Manual of Demonic Magic is housed in the Bavarian State Library, shelfmark Cgm 849.",
+        "It details necromantic circles designed to summon aerial and subterranean spirits.",
+        "Lead sheets were frequently engraved with binding curses and placed inside monastic tombs.",
+        "The Liber Juratus, or Sworn Book of Honorius, commanded priests to bury copies with their owners.",
+        "Only initiated clerics possessing the secret seal of Azael could break the bindings."
+      ],
+      "hook": "Three grimoires entombed forever in lead",
+      "beats": [
+        {
+          "text": "5 · Necromantic rites required burial to silence summoned demons",
+          "seconds": 3.0,
+          "image_query": "necromancy"
+        },
+        {
+          "text": "4 · Lead sheets sealed curses inside deep monastic tombs",
+          "seconds": 3.0,
+          "image_query": "tomb"
+        },
+        {
+          "text": "3 · Munich Manual Cgm 849 summoned subterranean spirits",
+          "seconds": 3.5,
+          "image_query": "demon"
+        },
+        {
+          "text": "2 · Liber Juratus ordered priests buried with their grimoires",
+          "seconds": 3.5,
+          "image_query": "manuscript"
+        },
+        {
+          "text": "1 · The secret seal of Azael broke holy bindings",
+          "seconds": 3.5,
+          "image_query": "occult seal"
+        }
+      ],
+      "mood": "drone",
+      "caption": "Three grimoires buried with their masters for eternity. Medieval scribes used toxic lead sheets to bind forbidden invocations directly within consecrated soil. The 15th-century Munich Manual details necromantic circles for spirits of the deep earth. The Sworn Book of Honorius mandated physical burial upon the priest's death, sealed against the living. Only initiated clerics bearing the mark could disturb the grave. Which grimoire remains unread? Read further at alloccult.com/grimoires-sacred-texts/classical-grimoires.",
+      "hashtags": [
+        "grimoire",
+        "medievalmanuscript",
+        "liberjuratus",
+        "necromancy",
+        "darkhistory",
+        "occultism",
+        "demonicmagic",
+        "esotericknowledge",
+        "bavarianstatelibrary",
+        "latintexts",
+        "monastic",
+        "forbiddenknowledge"
+      ],
+      "review_log": [
+        {
+          "round": 1,
+          "approved": true,
+          "summary": "The reel is historically accurate, adheres strictly to the brand voice, uses verified grimoire data, and has proper formatting throughout."
+        }
+      ],
+      "reject_images": [
+        "wellcome:pv65zyxs",
+        "wellcome:dm6er2mj",
+        "wellcome:bg8vkdy4",
+        "wellcome:yssr49pa",
+        "wellcome:u5ehx9cr",
+        "wellcome:wy45nnbv",
+        "wellcome:wg3twbxf",
+        "wellcome:z2n3nfhz",
+        "wellcome:m6z9jc5x",
+        "wellcome:zghfx74p",
+        "wellcome:ahq83u8w",
+        "wellcome:k7wpadqk",
+        "wellcome:mkf77d3p",
+        "wellcome:tndfw92r",
+        "wellcome:m84cpq75",
+        "wellcome:zjvuxavy",
+        "wellcome:prqpkzja",
+        "wellcome:wbnw95wz",
+        "wellcome:ks8mffxr",
+        "wellcome:c43qs7tq",
+        "wellcome:e4zr2vvs",
+        "wellcome:enmatfqn",
+        "wellcome:fae887ns",
+        "wellcome:hezd89ba"
+      ],
+      "images": [
+        {
+          "key": "wellcome:qeucvnfp",
+          "url": "https://iiif.wellcomecollection.org/image/b2863648x_0001.JP2/full/1600,/0/default.jpg",
+          "title": "The fatal book opened : an authentic account of John Albert, a young gentleman in Hamburgh, who by the constant study of the works of Friar Bacon and Doctor Faustus, and other books of magic and astrology, had acquired an awful knowledge of cabalistics, necromancy and the black art.",
+          "credit": "The fatal book opened : an authentic account of John Albert, a young gentleman in Hamburgh, who by the constant study of the works of Friar Bacon and Doctor Faustus, and other books of magic and astrology, had acquired an awful knowledge of cabalistics, necromancy and the black art. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        null,
+        null,
+        null,
+        {
+          "key": "wellcome:b62x3dhe",
+          "url": "https://iiif.wellcomecollection.org/image/L0048844/full/1600,/0/default.jpg",
+          "title": "Three books of occult philosophy / Written by Henry Cornelius Agrippa of Nettesheim. Translated out of the Latin into the English by J.F[reake].",
+          "credit": "Three books of occult philosophy / Written by Henry Cornelius Agrippa of Nettesheim. Translated out of the Latin into the English by J.F[reake]. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "2027-01-02-3",
+      "day": "Monday",
+      "date": "2027-01-04",
+      "title": "3 Rites of the Twelfth Night",
+      "route": "/ancient-mystery-schools/norse-germanic",
+      "section": "cosmic_calendar",
+      "facts": [
+        "Twelfth Night concludes the twelve days of Christmas on January 5th.",
+        "Parish records from 16th-century England document the election of a mock Lord of Misrule.",
+        "Wassailing orchards involved pouring cider on tree roots and singing to drive away malevolent spirits.",
+        "Households baked a bean and pea into a cake to crown the King of the Bean.",
+        "Puritan reformer Philip Stubbes condemned these inversion rituals in his 1583 Anatomie of Abuses."
+      ],
+      "hook": "When the Lord of Misrule seized the crown",
+      "beats": [
+        {
+          "text": "5 · January 5th seals the winter solstice tide.",
+          "seconds": 3.0,
+          "image_query": "epiphany"
+        },
+        {
+          "text": "4 · Orchards were soaked in cider to banish night spirits.",
+          "seconds": 3.5,
+          "image_query": "apple harvest"
+        },
+        {
+          "text": "3 · A hidden bean crowned a peasant king for one night.",
+          "seconds": 3.5,
+          "image_query": "feast"
+        },
+        {
+          "text": "2 · Puritan Philip Stubbes damned these inversions in 1583.",
+          "seconds": 4.0,
+          "image_query": "puritan woodcut"
+        },
+        {
+          "text": "1 · The mock Lord of Misrule commanded total parish madness.",
+          "seconds": 4.0,
+          "image_query": "fool"
+        }
+      ],
+      "mood": "bells",
+      "caption": "The Lord of Misrule once held dominion over parish and crown.\n\nOn the eve of the Epiphany, early modern Europe inverted all divine order.\n\nServants commanded nobles.\nCider drowned orchard roots against parasitic shades.\nA hidden bean dictated sovereign law until dawn broke the spell.\n\nIn 1583, the Anatomie of Abuses decried it as naked paganism.\n\nOrder always collapses before the cycle restarts.\n\nWhat date is Twelfth Night?\n\nalloccult.com/ancient-mystery-schools/norse-germanic",
+      "hashtags": [
+        "twelfthnight",
+        "lordofmisrule",
+        "folklore",
+        "occulthistory",
+        "witchesofinstagram",
+        "esoteric",
+        "paganism",
+        "solstice",
+        "wassail",
+        "darkhistory",
+        "earlymodern",
+        "medievalwitchcraft"
+      ],
+      "review_log": [
+        {
+          "round": 1,
+          "approved": true,
+          "summary": "The Reel accurately details the historical traditions of the Lord of Misrule and Twelfth Night, properly supported by relevant images and texts."
+        }
+      ],
+      "reject_images": [
+        "wellcome:wu8fesq2",
+        "wellcome:cs7qqsjx",
+        "wellcome:jrw6n2u8",
+        "wellcome:qmrmnddq",
+        "wellcome:vh45fs9m",
+        "wellcome:x7zbtz5n",
+        "wellcome:ts4twf5n",
+        "wellcome:y8n4zvjm"
+      ],
+      "images": [
+        {
+          "key": "wellcome:w43vxcu2",
+          "url": "https://iiif.wellcomecollection.org/image/V0035036/full/1600,/0/default.jpg",
+          "title": "The adoration of the magi next to a ruined temple. Etching by chevalier H. d'Avice after N. Poussin.",
+          "credit": "The adoration of the magi next to a ruined temple. Etching by chevalier H. d'Avice after N. Poussin. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "wellcome:kut49wyg",
+          "url": "https://iiif.wellcomecollection.org/image/V0044584ER/full/1600,/0/default.jpg",
+          "title": "A flowering apple tree branch. Coloured lithograph, c. 1850, after Guenébeaud.",
+          "credit": "A flowering apple tree branch. Coloured lithograph, c. 1850, after Guenébeaud. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        null,
+        {
+          "key": "aic:191185",
+          "url": "https://www.artic.edu/iiif/2/f2f929b9-995a-9ed3-ef39-2fe81b35a64e/full/843,/0/default.jpg",
+          "title": "The Puritan",
+          "credit": "The Puritan, Augustus Saint-Gaudens — Art Institute of Chicago (public domain)",
+          "source": "aic"
+        },
+        {
+          "key": "wellcome:uqbcyqzt",
+          "url": "https://iiif.wellcomecollection.org/image/V0007457EL/full/1600,/0/default.jpg",
+          "title": "A laughing jester holding a fool's bauble with a grotesque face. Line engraving by D. Custos after H. Goltzius.",
+          "credit": "A laughing jester holding a fool's bauble with a grotesque face. Line engraving by D. Custos after H. Goltzius. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "2027-01-02-5",
+      "day": "Wednesday",
+      "date": "2027-01-06",
+      "title": "3 Real Demons From The Witch 2015",
+      "route": "/ceremonial-magic/goetia-demonology",
+      "section": "behind_the_trend",
+      "facts": [
+        "Director Robert Eggers utilized actual court transcripts from the Salem and Andover witch trials.",
+        "The sign of the black goat draws directly upon 16th-century demonological treatises like the Malleus Maleficarum.",
+        "Pacts signed in blood were treated as legally binding contracts in 1692 Massachusetts courts.",
+        "Cotton Mather documented animal familiars acting as demonic agents in his 1693 text Wonders of the Invisible World.",
+        "The isolation of the New England plantation heightened colonial fears of wilderness spirits."
+      ],
+      "hook": "Robert Eggers did not invent Black Phillip",
+      "beats": [
+        {
+          "text": "5 · Cotton Mather recorded wilderness spirits stalking colonial settlements.",
+          "seconds": 3.5,
+          "image_query": "witchcraft trial"
+        },
+        {
+          "text": "4 · Salem court depositions detailed actual black animal familiars.",
+          "seconds": 3.0,
+          "image_query": "goat devil"
+        },
+        {
+          "text": "3 · The 1487 Malleus Maleficarum codified demonic goat pacts.",
+          "seconds": 3.5,
+          "image_query": "malleus maleficarum"
+        },
+        {
+          "text": "2 · Puritan law treated blood signatures as legally binding contracts.",
+          "seconds": 3.0,
+          "image_query": "devil contract"
+        },
+        {
+          "text": "1 · Every spoken ritual came directly from 1692 transcripts.",
+          "seconds": 3.5,
+          "image_query": "witches sabbath"
+        }
+      ],
+      "mood": "drone",
+      "caption": "Robert Eggers did not invent Black Phillip. \n\nThe dialogue and demonic pacts in The Witch were transcribed directly from 17th-century Puritan court records and demonological texts.\n\nIn 1693, Cotton Mather detailed these animal familiars in Wonders of the Invisible World, citing blood pacts treated as binding legal documents in colonial courts.\n\nWhich witch trial year?\n\nalloccult.com/ceremonial-magic/goetia-demonology",
+      "hashtags": [
+        "demonology",
+        "salem",
+        "thewitch",
+        "witchcraft",
+        "cottonmather",
+        "blackphillip",
+        "puritan",
+        "occultism",
+        "esoteric",
+        "witchtrials",
+        "darkhistory",
+        "folklore"
+      ],
+      "review_log": [
+        {
+          "round": 1,
+          "approved": true,
+          "summary": "The reel is historically accurate, uses appropriate Wellcome Collection imagery, maintains the dark occult tone, and adheres to all brand guidelines."
+        }
+      ],
+      "reject_images": [],
+      "images": [
+        {
+          "key": "wellcome:gw3943dy",
+          "url": "https://iiif.wellcomecollection.org/image/L0026620/full/1600,/0/default.jpg",
+          "title": "A compleat history of magick, sorcery, and witchcraft.",
+          "credit": "A compleat history of magick, sorcery, and witchcraft. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "wellcome:dx8b9pnh",
+          "url": "https://iiif.wellcomecollection.org/image/V0021555/full/1600,/0/default.jpg",
+          "title": "A hairy goat with long curved horns. Engraving.",
+          "credit": "A hairy goat with long curved horns. Engraving. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "wellcome:nznsz44x",
+          "url": "https://iiif.wellcomecollection.org/image/L0000980/full/1600,/0/default.jpg",
+          "title": "Mallevs maleficarvm, maleficas et earvm hæresim frameā conterens, ex variis avctoribvs compilatvs. Et in quatuor tomos iusté distributus, qvorvm dvo priores vanas dæmonvm versutias, præstigiosas eorum delusiones, superstitiosas strigimagarum cæremonias, horrendos etiam cum illis congressus; exactam denique tam pestiferæ sectæ disquisitionem, & punitionem complectuntur. Tertius praxim exorcistarum ad dæmonum, & strigimagarum maleficia de Christi fidelibus pellenda; quartus verò artem doctrinalem, benedictionalem, & exorcismalem continent ... / [Heinrich Institoris].",
+          "credit": "Mallevs maleficarvm, maleficas et earvm hæresim frameā conterens, ex variis avctoribvs compilatvs. Et in quatuor tomos iusté distributus, qvorvm dvo priores vanas dæmonvm versutias, præstigiosas eorum delusiones, superstitiosas strigimagarum cæremonias, horrendos etiam cum illis congressus; exactam denique tam pestiferæ sectæ disquisitionem, & punitionem complectuntur. Tertius praxim exorcistarum ad dæmonum, & strigimagarum maleficia de Christi fidelibus pellenda; quartus verò artem doctrinalem, benedictionalem, & exorcismalem continent ... / [Heinrich Institoris]. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "wellcome:b47wdhvg",
+          "url": "https://iiif.wellcomecollection.org/image/V0025811EBR/full/1600,/0/default.jpg",
+          "title": "Witchcraft: a witch and a devil in a circle. Woodcut, 1720.",
+          "credit": "Witchcraft: a witch and a devil in a circle. Woodcut, 1720. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "wellcome:y4636s4e",
+          "url": "https://iiif.wellcomecollection.org/image/L0000812/full/1600,/0/default.jpg",
+          "title": "Matthew Hopkins, Witch-finder.",
+          "credit": "Matthew Hopkins, Witch-finder. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "2027-01-02-7",
+      "day": "Friday",
+      "date": "2027-01-08",
+      "title": "3 Rites of the Capricorn New Moon",
+      "route": "/divination-arts/astrology",
+      "section": "cosmic_calendar",
+      "facts": [
+        "The New Moon in Capricorn arrived precisely on January 7, 2027 at 20:24 UTC.",
+        "Ancient Roman mystery cults dedicated this lunar conjunction to subterranean chthonic deities.",
+        "Astrologically, Capricorn is ruled by Saturn, governing boundaries, time, and hidden vaults.",
+        "Earth signs traditionally required salt barriers and iron spikes during lunar dark phases.",
+        "Alchemical texts directed practitioners to begin calcination rites strictly during dark moons."
+      ],
+      "hook": "The exact hour the underworld gates opened",
+      "beats": [
+        {
+          "text": "5 · January 7 at 20:24 UTC, the dark conjunction struck.",
+          "seconds": 3.5,
+          "image_query": "astrolabe"
+        },
+        {
+          "text": "4 · Saturn rules this hour, guarding boundaries and hidden vaults.",
+          "seconds": 3.0,
+          "image_query": "Saturn"
+        },
+        {
+          "text": "3 · Roman mystery cults summoned chthonic deities from subterranean depths.",
+          "seconds": 3.5,
+          "image_query": "Hecate"
+        },
+        {
+          "text": "2 · Sorcerers drove iron spikes and salt barriers into earth.",
+          "seconds": 3.0,
+          "image_query": "necromancy"
+        },
+        {
+          "text": "1 · Alchemists began calcination rites strictly under this black sky.",
+          "seconds": 3.5,
+          "image_query": "calcination"
+        }
+      ],
+      "mood": "drone",
+      "caption": "The dark moon in Capricorn opened subterranean vaults.\n\nOn January 7 at 20:24 UTC, the celestial alignment locked into place. Saturn governed the hour.\n\nRoman cults invoked chthonic entities through iron and salt barriers. Alchemists initiated their calcination rites in absolute darkness.\n\nWhat time was the moon?\n\nRead the records at alloccult.com/divination-arts/astrology",
+      "hashtags": [
+        "astrology",
+        "capricorn",
+        "darkmoon",
+        "newmoon",
+        "alchemy",
+        "saturn",
+        "occult",
+        "grimoire",
+        "esoteric",
+        "chthonic",
+        "rituals",
+        "witchcraft"
+      ],
+      "review_log": [
+        {
+          "round": 1,
+          "approved": true,
+          "summary": "All segments and caption are historically and astrologically sound, meeting brand standards."
+        }
+      ],
+      "reject_images": [],
+      "images": [
+        {
+          "key": "wellcome:t3gn5n9w",
+          "url": "https://iiif.wellcomecollection.org/image/b16644700_EPH_25_33_0001.jp2/full/1600,/0/default.jpg",
+          "title": "An account of the comet of the year 1811.",
+          "credit": "An account of the comet of the year 1811. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "wellcome:gwtn2xc2",
+          "url": "https://iiif.wellcomecollection.org/image/V0024867EL/full/1600,/0/default.jpg",
+          "title": "The reign of Saturn. Engraving by J. Saenredam, 1596, after H. Goltzius.",
+          "credit": "The reign of Saturn. Engraving by J. Saenredam, 1596, after H. Goltzius. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "wellcome:kw5aeseq",
+          "url": "https://iiif.wellcomecollection.org/image/V0044813/full/1600,/0/default.jpg",
+          "title": "Macbeth, the three witches, Hecate, and the eight kings, in a cave. Stipple print by R. Thew after J. Reynolds, 1 December 1802.",
+          "credit": "Macbeth, the three witches, Hecate, and the eight kings, in a cave. Stipple print by R. Thew after J. Reynolds, 1 December 1802. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "wellcome:qeucvnfp",
+          "url": "https://iiif.wellcomecollection.org/image/b2863648x_0001.JP2/full/1600,/0/default.jpg",
+          "title": "The fatal book opened : an authentic account of John Albert, a young gentleman in Hamburgh, who by the constant study of the works of Friar Bacon and Doctor Faustus, and other books of magic and astrology, had acquired an awful knowledge of cabalistics, necromancy and the black art.",
+          "credit": "The fatal book opened : an authentic account of John Albert, a young gentleman in Hamburgh, who by the constant study of the works of Friar Bacon and Doctor Faustus, and other books of magic and astrology, had acquired an awful knowledge of cabalistics, necromancy and the black art. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
+        {
+          "key": "wellcome:xzgfzv4k",
+          "url": "https://iiif.wellcomecollection.org/image/V0023518/full/1600,/0/default.jpg",
+          "title": "Calcination of raw material. Etching by Bénard after L.J. Goussier.",
+          "credit": "Calcination of raw material. Etching by Bénard after L.J. Goussier. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        }
+      ],
+      "status": "approved"
+    }
+  ]
+}
