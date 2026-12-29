@@ -1,0 +1,132 @@
+{
+  "id": "026-the-forbidden-library-no-4-john-dee-s-ob",
+  "status": "approved",
+  "title": "The Forbidden Library No. 4: John Dee's Obsidian Mirror",
+  "route": "/divination-arts/scrying",
+  "section": "forbidden_library",
+  "plan_id": "2026-12-26-4",
+  "date": "2026-12-29",
+  "series": "The Forbidden Library · No. 4",
+  "question": "Would you look into this obsidian mirror? Yes or no.",
+  "facts": [
+    "The artifact is held by the British Museum in London under department accession number PE 1966,1001.1.",
+    "Scientific analysis conducted by Stuart Campbell in 2021 proved the mirror is made of obsidian quarried in Pachuca, Mexico.",
+    "The mirror was originally an Aztec religious tool associated with Tezcatlipoca, the Mexica god of ancestral mirrors and nocturnal skies.",
+    "John Dee operated the mirror in Mortlake alongside scryer Edward Kelley between 1582 and 1589 to produce Enochian ciphers.",
+    "Horace Walpole acquired the mirror in the 18th century, housing it at Strawberry Hill inside a dedicated leather travel case.",
+    "Dee recorded in his spiritual diaries that spirits materialized inside the glass as floating luminous hieroglyphs."
+  ],
+  "slides": [
+    {
+      "text": "The British Museum guards an Aztec spirit glass.",
+      "image_query": "obsidian mirror",
+      "reject": [
+        "wellcome:ns9vragw",
+        "wellcome:qwssw2wb",
+        "wellcome:j9qwztv8",
+        "wellcome:x6bcdk85",
+        "wellcome:s7ervjwp",
+        "wellcome:wc5u2awj",
+        "wellcome:zqe4kque",
+        "wellcome:hb2x9tjg"
+      ],
+      "image": null
+    },
+    {
+      "kicker": "London · British Museum",
+      "text": "The British Museum holds accession number PE 1966,1001.1. A dark artifact rests inside the archives.",
+      "image_query": "obsidian mirror",
+      "reject": [],
+      "image": {
+        "key": "wellcome:tt8beg7s",
+        "url": "https://iiif.wellcomecollection.org/image/V0042099/full/1600,/0/default.jpg",
+        "title": "Death as king shows a mirror to mankind. Engraving by John Payne, 1639.",
+        "credit": "Death as king shows a mirror to mankind. Engraving by John Payne, 1639. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "Pachuca · Mexico",
+      "text": "Scientific analysis in 2021 by Stuart Campbell proved the mirror is carved from Mexican obsidian.",
+      "image_query": "aztec obsidian",
+      "reject": [],
+      "image": {
+        "key": "wellcome:jbtkrwtz",
+        "url": "https://iiif.wellcomecollection.org/image/L0022116/full/1600,/0/default.jpg",
+        "title": "Mexico: (above) a bust of an Aztec priestess or divinity, belonging to Mr. Dupé in Mexico; (below) an Aztec statuette of basalt deposited by Humboldt in Berlin. Coloured aquatint by G. Gallina ca. 1820.",
+        "credit": "Mexico: (above) a bust of an Aztec priestess or divinity, belonging to Mr. Dupé in Mexico; (below) an Aztec statuette of basalt deposited by Humboldt in Berlin. Coloured aquatint by G. Gallina ca. 1820. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "Tenochtitlan · Mexica Empire",
+      "text": "The object originated as an Aztec ritual tool dedicated to Tezcatlipoca, the god of nocturnal skies.",
+      "image_query": "tezcatlipoca codex",
+      "reject": [],
+      "image": {
+        "key": "wellcome:e293dfz2",
+        "url": "https://iiif.wellcomecollection.org/image/L0021570/full/1600,/0/default.jpg",
+        "title": "Mexico: nine Aztec figures including one (no. 6) identified as King Montezuma. Coloured aquatint by D. Klemi-Bonatti, ca. 1820.",
+        "credit": "Mexico: nine Aztec figures including one (no. 6) identified as King Montezuma. Coloured aquatint by D. Klemi-Bonatti, ca. 1820. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "Mortlake · England",
+      "text": "Elizabethan scholar John Dee used the mirror alongside scryer Edward Kelley between 1582 and 1589.",
+      "image_query": "john dee scrying",
+      "reject": [],
+      "image": {
+        "key": "wellcome:av53e54t",
+        "url": "https://iiif.wellcomecollection.org/image/V0001506/full/1600,/0/default.jpg",
+        "title": "John Dee. Line engraving.",
+        "credit": "John Dee. Line engraving. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "The Final Manifestation",
+      "text": "According to the records, luminous hieroglyphs and entities floated directly upon the polished obsidian surface.",
+      "image_query": "magical mirror",
+      "reject": [],
+      "image": {
+        "key": "wellcome:rxnj3yh4",
+        "url": "https://iiif.wellcomecollection.org/image/V0036019ER/full/1600,/0/default.jpg",
+        "title": "Women looking at a vision in a magic mirror. Engraving by E.J. Portbury after J. Masey Wright.",
+        "credit": "Women looking at a vision in a magic mirror. Engraving by E.J. Portbury after J. Masey Wright. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    }
+  ],
+  "caption": "The British Museum guards an Aztec spirit glass.\n\nCarved from Mexican obsidian and linked to the god Tezcatlipoca, this artifact crossed oceans to reach Elizabethan England.\n\nJohn Dee and Edward Kelley utilized its polished surface for scrying sessions between 1582 and 1589.\n\nDee recorded that entities and luminous glyphs materialized within the glass during their operations.\n\nWould you look into this obsidian mirror? Yes or no.\n\nSave this for later.\n\nMore in the Forbidden Library: alloccult.com/divination-arts/scrying",
+  "hashtags": [
+    "johndee",
+    "occulthistory",
+    "forbiddenknowledge",
+    "esoteric",
+    "aztec",
+    "scrying",
+    "magick",
+    "britishmuseum",
+    "hermetic",
+    "darkhistory",
+    "grimoire",
+    "alloccult"
+  ],
+  "slide_files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "review_log": [
+    {
+      "round": 1,
+      "approved": true,
+      "summary": "The carousel on John Dee's Aztec obsidian mirror is historically accurate, well-sourced, and visually aligned with brand guidelines."
+    }
+  ]
+}
