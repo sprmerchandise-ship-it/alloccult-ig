@@ -1,5 +1,5 @@
 {
-  "counter": 99,
+  "counter": 100,
   "posted_products": [
     15404881543543,
     15404883411319,
@@ -101,16 +101,17 @@
     "/divination-arts/astrology",
     "/grimoires-sacred-texts/classical-grimoires",
     "/hermeticism-alchemy/natural-magic",
-    "/ancient-mystery-schools/egyptian-mysteries"
+    "/ancient-mystery-schools/egyptian-mysteries",
+    "/divination-arts/scrying"
   ],
   "recent_sections": [
-    "Section 15",
     "behind_the_trend",
     "find_yours",
     "forbidden_library",
     "cosmic_calendar",
     "myth_vs_history",
     "find_yours",
-    "behind_the_trend"
+    "behind_the_trend",
+    "forbidden_library"
   ]
 }

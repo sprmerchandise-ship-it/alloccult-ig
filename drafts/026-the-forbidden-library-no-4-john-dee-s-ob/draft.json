@@ -1,6 +1,6 @@
 {
   "id": "026-the-forbidden-library-no-4-john-dee-s-ob",
-  "status": "approved",
+  "status": "posted",
   "title": "The Forbidden Library No. 4: John Dee's Obsidian Mirror",
   "route": "/divination-arts/scrying",
   "section": "forbidden_library",
@@ -128,5 +128,7 @@
       "approved": true,
       "summary": "The carousel on John Dee's Aztec obsidian mirror is historically accurate, well-sourced, and visually aligned with brand guidelines."
     }
-  ]
+  ],
+  "media_id": "17931156642202508",
+  "posted_at": 1798507824
 }

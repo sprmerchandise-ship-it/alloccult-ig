@@ -376,5 +376,12 @@
     "ref": "/ceremonial-magic/goetia-demonology",
     "section": "myth_vs_history",
     "ts": 1798491887
+  },
+  {
+    "id": "17931156642202508",
+    "kind": "lore",
+    "ref": "/divination-arts/scrying",
+    "section": "forbidden_library",
+    "ts": 1798507824
   }
 ]
