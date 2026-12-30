@@ -378,7 +378,19 @@
         "wellcome:c9uhtrph",
         "wellcome:m9qqy4dx",
         "wellcome:v6vb8z6a",
-        "wellcome:ffgqcp93"
+        "wellcome:ffgqcp93",
+        "aic:136033",
+        "aic:136261",
+        "aic:140721",
+        "aic:134334",
+        "aic:135848",
+        "aic:11",
+        "aic:111",
+        "aic:27",
+        "aic:4",
+        "aic:27992",
+        "aic:65",
+        "aic:9"
       ],
       "images": [
         {
@@ -403,7 +415,13 @@
           "credit": "Nero, Emperor of Rome. Line engraving, 16--, after A. Sadeler after Titian. — Wellcome Collection (public domain)",
           "source": "wellcome"
         },
-        null
+        {
+          "key": "wellcome:s3rdhkgd",
+          "url": "https://iiif.wellcomecollection.org/image/V0032418/full/1600,/0/default.jpg",
+          "title": "Saint John the Evangelist: twelve episodes in the Book of Revelation. Engraving after J. Snellinck, 1585.",
+          "credit": "Saint John the Evangelist: twelve episodes in the Book of Revelation. Engraving after J. Snellinck, 1585. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        }
       ],
       "status": "approved"
     },
