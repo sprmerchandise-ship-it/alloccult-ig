@@ -1,0 +1,140 @@
+{
+  "id": "027-omens-of-hogmanay-the-threshold-of-1600",
+  "status": "approved",
+  "title": "Omens of Hogmanay: The Threshold of 1600",
+  "route": "/witchcraft-folk-magic/folk-magic-traditions",
+  "section": "cosmic_calendar",
+  "plan_id": "2026-12-26-6",
+  "date": "2026-12-31",
+  "series": "Cosmic Calendar",
+  "question": "Who will be your first-foot tonight: dark or fair?",
+  "facts": [
+    "In 1600, Scotland formally decreed January 1 as the first day of the year under King James VI, decades before England followed.",
+    "Scottish folk custom required the 'First-Foot' crossing the threshold after midnight to be a dark-haired male carrying bread, salt, and coal.",
+    "A fair-haired or red-haired first-footer was considered an omen of fatal misfortune, historically tied to dread of Norse raiding parties.",
+    "Robert Burns documented Hogmanay house-blessings where juniper branches were burned to fumigate sickness and maleficent spirits.",
+    "Traditional household fires were never allowed to expire on December 31, as an extinguished hearth signaled death before the next winter.",
+    "Folklorist F. Marian McNeill recorded that taking ashes or waste out of the house on Old Year's Night symbolically cast out household fortune."
+  ],
+  "slides": [
+    {
+      "text": "Midnight on Hogmanay decides your entire year.",
+      "image_query": "Scottish king portrait",
+      "reject": [],
+      "image": {
+        "key": "wellcome:h2cbjmw3",
+        "url": "https://iiif.wellcomecollection.org/image/V0006806/full/1600,/0/default.jpg",
+        "title": "King James I and VI, with four Scottish writers: Robert Burns, John (?) Home, Allan Ramsay, and James Beattie. Engraving.",
+        "credit": "King James I and VI, with four Scottish writers: Robert Burns, John (?) Home, Allan Ramsay, and James Beattie. Engraving. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "NORSE DREAD",
+      "text": "A fair-haired or red-haired first-footer brought fatal misfortune, a lingering historical terror born from Viking raiding parties.",
+      "image_query": "medieval raiders print",
+      "reject": [
+        "wellcome:f4kk6pef",
+        "wellcome:zvhe2dz3",
+        "wellcome:fnrva49x",
+        "wellcome:vhvscnu9",
+        "aic:43784",
+        "aic:9415",
+        "aic:10927",
+        "aic:14698",
+        "wellcome:ehgvfnxe",
+        "aic:14691",
+        "aic:14694",
+        "aic:6655",
+        "aic:6652",
+        "aic:6658",
+        "aic:14705",
+        "aic:2174"
+      ],
+      "image": {
+        "key": "wellcome:q99k4qfv",
+        "url": "https://iiif.wellcomecollection.org/image/V0036017/full/1600,/0/default.jpg",
+        "title": "Saxon deities after which days of the week were named: Sun, Moon, Tuisco, Woden, Thor, Friga and Saeter (Seater). Etching after R. Verstegan, 17--.",
+        "credit": "Saxon deities after which days of the week were named: Sun, Moon, Tuisco, Woden, Thor, Friga and Saeter (Seater). Etching after R. Verstegan, 17--. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "JUNIPER RITES",
+      "text": "Robert Burns recorded Hogmanay house-blessings utilizing burning juniper branches to fumigate dwelling spaces against sickness and maleficent spirits.",
+      "image_query": "burning juniper herbs",
+      "reject": [],
+      "image": {
+        "key": "wellcome:qnpzgd7d",
+        "url": "https://iiif.wellcomecollection.org/image/V0019306EB/full/1600,/0/default.jpg",
+        "title": "A juniper liqueur label illustrated with sprigs of juniper (Juniperus communis). Engraving, 19th century.",
+        "credit": "A juniper liqueur label illustrated with sprigs of juniper (Juniperus communis). Engraving, 19th century. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "THE ETERNAL HEARTH",
+      "text": "Household fires were strictly forbidden from expiring on December 31. An extinguished hearth signaled death before the next winter solstice.",
+      "image_query": "ancient stone hearth",
+      "reject": [],
+      "image": {
+        "key": "wellcome:aqs8zq9w",
+        "url": "https://iiif.wellcomecollection.org/image/V0020369/full/1600,/0/default.jpg",
+        "title": "An itinerant poor saleswoman selling hearthstones. Etching by J.T. Smith, 1816.",
+        "credit": "An itinerant poor saleswoman selling hearthstones. Etching by J.T. Smith, 1816. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    },
+    {
+      "kicker": "ASHES AND FORTUNE",
+      "text": "Folklorist F. Marian McNeill recorded that removing ashes or waste on Old Year's Night symbolically cast out all household fortune.",
+      "image_query": "fireplace ashes manuscript",
+      "reject": [],
+      "image": {
+        "key": "wellcome:ea6eb3fj",
+        "url": "https://iiif.wellcomecollection.org/image/V0028947/full/1600,/0/default.jpg",
+        "title": "St Bartholomew's Hospital, London: the fireplace in the steward's office. Photograph, c.1907.",
+        "credit": "St Bartholomew's Hospital, London: the fireplace in the steward's office. Photograph, c.1907. — Wellcome Collection (public domain)",
+        "source": "wellcome"
+      }
+    }
+  ],
+  "caption": "Midnight on Hogmanay decides your entire year.\n\nIn 1600, Scotland codified the calendar shift under King James VI. The threshold became a volatile boundary.\n\nTradition dictated who crossed it first. A dark-haired male brought survival elements: bread, salt, and coal.\n\nFair hair summoned Norse ghosts of old.\n\nHearth fires burned unceasingly to stave off the grave.\n\nWho will be your first-foot tonight: dark or fair?\n\nSave this for later.\n\nMore in the Forbidden Library: alloccult.com/witchcraft-folk-magic/folk-magic-traditions",
+  "hashtags": [
+    "hogmanay",
+    "folkmagic",
+    "occulthistory",
+    "scottishfolklore",
+    "witchcraft",
+    "esoteric",
+    "forbiddenknowledge",
+    "oldscotland",
+    "darkhistory",
+    "winterrituals",
+    "alloccult",
+    "traditionalwitchcraft"
+  ],
+  "slide_files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "review_log": [
+    {
+      "round": 1,
+      "approved": false,
+      "summary": "Too many consecutive text-only sigil slides (Slides 2, 3, and 4). Slide 2 should be dropped to eliminate repetitive sigil placeholders while retaining a strong 5-content-slide structure.",
+      "fixes": [
+        "slide 2 dropped"
+      ]
+    },
+    {
+      "round": 2,
+      "approved": true,
+      "summary": "The carousel accurately reflects Scottish folklore surrounding Hogmanay, first-footing, and threshold superstitions. The visuals appropriately match the historical and botanical themes, typography is sharp and legible, and the brand voice remains consistent throughout."
+    }
+  ]
+}
