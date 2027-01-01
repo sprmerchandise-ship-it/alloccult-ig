@@ -506,10 +506,24 @@
         "wellcome:rnuweghy",
         "wellcome:xua46nt2",
         "wellcome:yqw3p7a2",
-        "wellcome:ch5duxe5"
+        "wellcome:ch5duxe5",
+        "wellcome:dd6d6zax",
+        "wellcome:ks76d5vf",
+        "wellcome:qz6g3t29",
+        "wellcome:s8em8ukr",
+        "wellcome:zt4hhs4a",
+        "wellcome:cp7cs5gf",
+        "wellcome:tzbjayz8",
+        "wellcome:cxckk4qj"
       ],
       "images": [
-        null,
+        {
+          "key": "wellcome:eqp6q3jg",
+          "url": "https://iiif.wellcomecollection.org/image/V0033364/full/1600,/0/default.jpg",
+          "title": "The Holy Cross with Saint Sebastian, Saint Roch and Saint John Nepomuk, serving as an amulet against plagues, witchcraft etc. Coloured woodcut.",
+          "credit": "The Holy Cross with Saint Sebastian, Saint Roch and Saint John Nepomuk, serving as an amulet against plagues, witchcraft etc. Coloured woodcut. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
         {
           "key": "wellcome:ey95jj8x",
           "url": "https://iiif.wellcomecollection.org/image/L0032811/full/1600,/0/default.jpg",
