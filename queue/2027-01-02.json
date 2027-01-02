@@ -91,7 +91,23 @@
         "wellcome:e4zr2vvs",
         "wellcome:enmatfqn",
         "wellcome:fae887ns",
-        "wellcome:hezd89ba"
+        "wellcome:hezd89ba",
+        "wellcome:pb8v982f",
+        "wellcome:pdcqcuk5",
+        "wellcome:rk4vnrge",
+        "wellcome:s86e4pa9",
+        "wellcome:wssvpabv",
+        "wellcome:yxgrnf46",
+        "wellcome:z6m83ypq",
+        "aic:7605",
+        "wellcome:j62h8epx",
+        "wellcome:jzq7t9r7",
+        "wellcome:n8rhedjb",
+        "wellcome:t2twu4pe",
+        "wellcome:t3j7ydbr",
+        "wellcome:tfqjgf4k",
+        "wellcome:tjpa53tm",
+        "aic:10927"
       ],
       "images": [
         {
@@ -101,7 +117,13 @@
           "credit": "The fatal book opened : an authentic account of John Albert, a young gentleman in Hamburgh, who by the constant study of the works of Friar Bacon and Doctor Faustus, and other books of magic and astrology, had acquired an awful knowledge of cabalistics, necromancy and the black art. — Wellcome Collection (public domain)",
           "source": "wellcome"
         },
-        null,
+        {
+          "key": "wellcome:mv5m5wr6",
+          "url": "https://iiif.wellcomecollection.org/image/V0050671/full/1600,/0/default.jpg",
+          "title": "The tomb of Sultan Mehmed I in his mausoleum (the Green tomb) at Brusa, Turkey. Engraving by G. Presbury after W.H. Leitch after T. Allom, ca. 1836.",
+          "credit": "The tomb of Sultan Mehmed I in his mausoleum (the Green tomb) at Brusa, Turkey. Engraving by G. Presbury after W.H. Leitch after T. Allom, ca. 1836. — Wellcome Collection (public domain)",
+          "source": "wellcome"
+        },
         null,
         null,
         {
